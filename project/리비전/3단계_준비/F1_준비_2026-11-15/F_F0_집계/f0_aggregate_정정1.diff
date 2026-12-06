@@ -1,0 +1,41 @@
+--- f0_aggregate.py
++++ f0_aggregate_정정1.py
+@@ -348,13 +348,16 @@
+     prof_bad = Counter()
+     for v in vids:
+         vals, judges = [], []
++        raw = []  # 정정1(11-15): 범위를 거르지 않은 원래 값 — 양성 대조만 쓴다(11-11 셈과 같은 꼴)
+         for j in v["rows"]:
+             vals.append(item_vals(j))
++            raw.append([parse_num(body[j][cols["items"][it]])[0] for it in items])
+             judges.append(hashlib.sha256(body[j][jcol].strip().encode("utf-8")).hexdigest()[:12])
+             for it in items:
+                 x, kind = parse_num(body[j][cols["items"][it]])
+                 prof_bad[(it, classify_item_value(it, x, kind, rules))] += 1
+         v["vals"] = np.array(vals, dtype=float).reshape(len(v["rows"]), len(items))
++        v["vals_raw"] = np.array(raw, dtype=float).reshape(len(v["rows"]), len(items))
+         v["n_judge_labels"] = len(set(judges))
+         sc = []
+         for j in v["rows"]:
+@@ -740,15 +743,18 @@
+     # --- 이미 본 집계와 대조(양성 대조 — 읽기 꼴 확인)
+     asn = rules["already_seen"]
+     want = {k: v for k, v in val(asn["complete_agreement"]).items()}
+-    ca = {"already_seen": {"complete_agreement": want, "denominator": asn["complete_agreement"]["denominator"]}, "variants": {}}
++    ca = {"already_seen": {"complete_agreement": want, "denominator": asn["complete_agreement"]["denominator"]}, "variants": {},
++          "values": "raw — 정정1(11-15): 허용 값 거르기 없이 원래 값으로 센다(11-11 셈과 같은 꼴)"}
+     # 분모 3009 의 정의는 기록에 없다 — 두 꼴로 세어 둘 다 보인다(전부 · 뒤에 남는 줄이 붙은 영상을 뺀 것).
+     for variant, pool in (("A 3인 값이 다 있는 모든 영상", scored),
+                           ("B A 에서 뒤에 남는 줄이 붙은 영상을 뺌", [v for v in scored if not v.get("extra_rows_after")])):
+         cnt = {}
+-        full = [v for v in pool if not np.isnan(v["vals"]).any()]
++        # 정정1(11-15): 11-11 셈은 CSV 의 원래 값으로 셌다(허용 값 거르기 없음). 거른 값(vals)으로 세면 한 문항의
++        # 범위 밖 칸이 그 영상을 모든 문항에서 빼 버려 읽기 꼴이 맞아도 어긋난다(11:56 첫 실행 종료 4). 본 분석은 vals 그대로.
++        full = [v for v in pool if not np.isnan(v["vals_raw"]).any()]
+         for it in items:
+             j = items_idx[it]
+-            cnt[it] = int(sum(1 for v in full if np.allclose(v["vals"][:, j], v["vals"][0, j])))
++            cnt[it] = int(sum(1 for v in full if np.allclose(v["vals_raw"][:, j], v["vals_raw"][0, j])))
+         diffs = {it: cnt[it] - want[it] for it in want}
+         ca["variants"][variant] = {"denominator": len(full), "complete_agreement": cnt, "difference(got-seen)": diffs,
+                                    "within_1_each": all(abs(d) <= 1 for d in diffs.values()),

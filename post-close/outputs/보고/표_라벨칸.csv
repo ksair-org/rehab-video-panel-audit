@@ -1,0 +1,3 @@
+result,c1_majority,c2_probability,c3_leave_one_out_flipped,c4_band,c5_marked_only,c6_adjudicated,c8_unanimous,c9_filled_incorrect_correct,state
+H2,0.5238,0.5185,0/6,0.4868–0.5606,n/a,not done,0.6607,,held
+C1,-0.1562,-0.1021,0/6,,n/a,not done,,0.1662 / -0.3116,

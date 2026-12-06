@@ -1,0 +1,1074 @@
+{
+ "B": 10000,
+ "B2": 2000,
+ "any_second_route": false,
+ "e0b_two_stage": {
+  "B2": false,
+  "B2_first_rule": false,
+  "gn_secondary": {
+   "item": "E0b",
+   "n_neg": 52,
+   "n_pos": 12,
+   "n_uncertain": 1,
+   "pass": false,
+   "threshold": "secondary"
+  },
+  "secondary_alpha": 0.5924479166666666,
+  "secondary_gate": {
+   "alpha": {
+    "n_units_pairable": 68,
+    "point": 0.5924479166666666
+   },
+   "conservative": {
+    "lower": 0.26433908023601005,
+    "lower_fine": 0.315435691522832,
+    "point": 0.431394019028153,
+    "version": "opposite_majority"
+   },
+   "decision_lo": 0.4514683749793793,
+   "n_units": 92,
+   "na_proportion": 0.30434782608695654,
+   "near_boundary": {
+    "first": false,
+    "second": false
+   },
+   "route": null,
+   "state": "indeterminate",
+   "state_first_rule": "indeterminate",
+   "threshold_second": 0.4,
+   "why": "na_above_cap"
+  },
+  "secondary_state": "indeterminate"
+ },
+ "flow": {
+  "by_item": {
+   "E0a": {
+    "n_judgeability_uncertain": 0,
+    "n_judgeable": 118,
+    "n_no_votes": 0,
+    "n_uncertain": 9,
+    "n_units": 186,
+    "n_unjudgeable": 59,
+    "uncertain_proportion": 0.04838709677419355
+   },
+   "E0b": {
+    "n_judgeability_uncertain": 0,
+    "n_judgeable": 65,
+    "n_no_votes": 0,
+    "n_uncertain": 0,
+    "n_units": 92,
+    "n_unjudgeable": 27,
+    "uncertain_proportion": 0.0
+   },
+   "E0c": {
+    "n_judgeability_uncertain": 0,
+    "n_judgeable": 63,
+    "n_no_votes": 0,
+    "n_uncertain": 0,
+    "n_units": 94,
+    "n_unjudgeable": 31,
+    "uncertain_proportion": 0.0
+   },
+   "E0d": {
+    "n_judgeability_uncertain": 0,
+    "n_judgeable": 65,
+    "n_no_votes": 0,
+    "n_uncertain": 0,
+    "n_units": 92,
+    "n_unjudgeable": 27,
+    "uncertain_proportion": 0.0
+   }
+  },
+  "n_judgeability_uncertain": 0,
+  "n_judgeable": 118,
+  "n_rows": 188,
+  "n_uncertain": 9,
+  "n_units": 186,
+  "n_unjudgeable": 59,
+  "uncertain_definition": "two-stage majority (4-9) ended without a majority (tie) — n_uncertain / n_units of that item",
+  "uncertain_proportion": 0.04838709677419355,
+  "unit": "unit (video after merging byte-identical copies) × item · main panel · two-stage majority (4-9)"
+ },
+ "gate_delta": {
+  "delta": 0.0,
+  "given": true,
+  "j": 0,
+  "path": "규칙값_관문보완_delta.json",
+  "second_route_used": true,
+  "seed_matches": true,
+  "sha256": "df6395f9ff69e9a254fa9e666c9a95980db83fb95dc96918e0ccff37d4b13dd9",
+  "synthetic": false,
+  "threshold": 0.4
+ },
+ "gates": {
+  "E0a": {
+   "alpha": {
+    "coarse": {
+     "B": 10000,
+     "K": 24,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.2733641201253164,
+     "lo": 0.11634840819340309,
+     "n_undefined": 0,
+     "point": 0.19485626415935975,
+     "se": 0.037951111663207186
+    },
+    "fine": {
+     "B": 10000,
+     "K": 78,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.3043442830837388,
+     "lo": 0.08536824523498072,
+     "n_undefined": 0,
+     "point": 0.19485626415935975,
+     "se": 0.054984445572572815
+    },
+    "n_pairable_values": 608,
+    "n_units_pairable": 135,
+    "point": 0.19485626415935975,
+    "video": {
+     "B": 10000,
+     "form": "percentile",
+     "hi": 0.2720467908662119,
+     "lo": 0.11578458262658349,
+     "n_undefined": 0,
+     "point": 0.19485626415935975,
+     "se": 0.03979745112201883
+    }
+   },
+   "decision_hi": 0.2733641201253164,
+   "decision_lo": 0.11578458262658349,
+   "decision_parts": 2,
+   "flags": [],
+   "general_sentence_allowed": false,
+   "item": "E0a",
+   "n_units": 186,
+   "na_cap": 0.02,
+   "na_proportion": 0.3311827956989247,
+   "near_boundary": {
+    "first": false,
+    "second": false
+   },
+   "route": null,
+   "sentences": [
+    "W3",
+    "W7"
+   ],
+   "sentences_first_rule": [
+    "W3",
+    "W7"
+   ],
+   "side": {
+    "alpha_3cat": 0.4341662730446456,
+    "conservative": {
+     "lower": 0.004658412637695156,
+     "lower_fine": 0.004658412637695156,
+     "point": 0.06464723743036793,
+     "version": "opposite_majority"
+    },
+    "fleiss_kappa_complete_units": {
+     "kappa": 0.1600203631427114,
+     "n_units": 90
+    },
+    "impute": {
+     "as_negative": {
+      "decision_lo": 0.0656982328320602,
+      "lower_fine": 0.06865162121264808,
+      "point": 0.14684675535696146
+     },
+     "as_positive": {
+      "decision_lo": 0.16132375848053515,
+      "lower_fine": 0.14839709548172042,
+      "point": 0.23898334489937545
+     },
+     "opposite_majority": {
+      "decision_lo": 0.004658412637695156,
+      "lower_fine": 0.004658412637695156,
+      "point": 0.06464723743036793
+     }
+    },
+    "n_split_units": 59,
+    "per_rater": {
+     "P02": {
+      "n_judged": 126,
+      "positive": 0.3888888888888889,
+      "unjudgeable": 0.3225806451612903
+     },
+     "P03": {
+      "n_judged": 97,
+      "positive": 0.6391752577319587,
+      "unjudgeable": 0.478494623655914
+     },
+     "P04": {
+      "n_judged": 144,
+      "positive": 0.3055555555555556,
+      "unjudgeable": 0.22580645161290322
+     },
+     "P05": {
+      "n_judged": 125,
+      "positive": 0.048,
+      "unjudgeable": 0.3279569892473118
+     },
+     "P08": {
+      "n_judged": 130,
+      "positive": 0.5230769230769231,
+      "unjudgeable": 0.3010752688172043
+     }
+    },
+    "pneg": 0.7044817927170869,
+    "ppos": 0.46984924623115576
+   },
+   "state": "low_confirmed",
+   "state_fine_version": "low_confirmed",
+   "state_fine_version_first_rule": "low_confirmed",
+   "state_first_rule": "low_confirmed",
+   "threshold": "primary",
+   "threshold_second": 0.4,
+   "twoway": {
+    "B": 2000,
+    "form": "percentile",
+    "hi": 0.6570301557298965,
+    "lo": 0.11107601400759251,
+    "n_undefined": 0,
+    "point": 0.19485626415935975,
+    "se": 0.14196782423924134
+   },
+   "twoway_lower_above_gate": false,
+   "twoway_upper_below_gate": false,
+   "why": "na_above_cap",
+   "why_first_rule": "na_above_cap"
+  },
+  "E0b": {
+   "alpha": {
+    "coarse": {
+     "B": 10000,
+     "K": 14,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.8530916813253222,
+     "lo": 0.6197282268813391,
+     "n_undefined": 0,
+     "point": 0.7364099541033307,
+     "se": 0.05401010002294539
+    },
+    "fine": {
+     "B": 10000,
+     "K": 23,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.8508238952449876,
+     "lo": 0.6219960129616737,
+     "n_undefined": 0,
+     "point": 0.7364099541033307,
+     "se": 0.055169211130790256
+    },
+    "n_pairable_values": 314,
+    "n_units_pairable": 68,
+    "point": 0.7364099541033307,
+    "video": {
+     "B": 10000,
+     "form": "percentile",
+     "hi": 0.8357912338209039,
+     "lo": 0.6202237780706261,
+     "n_undefined": 0,
+     "point": 0.7364099541033307,
+     "se": 0.054998048798100725
+    }
+   },
+   "decision_hi": 0.8530916813253222,
+   "decision_lo": 0.6197282268813391,
+   "decision_parts": 2,
+   "flags": [],
+   "general_sentence_allowed": false,
+   "item": "E0b",
+   "n_units": 92,
+   "na_cap": 0.02,
+   "na_proportion": 0.30434782608695654,
+   "near_boundary": {
+    "first": false,
+    "second": false
+   },
+   "route": null,
+   "sentences": [
+    "W4",
+    "W7"
+   ],
+   "sentences_first_rule": [
+    "W4",
+    "W7"
+   ],
+   "side": {
+    "alpha_3cat": 0.7110611510791367,
+    "alpha_ordinal_3grade": 0.7901692708999695,
+    "conservative": {
+     "lower": 0.3719404362064652,
+     "lower_fine": 0.4041968286800839,
+     "point": 0.536100421477002,
+     "version": "opposite_majority"
+    },
+    "fleiss_kappa_complete_units": {
+     "kappa": 0.7641073080481038,
+     "n_units": 51
+    },
+    "impute": {
+     "as_negative": {
+      "decision_lo": 0.46819007169971105,
+      "lower_fine": 0.4897509853373349,
+      "point": 0.6274519230769231
+     },
+     "as_positive": {
+      "decision_lo": 0.5699734943069547,
+      "lower_fine": 0.5595533871932077,
+      "point": 0.6763157894736842
+     },
+     "opposite_majority": {
+      "decision_lo": 0.3719404362064652,
+      "lower_fine": 0.4041968286800839,
+      "point": 0.536100421477002
+     }
+    },
+    "n_split_units": 23,
+    "per_rater": {
+     "P02": {
+      "n_judged": 66,
+      "positive": 0.4393939393939394,
+      "unjudgeable": 0.2826086956521739
+     },
+     "P03": {
+      "n_judged": 54,
+      "positive": 0.42592592592592593,
+      "unjudgeable": 0.41304347826086957
+     },
+     "P04": {
+      "n_judged": 73,
+      "positive": 0.410958904109589,
+      "unjudgeable": 0.20652173913043478
+     },
+     "P05": {
+      "n_judged": 63,
+      "positive": 0.3492063492063492,
+      "unjudgeable": 0.31521739130434784
+     },
+     "P08": {
+      "n_judged": 64,
+      "positive": 0.40625,
+      "unjudgeable": 0.30434782608695654
+     }
+    },
+    "pneg": 0.90014064697609,
+    "ppos": 0.8473118279569892
+   },
+   "state": "indeterminate",
+   "state_fine_version": "pass",
+   "state_fine_version_first_rule": "indeterminate",
+   "state_first_rule": "indeterminate",
+   "threshold": "primary",
+   "threshold_second": 0.4,
+   "twoway": {
+    "B": 2000,
+    "form": "percentile",
+    "hi": 0.9378154835240029,
+    "lo": 0.6471304624107929,
+    "n_undefined": 0,
+    "point": 0.7364099541033307,
+    "se": 0.07359152125150353
+   },
+   "twoway_lower_above_gate": true,
+   "twoway_upper_below_gate": false,
+   "why": "na_above_cap",
+   "why_first_rule": "na_above_cap"
+  },
+  "E0c": {
+   "alpha": {
+    "coarse": {
+     "B": 10000,
+     "K": 14,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.00324684084810024,
+     "lo": -0.030644101122072952,
+     "n_undefined": 326,
+     "point": -0.013698630136986356,
+     "se": 0.007843786723341796
+    },
+    "fine": {
+     "B": 10000,
+     "K": 55,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.005253493977361169,
+     "lo": -0.03265075425133388,
+     "n_undefined": 141,
+     "point": -0.013698630136986356,
+     "se": 0.009453000101305764
+    },
+    "n_pairable_values": 297,
+    "n_units_pairable": 68,
+    "point": -0.013698630136986356,
+    "video": {
+     "B": 10000,
+     "form": "percentile",
+     "hi": 0.0,
+     "lo": -0.03053435114503822,
+     "n_undefined": 65,
+     "point": -0.013698630136986356,
+     "se": 0.0075719409513173115
+    }
+   },
+   "decision_hi": 0.00324684084810024,
+   "decision_lo": -0.030644101122072952,
+   "decision_parts": 2,
+   "flags": [],
+   "general_sentence_allowed": false,
+   "item": "E0c",
+   "n_units": 94,
+   "na_cap": 0.02,
+   "na_proportion": 0.35319148936170214,
+   "near_boundary": {
+    "first": false,
+    "second": false
+   },
+   "route": null,
+   "sentences": [
+    "W3",
+    "W7"
+   ],
+   "sentences_first_rule": [
+    "W3",
+    "W7"
+   ],
+   "side": {
+    "alpha_3cat": 0.6117180214300668,
+    "alpha_ordinal_3grade": 0.9254671201318642,
+    "conservative": {
+     "lower": -0.03685175211896523,
+     "lower_fine": -0.03589555258989192,
+     "point": -0.016304347826086918,
+     "version": "as_negative"
+    },
+    "fleiss_kappa_complete_units": {
+     "kappa": -0.010362694300516605,
+     "n_units": 39
+    },
+    "impute": {
+     "as_negative": {
+      "decision_lo": -0.03685175211896523,
+      "lower_fine": -0.03589555258989192,
+      "point": -0.016304347826086918
+     },
+     "as_positive": {
+      "decision_lo": 0.07843526170951426,
+      "lower_fine": 0.1958298728143883,
+      "point": 0.362298195631529
+     },
+     "opposite_majority": {
+      "decision_lo": 0.008241930232451122,
+      "lower_fine": 0.05731236761960687,
+      "point": 0.2176229508196721
+     }
+    },
+    "n_split_units": 36,
+    "per_rater": {
+     "P02": {
+      "n_judged": 61,
+      "positive": 0.0,
+      "unjudgeable": 0.35106382978723405
+     },
+     "P03": {
+      "n_judged": 43,
+      "positive": 0.09302325581395349,
+      "unjudgeable": 0.5425531914893617
+     },
+     "P04": {
+      "n_judged": 71,
+      "positive": 0.028169014084507043,
+      "unjudgeable": 0.24468085106382978
+     },
+     "P05": {
+      "n_judged": 62,
+      "positive": 0.0,
+      "unjudgeable": 0.3404255319148936
+     },
+     "P08": {
+      "n_judged": 67,
+      "positive": 0.014925373134328358,
+      "unjudgeable": 0.2872340425531915
+     }
+    },
+    "pneg": 0.9884836852207294,
+    "ppos": 0.0
+   },
+   "state": "low_confirmed",
+   "state_fine_version": "low_confirmed",
+   "state_fine_version_first_rule": "low_confirmed",
+   "state_first_rule": "low_confirmed",
+   "threshold": "primary",
+   "threshold_second": 0.4,
+   "twoway": {
+    "B": 2000,
+    "form": "percentile",
+    "hi": 1.0,
+    "lo": -0.018460240008747467,
+    "n_undefined": 216,
+    "point": -0.013698630136986356,
+    "se": 0.3408508836957876
+   },
+   "twoway_lower_above_gate": false,
+   "twoway_upper_below_gate": false,
+   "why": "na_above_cap",
+   "why_first_rule": "na_above_cap"
+  },
+  "E0d": {
+   "alpha": {
+    "coarse": {
+     "B": 10000,
+     "K": 14,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.6317892371695467,
+     "lo": 0.2699651487953655,
+     "n_undefined": 0,
+     "point": 0.4508771929824561,
+     "se": 0.08374128352857194
+    },
+    "fine": {
+     "B": 10000,
+     "K": 23,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.6210892747613427,
+     "lo": 0.2806651112035695,
+     "n_undefined": 0,
+     "point": 0.4508771929824561,
+     "se": 0.08207449357106152
+    },
+    "n_pairable_values": 314,
+    "n_units_pairable": 68,
+    "point": 0.4508771929824561,
+    "video": {
+     "B": 10000,
+     "form": "percentile",
+     "hi": 0.585739792165763,
+     "lo": 0.301523976078132,
+     "n_undefined": 0,
+     "point": 0.4508771929824561,
+     "se": 0.07190251056122463
+    }
+   },
+   "decision_hi": 0.6317892371695467,
+   "decision_lo": 0.2699651487953655,
+   "decision_parts": 2,
+   "flags": [],
+   "general_sentence_allowed": false,
+   "item": "E0d",
+   "n_units": 92,
+   "na_cap": 0.02,
+   "na_proportion": 0.30434782608695654,
+   "near_boundary": {
+    "first": false,
+    "second": false
+   },
+   "route": null,
+   "sentences": [
+    "W4",
+    "W7"
+   ],
+   "sentences_first_rule": [
+    "W4",
+    "W7"
+   ],
+   "side": {
+    "alpha_3cat": 0.561971851506498,
+    "alpha_ordinal_3grade": 0.5056991158639534,
+    "conservative": {
+     "lower": 0.057313269538593836,
+     "lower_fine": 0.09171978383610116,
+     "point": 0.24861376523291878,
+     "version": "opposite_majority"
+    },
+    "fleiss_kappa_complete_units": {
+     "kappa": 0.34411804521456596,
+     "n_units": 51
+    },
+    "impute": {
+     "as_negative": {
+      "decision_lo": 0.1578937378492807,
+      "lower_fine": 0.1674968674334168,
+      "point": 0.3299031476997578
+     },
+     "as_positive": {
+      "decision_lo": 0.2965240945000449,
+      "lower_fine": 0.30006543552186626,
+      "point": 0.445456152758133
+     },
+     "opposite_majority": {
+      "decision_lo": 0.057313269538593836,
+      "lower_fine": 0.09171978383610116,
+      "point": 0.24861376523291878
+     }
+    },
+    "n_split_units": 23,
+    "per_rater": {
+     "P02": {
+      "n_judged": 66,
+      "positive": 0.22727272727272727,
+      "unjudgeable": 0.2826086956521739
+     },
+     "P03": {
+      "n_judged": 54,
+      "positive": 0.7407407407407407,
+      "unjudgeable": 0.41304347826086957
+     },
+     "P04": {
+      "n_judged": 73,
+      "positive": 0.3150684931506849,
+      "unjudgeable": 0.20652173913043478
+     },
+     "P05": {
+      "n_judged": 63,
+      "positive": 0.2857142857142857,
+      "unjudgeable": 0.31521739130434784
+     },
+     "P08": {
+      "n_judged": 64,
+      "positive": 0.34375,
+      "unjudgeable": 0.30434782608695654
+     }
+    },
+    "pneg": 0.7926509186351706,
+    "ppos": 0.6183574879227053
+   },
+   "state": "indeterminate",
+   "state_fine_version": "indeterminate",
+   "state_fine_version_first_rule": "indeterminate",
+   "state_first_rule": "indeterminate",
+   "threshold": "primary",
+   "threshold_second": 0.4,
+   "twoway": {
+    "B": 2000,
+    "form": "percentile",
+    "hi": 0.8588268961384847,
+    "lo": 0.3189932731719232,
+    "n_undefined": 0,
+    "point": 0.4508771929824561,
+    "se": 0.14670318716578407
+   },
+   "twoway_lower_above_gate": false,
+   "twoway_upper_below_gate": false,
+   "why": "na_above_cap",
+   "why_first_rule": "na_above_cap"
+  },
+  "G-J": {
+   "alpha": {
+    "coarse": {
+     "B": 10000,
+     "K": 24,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.7768082963061058,
+     "lo": 0.5761066944765321,
+     "n_undefined": 0,
+     "point": 0.6764574953913189,
+     "se": 0.04851010646196728
+    },
+    "fine": {
+     "B": 10000,
+     "K": 78,
+     "available": true,
+     "form": "se_t",
+     "hi": 0.7665022857647735,
+     "lo": 0.5864127050178644,
+     "n_undefined": 0,
+     "point": 0.6764574953913189,
+     "se": 0.045220133892481286
+    },
+    "n_pairable_values": 930,
+    "n_units_pairable": 186,
+    "point": 0.6764574953913189,
+    "video": {
+     "B": 10000,
+     "form": "percentile",
+     "hi": 0.7456631887410156,
+     "lo": 0.6017065685110922,
+     "n_undefined": 0,
+     "point": 0.6764574953913189,
+     "se": 0.036581809958999865
+    }
+   },
+   "decision_hi": 0.7768082963061058,
+   "decision_lo": 0.5761066944765321,
+   "decision_parts": 2,
+   "flags": [],
+   "general_sentence_allowed": false,
+   "item": "G-J",
+   "n_units": 186,
+   "na_cap": 0.02,
+   "na_proportion": 0.0,
+   "route": 1,
+   "sentences": [
+    "W1",
+    "W7"
+   ],
+   "sentences_first_rule": [
+    "W1",
+    "W7"
+   ],
+   "side": {
+    "fleiss_kappa_complete_units": {
+     "kappa": 0.6761092257415784,
+     "n_units": 186
+    },
+    "per_rater": {
+     "P02": {
+      "n_judged": 186,
+      "positive": 0.3172043010752688,
+      "unjudgeable": 0.0
+     },
+     "P03": {
+      "n_judged": 186,
+      "positive": 0.478494623655914,
+      "unjudgeable": 0.0
+     },
+     "P04": {
+      "n_judged": 186,
+      "positive": 0.22580645161290322,
+      "unjudgeable": 0.0
+     },
+     "P05": {
+      "n_judged": 186,
+      "positive": 0.3279569892473118,
+      "unjudgeable": 0.0
+     },
+     "P08": {
+      "n_judged": 186,
+      "positive": 0.2956989247311828,
+      "unjudgeable": 0.0
+     }
+    },
+    "pneg": 0.8934294871794872,
+    "ppos": 0.7826797385620915
+   },
+   "state": "pass",
+   "state_fine_version": "pass",
+   "state_fine_version_first_rule": "pass",
+   "state_first_rule": "pass",
+   "threshold": "primary",
+   "threshold_second": null,
+   "twoway": {
+    "B": 2000,
+    "form": "percentile",
+    "hi": 0.9046031391368217,
+    "lo": 0.5884281265047013,
+    "n_undefined": 0,
+    "point": 0.6764574953913189,
+    "se": 0.0886136619734886
+   },
+   "twoway_lower_above_gate": true,
+   "twoway_upper_below_gate": false,
+   "why": null,
+   "why_first_rule": null
+  }
+ },
+ "gn": {},
+ "items": {
+  "ARM_ASSIST": {
+   "alpha": null,
+   "coarse": {
+    "hi": null,
+    "lo": null
+   },
+   "exercise": "arm",
+   "interval_hi": null,
+   "interval_lo": null,
+   "interval_parts": 2,
+   "majority_neg": 63,
+   "majority_pos": 0,
+   "n_units": 94,
+   "na_proportion": 0.35319148936170214,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": null,
+    "lo": null
+   }
+  },
+  "ARM_DROP": {
+   "alpha": 0.15545060999606441,
+   "coarse": {
+    "hi": 0.2911386677548444,
+    "lo": 0.019762552237284375
+   },
+   "exercise": "arm",
+   "interval_hi": 0.2911386677548444,
+   "interval_lo": 0.019762552237284375,
+   "interval_parts": 2,
+   "majority_neg": 46,
+   "majority_pos": 10,
+   "n_units": 94,
+   "na_proportion": 0.35319148936170214,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.24856829948227793,
+    "lo": 0.052126461258275684
+   }
+  },
+  "ARM_MOMENTUM": {
+   "alpha": 0.012078830260648488,
+   "coarse": {
+    "hi": 0.07633243984461438,
+    "lo": -0.052174779323317405
+   },
+   "exercise": "arm",
+   "interval_hi": 0.09171519188955377,
+   "interval_lo": -0.052174779323317405,
+   "interval_parts": 2,
+   "majority_neg": 63,
+   "majority_pos": 0,
+   "n_units": 94,
+   "na_proportion": 0.35319148936170214,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.09171519188955377,
+    "lo": -0.0443551827590004
+   }
+  },
+  "ARM_PAUSE": {
+   "alpha": 0.5167378917378918,
+   "coarse": {
+    "hi": 0.8627834776255505,
+    "lo": 0.17069230585023293
+   },
+   "exercise": "arm",
+   "interval_hi": 0.8627834776255505,
+   "interval_lo": 0.17069230585023293,
+   "interval_parts": 2,
+   "majority_neg": 57,
+   "majority_pos": 4,
+   "n_units": 94,
+   "na_proportion": 0.3553191489361702,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.7275606607505908,
+    "lo": 0.20161804201862696
+   }
+  },
+  "ARM_PLANE": {
+   "alpha": 0.1339285714285714,
+   "coarse": {
+    "hi": 0.38462783893553715,
+    "lo": -0.11677069607839435
+   },
+   "exercise": "arm",
+   "interval_hi": 0.444358365895924,
+   "interval_lo": -0.11677069607839435,
+   "interval_parts": 2,
+   "majority_neg": 63,
+   "majority_pos": 0,
+   "n_units": 94,
+   "na_proportion": 0.3638297872340426,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.444358365895924,
+    "lo": -0.04878646580583456
+   }
+  },
+  "ARM_SHOULDER": {
+   "alpha": 0.15385849510669025,
+   "coarse": {
+    "hi": 0.24294314794232616,
+    "lo": 0.06477384227105434
+   },
+   "exercise": "arm",
+   "interval_hi": 0.25963857164102644,
+   "interval_lo": 0.03148425787106446,
+   "interval_parts": 2,
+   "majority_neg": 60,
+   "majority_pos": 3,
+   "n_units": 94,
+   "na_proportion": 0.3595744680851064,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.25963857164102644,
+    "lo": 0.03148425787106446
+   }
+  },
+  "ARM_TRUNK": {
+   "alpha": 0.0672268907563025,
+   "coarse": {
+    "hi": 0.2553005314286631,
+    "lo": -0.1208467499160581
+   },
+   "exercise": "arm",
+   "interval_hi": 0.2553005314286631,
+   "interval_lo": -0.1208467499160581,
+   "interval_parts": 2,
+   "majority_neg": 62,
+   "majority_pos": 1,
+   "n_units": 94,
+   "na_proportion": 0.35319148936170214,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.20260509530635157,
+    "lo": -0.04958824218978963
+   }
+  },
+  "KNEE_ABDUCT": {
+   "alpha": 0.4251507920726454,
+   "coarse": {
+    "hi": 0.5753707267002091,
+    "lo": 0.27493085744508167
+   },
+   "exercise": "knee",
+   "interval_hi": 0.5753707267002091,
+   "interval_lo": 0.2600582021027857,
+   "interval_parts": 2,
+   "majority_neg": 48,
+   "majority_pos": 14,
+   "n_units": 92,
+   "na_proportion": 0.3173913043478261,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.5730775542646463,
+    "lo": 0.2600582021027857
+   }
+  },
+  "KNEE_DROP": {
+   "alpha": 0.36117631716223264,
+   "coarse": {
+    "hi": 0.537358013053396,
+    "lo": 0.18499462127106928
+   },
+   "exercise": "knee",
+   "interval_hi": 0.537358013053396,
+   "interval_lo": 0.18499462127106928,
+   "interval_parts": 2,
+   "majority_neg": 33,
+   "majority_pos": 31,
+   "n_units": 92,
+   "na_proportion": 0.3217391304347826,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.4807321652777544,
+    "lo": 0.23852725445721126
+   }
+  },
+  "KNEE_HAND": {
+   "alpha": null,
+   "coarse": {
+    "hi": null,
+    "lo": null
+   },
+   "exercise": "knee",
+   "interval_hi": null,
+   "interval_lo": null,
+   "interval_parts": 2,
+   "majority_neg": 65,
+   "majority_pos": 0,
+   "n_units": 92,
+   "na_proportion": 0.30434782608695654,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": null,
+    "lo": null
+   }
+  },
+  "KNEE_MOMENTUM": {
+   "alpha": 0.22605485790988888,
+   "coarse": {
+    "hi": 0.3545418789890538,
+    "lo": 0.09756783683072395
+   },
+   "exercise": "knee",
+   "interval_hi": 0.3545418789890538,
+   "interval_lo": 0.09100865925308532,
+   "interval_parts": 2,
+   "majority_neg": 51,
+   "majority_pos": 12,
+   "n_units": 92,
+   "na_proportion": 0.30434782608695654,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.3441589831647501,
+    "lo": 0.09100865925308532
+   }
+  },
+  "KNEE_OTHERLEG": {
+   "alpha": 1.0,
+   "coarse": {
+    "hi": 1.0,
+    "lo": 1.0
+   },
+   "exercise": "knee",
+   "interval_hi": 1.0,
+   "interval_lo": 1.0,
+   "interval_parts": 2,
+   "majority_neg": 64,
+   "majority_pos": 1,
+   "n_units": 92,
+   "na_proportion": 0.30434782608695654,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 1.0,
+    "lo": 1.0
+   }
+  },
+  "KNEE_TRUNK": {
+   "alpha": 0.5357903357903357,
+   "coarse": {
+    "hi": 0.7238876898074538,
+    "lo": 0.3476929817732177
+   },
+   "exercise": "knee",
+   "interval_hi": 0.7238876898074538,
+   "interval_lo": 0.3476929817732177,
+   "interval_parts": 2,
+   "majority_neg": 29,
+   "majority_pos": 35,
+   "n_units": 92,
+   "na_proportion": 0.3065217391304348,
+   "note": "기술(관문 아님) — 판정 · 문장 없음",
+   "video": {
+    "hi": 0.6512551190214823,
+    "lo": 0.40335606057313994
+   }
+  }
+ },
+ "meta": {
+  "code_sha256": "0fa86dd97b13609227a2c130c114bc2f847e147fa5eb1b2d39443633dbcc3558",
+  "code_version": "0.1.0",
+  "config_sha256": "91f2aa69f1dc00f6079de860bb721d45e15112deada2a8be89624bcf5811d0f3",
+  "redesign_sha16": "cfb0db27acb0c8be",
+  "seed_f1": 9191490412135926129,
+  "seed_f2": 12240632254722191211,
+  "undecided_switches": []
+ },
+ "panel": [
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P08"
+ ],
+ "routes": {
+  "E0a": null,
+  "E0b": null,
+  "E0c": null,
+  "E0d": null,
+  "G-J": 1
+ },
+ "states": {
+  "E0a": "low_confirmed",
+  "E0b": "indeterminate",
+  "E0c": "low_confirmed",
+  "E0d": "indeterminate",
+  "G-J": "pass"
+ },
+ "states_first_rule": {
+  "E0a": "low_confirmed",
+  "E0b": "indeterminate",
+  "E0c": "low_confirmed",
+  "E0d": "indeterminate",
+  "G-J": "pass"
+ }
+}

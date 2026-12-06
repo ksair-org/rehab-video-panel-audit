@@ -1,0 +1,7 @@
+version,stratum,K,n_units,min,median,max,cv,cv_below_0_23
+coarse,all,24,186,1,3.0000,57,1.5336,False
+coarse,arm,14,94,1,2.5000,35,1.3397,False
+coarse,knee,14,92,1,4.0000,22,0.9481,False
+fine,all,78,186,1,1.0000,13,1.0537,False
+fine,arm,55,94,1,1.0000,10,0.9959,False
+fine,knee,23,92,1,3.0000,13,0.8209,False

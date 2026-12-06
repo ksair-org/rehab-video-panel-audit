@@ -1,0 +1,383 @@
+{
+ "provenance": {
+  "analysis_code": {
+   "analysis/__init__.py": "4ed056fc779b9f3ee549df0622f60602329731f1d22c05417d68734a1068cfe6",
+   "analysis/agreement.py": "356e11ce83ee3b529dc5d64371b6ae322f926745ddcbd85dc19a57eaf8ea75b6",
+   "analysis/calibration.py": "82814fd25ec44b4e65c4db64e0971211615f1b53c4bb4404541ad27f3b39fbef",
+   "analysis/codes.py": "390706cce12a5e389bd24e1da35821b43a022b8b997bf65a76b463983ecf0b4f",
+   "analysis/config.py": "90324b338242342a53954e547fefa9da78341e2ee96cbeca3888715a6aade9b4",
+   "analysis/io_tool.py": "dfa765a13ee9afbda2dfa1d88fe65029c28f1723aefb01e0ea375e1ff5e72bce",
+   "analysis/panel.py": "6a425a7610d753031089cfc3906fc92ada5cefd725451343cdd4e0cacf203809",
+   "분석_설정.json": "2b88a35e5014dd838eec61b724ff79b5ba7a8e92bb4cbeb01f16d0ccf0991170"
+  },
+  "config_sha256": "11f3ac03f868729a83b331479130c8a334252aec8c5921ffcc16fa650a4eba06",
+  "created_at": "2026-11-23T21:15:27+09:00",
+  "f1a_stamp_check": {
+   "list_found": true,
+   "match": [
+    "D_분석코드/analysis/__init__.py",
+    "D_분석코드/analysis/agreement.py",
+    "D_분석코드/analysis/calibration.py",
+    "D_분석코드/analysis/codes.py",
+    "D_분석코드/analysis/config.py",
+    "D_분석코드/analysis/io_tool.py",
+    "D_분석코드/analysis/panel.py",
+    "D_분석코드/분석_설정.json",
+    "../평가도구_2026-11-14/dist/_통과판/180fce9bc9986901/rubric_v2_초안.json"
+   ],
+   "mismatch": [],
+   "not_listed": []
+  },
+  "inputs": {
+   "decisions": {
+    "name": "보정_결정.json",
+    "sha256": "235fdc1b4502f3d6e496e055942d0d53f7e8acd476620bd8a8da3729e28fbe13"
+   },
+   "judgments": {
+    "files": {
+     "결과_P01_채택_20261123-044432.json": "3aada5e0f05ea764b7155b6a5879b8a8a5ce9fbd93075537f413b24351d3541a",
+     "결과_P02_채택_20261123-044432.json": "9a6854c5452fa9357ac98f91b0fb2d294426b449c07b7a732b91a6b3b4a8b4b6",
+     "결과_P03_채택_20261123-044432.json": "18a0947396b47e23d63ede15d528fdac13661a309fb4e7259b3162d13ad7ba4c",
+     "결과_P04_채택_20261123-044432.json": "01867de21185b03a7f7c5b00eb053e5d707d331c7eae965ae1adfeef17a074c9",
+     "결과_P05_채택_20261123-044432.json": "68f5490ddd55f505e829af545fcc458971d8a224d384c292e1cfafa8dca7b271",
+     "결과_P06_채택_20261123-044432.json": "334029eb93e4192c9ad54f4413a58a22cb5ac1db13158a58675c84bc4c309d87",
+     "결과_P07_채택_20261123-044432.json": "300a97f189bd089730b67419f6b308a7f9c08d6f62546fd75025b9cd527ebe87",
+     "결과_P08_채택_20261123-044432.json": "a26bfd96df62d920fc8cae0e20c518397d03ba486469b00e6b9968b1f72aad87",
+     "결과_P09_채택_20261123-044432.json": "fa3205523405798aaadda5691b9e2c56c6e99742a1607f3eb0e421716530b20b",
+     "회차_대장_20261123-044432.csv": "6bfbb23d5822770a5dd1b560fdde0b145a605f34091f9b0fd35a587748f32e59"
+    },
+    "folder": "export_1123",
+    "mode": "export"
+   },
+   "key": {
+    "name": "열쇠_9191490412135926129.csv",
+    "sha256": "38c5da144f56924b3655b98e89cc933996c5dc4d96dbdd1d89118de362b5ba14"
+   },
+   "table": {
+    "name": "입력표.csv",
+    "sha256": "14b502ca4639808e1d64c0fac1628258dfaa613372f939584282ea66b14e7649"
+   }
+  },
+  "note2_stamp_check": {
+   "list": "F1a_추가쪽지2_지문목록.sha256",
+   "list_found": true,
+   "match": [
+    "B_평가자_글/07_보정_되먹임_틀.1바퀴.md"
+   ],
+   "mismatch": [],
+   "not_listed": []
+  },
+  "python": "3.11.6",
+  "rubric": {
+   "file": "_통과판/180fce9bc9986901/rubric_v2_초안.json",
+   "sha256": "a74467b3c0ad068b3feec4af2b3b7ab18decf30bc099260508c2c34e50f1c446",
+   "version": "v2-초안-0.4 (2026-11-15 · 교수님 임상 검토 반영)"
+  },
+  "script": "보정_판정.py",
+  "script_sha256": "844c701de9344d33a4537cc16649ae281105c7e30b489878c3c255ef0c2dd782",
+  "template": {
+   "block_sha256": "fe26fb706b657347c5c7129fd2a25e72033a94a937ae3d4b616b4562b97da846",
+   "file": "07_보정_되먹임_틀.1바퀴.md",
+   "round": 1,
+   "sha256": "d951c23416db0b20e37c252f9af233df418c22cb0d77eb031f6663d1d040e9b6"
+  }
+ },
+ "result": {
+  "checks": {
+   "ai_confirm_false": [],
+   "cal_rounds_used": 9,
+   "dup_units_resolved": 0,
+   "export_rubric": {
+    "match": true,
+    "n_distinct": 1
+   },
+   "key_columns_dropped_forbidden": [
+    "package_id",
+    "video_path",
+    "stratum",
+    "label"
+   ],
+   "key_columns_read": [
+    "rater",
+    "bundle",
+    "bundle_title",
+    "seq",
+    "video_id",
+    "copy_version",
+    "row_id",
+    "exercise",
+    "is_retest",
+    "retest_of_row",
+    "source_sha256",
+    "dup_group_size"
+   ],
+   "path_kind": "export",
+   "rounds": {
+    "dropped": {},
+    "kept": 46
+   },
+   "rounds_total": 46,
+   "same_save_twice": 0,
+   "table_columns_dropped": [
+    "video_path",
+    "stratum",
+    "copy_version",
+    "retest_of",
+    "label"
+   ],
+   "table_columns_dropped_forbidden": [
+    "video_path",
+    "stratum",
+    "label"
+   ],
+   "table_columns_read": [
+    "row_id",
+    "exercise",
+    "bundle"
+   ],
+   "unknown_item_keys": []
+  },
+  "decisions": {
+   "as_given": {
+    "band_positive": "E0d 주 = little·half / 2차 = little (자리값)",
+    "calib_rate_items": "judgment_items",
+    "dup_policy": "first_seen",
+    "min_lift_tie": "round3|either",
+    "same_save_twice": "refuse_if_differ"
+   },
+   "required": [
+    "band_positive",
+    "calib_rate_items",
+    "dup_policy",
+    "min_lift_tie",
+    "same_save_twice"
+   ],
+   "values": {
+    "band_positive": {
+     "E0c": {
+      "primary": [
+       "below"
+      ],
+      "secondary": [
+       "below"
+      ]
+     },
+     "E0d": {
+      "primary": [
+       "little",
+       "half"
+      ],
+      "secondary": [
+       "little"
+      ]
+     }
+    },
+    "calib_rate_items": "judgment_items",
+    "dup_policy": "first_seen",
+    "min_lift_tie": "round3|either",
+    "same_save_twice": "refuse_if_differ"
+   },
+   "where": {
+    "band_positive": "io_tool.build_panel 411행 → encode · _grade_code 289행(범위 띠 E0c · E0d 의 어느 보기가 양성인가 · 모호 M-02)",
+    "calib_rate_items": "calibration.pass_rule 60 · 73행 → rater_rates 40행(양성 · 판정 불가 비율을 어느 쌓은 줄에서 세나 · 모호 M-32)",
+    "dup_policy": "io_tool.build_panel 412행 → 449–462행(한 평가자가 같은 단위를 두 사본으로 본 때만 쓰인다 · 모호 M-01)",
+    "min_lift_tie": "calibration.min_lift_choice 77행(두 수준 칸이 없어도 맨 먼저 읽는다 · 모호 M-31)",
+    "same_save_twice": "io_tool.build_records 388행 → _resolve_same_save 361–379행(한 회차에 같은 (번호 · 판) 기록이 둘일 때만 쓰인다 · 모호 M-24)"
+   }
+  },
+  "feedback_date_filled": false,
+  "feedback_files": {
+   "되먹임_1바퀴_P01.md": "7ff0611a5fe01322e7c814d0199746ea4fe2482116a9adcbe390125a994cd64d",
+   "되먹임_1바퀴_P02.md": "cc5cc575bde220ef56e17dff38377418ace45e7cf1c1a11c4fcda5026a61bd5e",
+   "되먹임_1바퀴_P03.md": "4e40edea7155fd45b84400ada2556928eb83517d2f81c134b3453b54357db703",
+   "되먹임_1바퀴_P04.md": "f64c7028858afc12335c8dab35cb17c3d8518b1cbd6646f6d3e4034ef23d6971",
+   "되먹임_1바퀴_P05.md": "d5cb11c109fc914b8c172c46e23110f7bdc8e499b9ebac450ec90f633381cdec",
+   "되먹임_1바퀴_P06.md": "02821c4cc979c9c9543e9603362b4ce31416cff111c1efd3a73661a6e9124b2b",
+   "되먹임_1바퀴_P07.md": "e3b57607f7429b179722975232d445b8fd80c8d8ea1048c45958834bb4c3a58a",
+   "되먹임_1바퀴_P08.md": "f34f1d9cda5728b9d047bc2bd87aab5834443f384f88d9b42b2c70624304cabf",
+   "되먹임_1바퀴_P09.md": "f18a148a7f8cee61cc46cd007430d7e176fd71af0955ef1d26744d8a785a3580"
+  },
+  "judgment": {
+   "alpha_ok": false,
+   "alpha_stacked": 0.38655265583552045,
+   "bundle_title": "연습 1바퀴",
+   "calib_gate": {
+    "round1": "fail"
+   },
+   "feedback_by_rater": {
+    "P01": {
+     "positive_minus_median": 0.12,
+     "unjudgeable_minus_median": -0.2
+    },
+    "P02": {
+     "positive_minus_median": 0.0,
+     "unjudgeable_minus_median": -0.033333333333333354
+    },
+    "P03": {
+     "positive_minus_median": 0.41565217391304343,
+     "unjudgeable_minus_median": 0.033333333333333326
+    },
+    "P04": {
+     "positive_minus_median": 0.05333333333333329,
+     "unjudgeable_minus_median": 0.0
+    },
+    "P05": {
+     "positive_minus_median": -0.12615384615384617,
+     "unjudgeable_minus_median": -0.06666666666666668
+    },
+    "P06": {
+     "positive_minus_median": -0.1966666666666667,
+     "unjudgeable_minus_median": 0.0
+    },
+    "P07": {
+     "positive_minus_median": -0.04666666666666669,
+     "unjudgeable_minus_median": -0.2
+    },
+    "P08": {
+     "positive_minus_median": 0.03818181818181815,
+     "unjudgeable_minus_median": 0.06666666666666665
+    },
+    "P09": {
+     "positive_minus_median": -0.15500000000000003,
+     "unjudgeable_minus_median": 0.0
+    }
+   },
+   "median_positive": 0.28,
+   "median_unjudgeable": 0.2,
+   "min_lift": {
+    "alpha": {},
+    "choice": "L1",
+    "why": "two_level_columns_absent"
+   },
+   "n_raters_outside_band": 1,
+   "n_stacked_rows": 42,
+   "not_submitted": {
+    "adopted_but_no_done": [],
+    "n": 3,
+    "no_adopted_round": [
+     "P10",
+     "P11",
+     "P12"
+    ],
+    "raters": [
+     "P10",
+     "P11",
+     "P12"
+    ]
+   },
+   "panel": {
+    "n_raters": 9,
+    "n_units": 12,
+    "raters": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08",
+     "P09"
+    ],
+    "units_by_exercise": {
+     "arm": 6,
+     "knee": 6
+    }
+   },
+   "passed": false,
+   "rate_items": "judgment_items",
+   "rates_by_rater": {
+    "P01": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.4,
+     "positive_minus_median": 0.12,
+     "unjudgeable": 0.0,
+     "unjudgeable_minus_median": -0.2
+    },
+    "P02": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.28,
+     "positive_minus_median": 0.0,
+     "unjudgeable": 0.16666666666666666,
+     "unjudgeable_minus_median": -0.033333333333333354
+    },
+    "P03": {
+     "inside_band": false,
+     "n_done": 12,
+     "positive": 0.6956521739130435,
+     "positive_minus_median": 0.41565217391304343,
+     "unjudgeable": 0.23333333333333334,
+     "unjudgeable_minus_median": 0.033333333333333326
+    },
+    "P04": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.3333333333333333,
+     "positive_minus_median": 0.05333333333333329,
+     "unjudgeable": 0.2,
+     "unjudgeable_minus_median": 0.0
+    },
+    "P05": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.15384615384615385,
+     "positive_minus_median": -0.12615384615384617,
+     "unjudgeable": 0.13333333333333333,
+     "unjudgeable_minus_median": -0.06666666666666668
+    },
+    "P06": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.08333333333333333,
+     "positive_minus_median": -0.1966666666666667,
+     "unjudgeable": 0.2,
+     "unjudgeable_minus_median": 0.0
+    },
+    "P07": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.23333333333333334,
+     "positive_minus_median": -0.04666666666666669,
+     "unjudgeable": 0.0,
+     "unjudgeable_minus_median": -0.2
+    },
+    "P08": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.3181818181818182,
+     "positive_minus_median": 0.03818181818181815,
+     "unjudgeable": 0.26666666666666666,
+     "unjudgeable_minus_median": 0.06666666666666665
+    },
+    "P09": {
+     "inside_band": true,
+     "n_done": 12,
+     "positive": 0.125,
+     "positive_minus_median": -0.15500000000000003,
+     "unjudgeable": 0.2,
+     "unjudgeable_minus_median": 0.0
+    }
+   },
+   "round": 1,
+   "test_links_excluded": [
+    "T01",
+    "T02",
+    "T03"
+   ],
+   "thresholds": {
+    "calib_alpha": 0.4,
+    "flag_band": 0.2
+   }
+  },
+  "switches_read": [
+   "band_positive",
+   "calib_rate_items",
+   "dup_policy",
+   "min_lift_tie",
+   "same_save_twice"
+  ]
+ },
+ "schema": "calib-judgment/0.1"
+}

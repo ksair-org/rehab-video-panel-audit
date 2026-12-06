@@ -1,0 +1,2 @@
+hypothesis,estimate,p,holm_rank,holm_level,rejected,interval_decision,decisions_agree,state
+H2,0.5238,0.0000,1,0.0125,True,True,True,held

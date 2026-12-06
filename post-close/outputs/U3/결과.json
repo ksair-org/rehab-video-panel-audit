@@ -1,0 +1,630 @@
+{
+ "C1": {
+  "cluster": {
+   "B": 2000,
+   "K": 24,
+   "form": "se_t",
+   "hi": 0.16657854452410942,
+   "lo": -0.47895449281185126,
+   "n_undefined": 0,
+   "point": -0.15618797414387092,
+   "se": 0.15602703755436717
+  },
+  "m": 5,
+  "mean_D": -0.15618797414387092,
+  "orig_below_all_raters": false,
+  "orig_kappa_mean": 0.14933875811136765,
+  "orig_percentile_among_raters": 0.2,
+  "rater_kappa_summary": {
+   "max": 0.5165714285714285,
+   "median": 0.2853236098450318,
+   "min": 0.13039934800325984
+  },
+  "sentences": [
+   "N0"
+  ],
+  "upper": 0.16657854452410942,
+  "video": {
+   "B": 2000,
+   "form": "percentile",
+   "hi": 0.05588029573867151,
+   "lo": -0.3618151159047787,
+   "n_undefined": 0,
+   "point": -0.15618797414387092,
+   "se": 0.10680149715490066
+  }
+ },
+ "C1_columns": {
+  "scope": "8-4: C1 에는 ② ③ ⑤ ⑥ ⑨ — ④ ⑧ 은 붙지 않고 세 상태(D25)도 C1 에는 없다",
+  "①": {
+   "direction": true,
+   "value": -0.15618797414387092
+  },
+  "②": {
+   "direction": true,
+   "flip": false,
+   "method": "monte_carlo",
+   "n_half_summed_over_versions": {
+    "m_u_0": 0,
+    "m_u_1_2": 42,
+    "tie": 111
+   },
+   "uncertain": "half",
+   "value": -0.10213598012809541
+  },
+  "③": {
+   "flip": false,
+   "k_flipped": 0,
+   "m": 6,
+   "raters": {
+    "basis": "main_plus_dropped_for_odd",
+    "note": "F1b odd-rule fix (2026-11-22): the rater removed by the F1a seed for an odd majority enters leave-one-out (F1a ¶3.1 · redesign v0.4 269)",
+    "raters_n": 6
+   },
+   "versions": {
+    "P02": {
+     "direction": true,
+     "value": -0.09333352916498729
+    },
+    "P03": {
+     "direction": true,
+     "value": -0.09660524275265076
+    },
+    "P04": {
+     "direction": true,
+     "value": -0.04209793232849228
+    },
+    "P05": {
+     "direction": true,
+     "value": -0.10477313929549115
+    },
+    "P08": {
+     "direction": true,
+     "value": -0.11246298774928247
+    },
+    "P09": {
+     "direction": true,
+     "value": -0.15618797414387092
+    }
+   }
+  },
+  "⑤": {
+   "applicable": false,
+   "why": "E0a 는 등급이 없다(두 문턱 없음)"
+  },
+  "⑥": {
+   "available": false,
+   "label": "not done",
+   "not_done": true,
+   "why": "쪽지 5 §2 32행 — 조정을 하지 않는다(조정 목록 · 조정 묶음 없음) · 열 ⑥ 은 모든 결과에서 «not done»"
+  },
+  "⑨": {
+   "as_correct": {
+    "n_filled_summed_over_versions": 271,
+    "value": -0.3116412739647559
+   },
+   "as_incorrect": {
+    "n_filled_summed_over_versions": 271,
+    "value": 0.16624758805378415
+   }
+  }
+ },
+ "DE_star": [
+  {
+   "DE_star": 13.993484879300063,
+   "per_cluster": 7.75,
+   "result": "H2",
+   "rho_star": 1.9249607228592684,
+   "se": 0.07144344005331095,
+   "size_cv": 1.5336439685948022,
+   "theta": 0.5238095238095238
+  }
+ ],
+ "H2": {
+  "K": 24,
+  "ci95": {
+   "cluster": [
+    0.37601750782872495,
+    0.6716015397903226
+   ],
+   "newcombe": [
+    0.4188679818630153,
+    0.6167999800477322
+   ],
+   "wide": [
+    0.37601750782872495,
+    0.6716015397903226
+   ]
+  },
+  "cluster_se": 0.07144344005331095,
+  "count_unc_j": false,
+  "decisions_agree": true,
+  "diff": 0.5238095238095238,
+  "gated_by_GJ": false,
+  "interval_decision": true,
+  "lower": {
+   "0.0125": {
+    "cluster": 0.35249708037236427,
+    "low": 0.35249708037236427,
+    "newcombe": 0.40119357173407405
+   },
+   "0.0250": {
+    "cluster": 0.37601750782872495,
+    "low": 0.37601750782872495,
+    "newcombe": 0.4188679818630153
+   }
+  },
+  "mdd": 0.20905687724365243,
+  "n1": 105.0,
+  "n2": 81.0,
+  "p": 9.260322287111495e-08,
+  "p1": 0.5238095238095238,
+  "p2": 0.0,
+  "p_cluster": 9.260322287111495e-08,
+  "p_decision": true,
+  "p_newcombe": 1e-12,
+  "p_ungated": 9.260322287111495e-08,
+  "reason_set": "non_occlusion",
+  "x1": 55.0,
+  "x2": 0.0
+ },
+ "H2_columns": {
+  "①": {
+   "diff": 0.5238095238095238,
+   "positive": true
+  },
+  "②": {
+   "diff": 0.5185185185185185,
+   "flip": false,
+   "n_half": 0,
+   "n_half_by_reason": {
+    "m_u_0": 0,
+    "m_u_1_2": 0,
+    "tie": 0
+   },
+   "positive": true,
+   "why_no_half": "8-4 ②(H2) = 가림 아닌 이유의 판정 불가 표 비율(분모 m) — 0.5 규칙이 닿지 않는다"
+  },
+  "③": {
+   "flip": false,
+   "k_flipped": 0,
+   "m": 6,
+   "raters": {
+    "basis": "main_plus_dropped_for_odd",
+    "note": "F1b odd-rule fix (2026-11-22): the rater removed by the F1a seed for an odd majority enters leave-one-out (F1a ¶3.1 · redesign v0.4 269)",
+    "raters_n": 6
+   },
+   "versions": {
+    "P02": {
+     "diff": 0.5047619047619047,
+     "positive": true
+    },
+    "P03": {
+     "diff": 0.49523809523809526,
+     "positive": true
+    },
+    "P04": {
+     "diff": 0.5428571428571428,
+     "positive": true
+    },
+    "P05": {
+     "diff": 0.4857142857142857,
+     "positive": true
+    },
+    "P08": {
+     "diff": 0.5333333333333333,
+     "positive": true
+    },
+    "P09": {
+     "diff": 0.5238095238095238,
+     "positive": true
+    }
+   }
+  },
+  "④": {
+   "hi": 0.5606060606060606,
+   "lo": 0.4868421052631579,
+   "n_defined": 1000,
+   "reps": 1000
+  },
+  "⑤": {
+   "applicable": false,
+   "why": "G-J 는 등급이 없다"
+  },
+  "⑥": {
+   "available": false,
+   "label": "not done",
+   "not_done": true,
+   "why": "쪽지 5 §2 32행 — 조정을 하지 않는다(조정 목록 · 조정 묶음 없음) · 열 ⑥ 은 모든 결과에서 «not done» · G-J 는 조정 대상 문항도 아니었다(A-5.5 대상 = E0a–E0d · 3의 5 문항)"
+  },
+  "⑧": {
+   "diff": 0.6607142857142857,
+   "lower": 0.36563966351797145,
+   "n": 127,
+   "rejected": true
+  },
+  "⑨": {
+   "applicable": false,
+   "why": "8-4 ⑨ 는 H1 · C1 · S1 · S3 에만"
+  }
+ },
+ "H2_sensitivity": {
+  "mantel_haenszel": {
+   "ci95": [
+    0.40794562457076944,
+    0.6134975911349957
+   ],
+   "rd": 0.5107216078528826,
+   "se": 0.052437689719197364,
+   "strata_used": 16
+  },
+  "reasons_any": {
+   "K": 24,
+   "ci95": {
+    "cluster": [
+     0.37949085486699763,
+     0.6377930957502859
+    ],
+    "newcombe": [
+     0.3958554449441194,
+     0.6029113401695272
+    ],
+    "wide": [
+     0.37949085486699763,
+     0.6377930957502859
+    ]
+   },
+   "cluster_se": 0.062432332828380385,
+   "count_unc_j": false,
+   "diff": 0.508641975308642,
+   "gated_by_GJ": false,
+   "lower": {
+    "0.0125": {
+     "cluster": 0.3589370411910948,
+     "low": 0.3589370411910948,
+     "newcombe": 0.3773725715727969
+    },
+    "0.0250": {
+     "cluster": 0.37949085486699763,
+     "low": 0.37949085486699763,
+     "newcombe": 0.3958554449441194
+    }
+   },
+   "mdd": 0.18268869094766801,
+   "n1": 105.0,
+   "n2": 81.0,
+   "p": 1.5666506038358537e-08,
+   "p1": 0.5333333333333333,
+   "p2": 0.024691358024691357,
+   "p_cluster": 1.5666506038358537e-08,
+   "p_newcombe": 1e-12,
+   "p_ungated": 1.5666506038358537e-08,
+   "reason_set": "any",
+   "x1": 56.0,
+   "x2": 2.0
+  },
+  "reasons_exercise_movement": {
+   "K": 24,
+   "ci95": {
+    "cluster": [
+     0.3453818493593309,
+     0.6069991030216211
+    ],
+    "newcombe": [
+     0.3727625787361857,
+     0.5708616027586422
+    ],
+    "wide": [
+     0.3453818493593309,
+     0.6069991030216211
+    ]
+   },
+   "cluster_se": 0.0632335801595737,
+   "count_unc_j": false,
+   "diff": 0.47619047619047616,
+   "gated_by_GJ": false,
+   "lower": {
+    "0.0125": {
+     "cluster": 0.3245642510768376,
+     "low": 0.3245642510768376,
+     "newcombe": 0.35548197667916026
+    },
+    "0.0250": {
+     "cluster": 0.3453818493593309,
+     "low": 0.3453818493593309,
+     "newcombe": 0.3727625787361857
+    }
+   },
+   "mdd": 0.18503329060348095,
+   "n1": 105.0,
+   "n2": 81.0,
+   "p": 5.954884868699516e-08,
+   "p1": 0.47619047619047616,
+   "p2": 0.0,
+   "p_cluster": 5.954884868699516e-08,
+   "p_newcombe": 1e-12,
+   "p_ungated": 5.954884868699516e-08,
+   "reason_set": "exercise_movement",
+   "x1": 50.0,
+   "x2": 0.0
+  },
+  "reasons_occlusion": {
+   "K": 24,
+   "ci95": {
+    "cluster": [
+     -0.06521904249866506,
+     0.034883945496901374
+    ],
+    "newcombe": [
+     -0.07660580771202846,
+     0.030911151663944765
+    ],
+    "wide": [
+     -0.07660580771202846,
+     0.034883945496901374
+    ]
+   },
+   "cluster_se": 0.024195156194864103,
+   "count_unc_j": false,
+   "diff": -0.015167548500881832,
+   "gated_by_GJ": false,
+   "lower": {
+    "0.0125": {
+     "cluster": -0.07318451022603051,
+     "low": -0.09002731944591685,
+     "newcombe": -0.09002731944591685
+    },
+    "0.0250": {
+     "cluster": -0.06521904249866506,
+     "low": -0.07660580771202846,
+     "newcombe": -0.07660580771202846
+    }
+   },
+   "mdd": 0.07079955549097733,
+   "n1": 105.0,
+   "n2": 81.0,
+   "p": 0.7315454734380433,
+   "p1": 0.009523809523809525,
+   "p2": 0.024691358024691357,
+   "p_cluster": 0.7315454734380433,
+   "p_newcombe": 0.5,
+   "p_ungated": 0.7315454734380433,
+   "reason_set": "occlusion",
+   "x1": 1.0,
+   "x2": 2.0
+  },
+  "unc_j_counted_unjudgeable": {
+   "K": 24,
+   "ci95": {
+    "cluster": [
+     0.37601750782872495,
+     0.6716015397903226
+    ],
+    "newcombe": [
+     0.4188679818630153,
+     0.6167999800477322
+    ],
+    "wide": [
+     0.37601750782872495,
+     0.6716015397903226
+    ]
+   },
+   "cluster_se": 0.07144344005331095,
+   "count_unc_j": true,
+   "diff": 0.5238095238095238,
+   "gated_by_GJ": false,
+   "lower": {
+    "0.0125": {
+     "cluster": 0.35249708037236427,
+     "low": 0.35249708037236427,
+     "newcombe": 0.40119357173407405
+    },
+    "0.0250": {
+     "cluster": 0.37601750782872495,
+     "low": 0.37601750782872495,
+     "newcombe": 0.4188679818630153
+    }
+   },
+   "mdd": 0.20905687724365243,
+   "n1": 105.0,
+   "n2": 81.0,
+   "p": 9.260322287111495e-08,
+   "p1": 0.5238095238095238,
+   "p2": 0.0,
+   "p_cluster": 9.260322287111495e-08,
+   "p_newcombe": 1e-12,
+   "p_ungated": 9.260322287111495e-08,
+   "reason_set": "non_occlusion",
+   "x1": 55.0,
+   "x2": 0.0
+  }
+ },
+ "R": {
+  "E0c": {
+   "label_based": false,
+   "sentences": [
+    "RA1"
+   ]
+  },
+  "E0d": {
+   "label_based": false,
+   "sentences": [
+    "RA2"
+   ]
+  }
+ },
+ "R_columns": {
+  "E0c": {
+   "label_based": false
+  },
+  "E0d": {
+   "label_based": false
+  }
+ },
+ "S5": {
+  "available": false,
+  "label": "S5 re-rating (not done: amendment of 17 November 2026)",
+  "name": "short-interval re-rating",
+  "not_done": true,
+  "why": "쪽지 5 §2 31행 — 재판정을 하지 않는다(마지막 묶음 40 단위를 어느 평가자에게도 보이지 않는다) · 평가자 안 일치는 보고하지 않는다(MS24) · 결과 표의 값 칸은 비운다(§4 64행)"
+ },
+ "SC5": {
+  "SC5": false,
+  "flag_pairs": 0,
+  "flag_videos": 0,
+  "pairs": 940,
+  "sentences": [
+   "ETH1"
+  ],
+  "share": 0.0
+ },
+ "cluster_sizes": {
+  "coarse": {
+   "all": {
+    "K": 24,
+    "cv": 1.5336439685948022,
+    "eldridge_cv_below_0_23": false,
+    "max": 57,
+    "median": 3.0,
+    "min": 1,
+    "n_units": 186
+   },
+   "arm": {
+    "K": 14,
+    "cv": 1.3397499141643545,
+    "eldridge_cv_below_0_23": false,
+    "max": 35,
+    "median": 2.5,
+    "min": 1,
+    "n_units": 94
+   },
+   "knee": {
+    "K": 14,
+    "cv": 0.9480853255372403,
+    "eldridge_cv_below_0_23": false,
+    "max": 22,
+    "median": 4.0,
+    "min": 1,
+    "n_units": 92
+   }
+  },
+  "fine": {
+   "all": {
+    "K": 78,
+    "cv": 1.053708578778134,
+    "eldridge_cv_below_0_23": false,
+    "max": 13,
+    "median": 1.0,
+    "min": 1,
+    "n_units": 186
+   },
+   "arm": {
+    "K": 55,
+    "cv": 0.9959174245505064,
+    "eldridge_cv_below_0_23": false,
+    "max": 10,
+    "median": 1.0,
+    "min": 1,
+    "n_units": 94
+   },
+   "knee": {
+    "K": 23,
+    "cv": 0.8209220690651828,
+    "eldridge_cv_below_0_23": false,
+    "max": 13,
+    "median": 3.0,
+    "min": 1,
+    "n_units": 92
+   }
+  }
+ },
+ "coauthor_versions": {
+  "N": 0,
+  "versions": 0
+ },
+ "first_rule": {
+  "H1_p_used": 1.0,
+  "H2": {
+   "differs_from_amended": false,
+   "interval_decision": true,
+   "level": 0.0125,
+   "rejected": true
+  },
+  "same_as_amended": true,
+  "states": {
+   "E0a": "low_confirmed",
+   "E0b": "indeterminate",
+   "E0c": "low_confirmed",
+   "E0d": "indeterminate",
+   "G-J": "pass"
+  }
+ },
+ "holm": {
+  "H1": {
+   "level": 0.025,
+   "p": 1.0,
+   "rank": 2,
+   "rejected": false
+  },
+  "H2": {
+   "level": 0.0125,
+   "p": 9.260322287111495e-08,
+   "rank": 1,
+   "rejected": true
+  }
+ },
+ "holm_first_rule": {
+  "H1": {
+   "level": 0.025,
+   "p": 1.0,
+   "rank": 2,
+   "rejected": false
+  },
+  "H2": {
+   "level": 0.0125,
+   "p": 9.260322287111495e-08,
+   "rank": 1,
+   "rejected": true
+  }
+ },
+ "loo_basis": {
+  "basis": "main_plus_dropped_for_odd",
+  "note": "F1b odd-rule fix (2026-11-22): the rater removed by the F1a seed for an odd majority enters leave-one-out (F1a ¶3.1 · redesign v0.4 269)",
+  "raters_n": 6
+ },
+ "meta": {
+  "code_sha256": "0fa86dd97b13609227a2c130c114bc2f847e147fa5eb1b2d39443633dbcc3558",
+  "code_version": "0.1.0",
+  "config_sha256": "91f2aa69f1dc00f6079de860bb721d45e15112deada2a8be89624bcf5811d0f3",
+  "redesign_sha16": "cfb0db27acb0c8be",
+  "seed_f1": 9191490412135926129,
+  "seed_f2": 12240632254722191211,
+  "undecided_switches": []
+ },
+ "sensitivity_panels": {
+  "even_all_complete": {
+   "E0a_alpha": 0.15259818007662884,
+   "E0a_route": null,
+   "E0a_state": "low_confirmed",
+   "E0a_state_first_rule": "low_confirmed",
+   "H2_diff": 0.4857142857142857,
+   "H2_p": 9.314870339530106e-07,
+   "prob_label_version": {
+    "H2_diff_prob": 0.5146384479717814,
+    "H2_positive": true,
+    "label": "probability-label version over all completers (sensitivity · F1a ¶3.1 · redesign v0.4 269)",
+    "method": "monte_carlo",
+    "uncertain": "half"
+   },
+   "raters_n": 6
+  }
+ },
+ "states": {
+  "H2": {
+   "rejected": true,
+   "state": "held",
+   "why": "(나) ⑧ 결론 같음",
+   "wording": null
+  }
+ }
+}

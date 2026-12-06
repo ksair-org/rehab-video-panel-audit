@@ -1,0 +1,609 @@
+{
+ "prefix": "WLU",
+ "first_baseline": "main",
+ "baseline_rule": "baseline = the default pipeline run on the same input copy as the condition (main decision 11-17); source = conditions.json S2_baseline.WLU (also written to WLU_S2_기준.csv)",
+ "baselines": {
+  "main": {
+   "input_copy": "study_copy",
+   "baseline": null,
+   "extra_baseline": null,
+   "why": "first baseline - this study's copy"
+  },
+  "F-a": {
+   "input_copy": "reencoded_study_copy",
+   "baseline": "main",
+   "extra_baseline": null,
+   "why": "registered: first baseline vs F-a (re-encoding only)"
+  },
+  "F-b": {
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "same encoding as F-a; only the changed factor differs"
+  },
+  "F-c": {
+   "input_copy": "masked_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "rater copy with the same encoding settings as F-a; descriptive only"
+  },
+  "F-d1": {
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "same encoding as F-a; only the changed factor differs"
+  },
+  "F-d2": {
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "same encoding as F-a; only the changed factor differs"
+  },
+  "F-e": {
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "same encoding as F-a; only the changed factor differs"
+  },
+  "F-g": {
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "extra_baseline": "F-a",
+   "why": "computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+  },
+  "F-h1": {
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "extra_baseline": "F-a",
+   "why": "computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+  },
+  "F-i": {
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "extra_baseline": "F-a",
+   "why": "computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+  },
+  "F-j": {
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "extra_baseline": "F-a",
+   "why": "computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+  },
+  "F-k1": {
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "same encoding as F-a; only the changed factor differs (WLU: smoke test only)"
+  },
+  "F-k2": {
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "same encoding as F-a; only the changed factor differs (WLU: smoke test only)"
+  },
+  "F-k3": {
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "extra_baseline": null,
+   "why": "same encoding as F-a; only the changed factor differs (WLU: smoke test only)"
+  }
+ },
+ "extra_comparison": "first implementation (11-17 morning): compared with F-a although the condition was computed from another input copy - the re-encoding effect is mixed in; reported alongside, not counted in *_cells (main decision 11-17)",
+ "rule": "cell = condition x pipeline x gate-passing item (E0b-E0d with gate pass); the overall verdict (E0a vs M_OVERALL) is counted apart in overall_cells; not_judged = F-c (descriptive only) or no comparable rows; equivalence = one-sided 95% CP upper bound on n/DE < 0.05, DE = max(measured, 2) (analysis code s2_equivalence)",
+ "role": "대조 — 원고 수는 분석 코드 U4.S2.*_cells 에서 읽는다(메인 결정 11-17)",
+ "constants_from_analysis_code": {
+  "TEMP_ITEM_KEYS": {
+   "E0a": [
+    "E0a",
+    "M_OVERALL"
+   ],
+   "E0b": [
+    "E0b",
+    "M_THIGH"
+   ],
+   "E0c": [
+    "E0c",
+    "M_RANGE"
+   ],
+   "E0d": [
+    "E0d",
+    "M_RANGE"
+   ]
+  },
+  "S2_DESCRIPTIVE_ONLY": [
+   "F-c"
+  ],
+  "S2_VARIANT_BASE": {
+   "mediapipe_image": "mediapipe",
+   "mediapipe_index0": "mediapipe",
+   "rtmpose_realigned": "rtmpose"
+  },
+  "ITEM_EXERCISE": {
+   "G-J": null,
+   "E0a": null,
+   "E0b": "knee",
+   "E0c": "arm",
+   "E0d": "knee"
+  }
+ },
+ "gate_states": null,
+ "conditions": {
+  "F-a": {
+   "available": true,
+   "input_copy": "reencoded_study_copy",
+   "baseline": "main",
+   "cells": {
+    "mediapipe|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 209,
+     "flips": 19,
+     "fail_condition": 3,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    },
+    "rtmpose|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 6,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   }
+  },
+  "F-b": {
+   "available": true,
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "cells": {
+    "mediapipe|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 209,
+     "flips": 15,
+     "fail_condition": 3,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    },
+    "rtmpose|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 6,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   }
+  },
+  "F-c": {
+   "available": true,
+   "input_copy": "masked_copy_F-a_encoding",
+   "baseline": "F-a",
+   "cells": {
+    "mediapipe|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 209,
+     "flips": 37,
+     "fail_condition": 1,
+     "fail_baseline": 2,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": "not_judged",
+     "why_not_judged": "descriptive_only(F-c)"
+    },
+    "rtmpose|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 14,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": "not_judged",
+     "why_not_judged": "descriptive_only(F-c)"
+    }
+   }
+  },
+  "F-d1": {
+   "available": true,
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "cells": {
+    "mediapipe|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 208,
+     "flips": 18,
+     "fail_condition": 2,
+     "fail_baseline": 2,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    },
+    "rtmpose|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 10,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   }
+  },
+  "F-d2": {
+   "available": true,
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "cells": {
+    "mediapipe|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 208,
+     "flips": 26,
+     "fail_condition": 4,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    },
+    "rtmpose|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 10,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   }
+  },
+  "F-e": {
+   "available": true,
+   "input_copy": "derived_from_study_copy_F-a_encoding",
+   "baseline": "F-a",
+   "cells": {
+    "mediapipe|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 208,
+     "flips": 23,
+     "fail_condition": 2,
+     "fail_baseline": 2,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    },
+    "rtmpose|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "F-a",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 15,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   }
+  },
+  "F-g": {
+   "available": true,
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "cells": {
+    "rtmpose_m_yoloxm|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 20,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    },
+    "rtmpose_s_yoloxtiny|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 28,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    },
+    "rtmpose_x_yoloxtiny|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 12,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   },
+   "extra": {
+    "available": true,
+    "baseline": "F-a",
+    "comparison": "extra_vs_F-a_first_impl",
+    "label": "first implementation (11-17 morning): compared with F-a although the condition was computed from another input copy - the re-encoding effect is mixed in; reported alongside, not counted in *_cells (main decision 11-17)",
+    "counts_in_summary": false,
+    "cells": {
+     "rtmpose_m_yoloxm|overall": {
+      "item": "E0a",
+      "machine_item": "M_OVERALL",
+      "baseline": "F-a",
+      "vs_baseline_pipeline": "rtmpose",
+      "rows": 212,
+      "n": 212,
+      "flips": 26,
+      "fail_condition": 0,
+      "fail_baseline": 0,
+      "no_flag": 0,
+      "rows_without_cluster": 0,
+      "verdict": null,
+      "why_not_judged": "clusters_missing"
+     },
+     "rtmpose_s_yoloxtiny|overall": {
+      "item": "E0a",
+      "machine_item": "M_OVERALL",
+      "baseline": "F-a",
+      "vs_baseline_pipeline": "rtmpose",
+      "rows": 212,
+      "n": 212,
+      "flips": 28,
+      "fail_condition": 0,
+      "fail_baseline": 0,
+      "no_flag": 0,
+      "rows_without_cluster": 0,
+      "verdict": null,
+      "why_not_judged": "clusters_missing"
+     },
+     "rtmpose_x_yoloxtiny|overall": {
+      "item": "E0a",
+      "machine_item": "M_OVERALL",
+      "baseline": "F-a",
+      "vs_baseline_pipeline": "rtmpose",
+      "rows": 212,
+      "n": 212,
+      "flips": 12,
+      "fail_condition": 0,
+      "fail_baseline": 0,
+      "no_flag": 0,
+      "rows_without_cluster": 0,
+      "verdict": null,
+      "why_not_judged": "clusters_missing"
+     }
+    }
+   }
+  },
+  "F-h1": {
+   "available": true,
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "cells": {
+    "mediapipe_index0|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 211,
+     "flips": 5,
+     "fail_condition": 1,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   },
+   "extra": {
+    "available": true,
+    "baseline": "F-a",
+    "comparison": "extra_vs_F-a_first_impl",
+    "label": "first implementation (11-17 morning): compared with F-a although the condition was computed from another input copy - the re-encoding effect is mixed in; reported alongside, not counted in *_cells (main decision 11-17)",
+    "counts_in_summary": false,
+    "cells": {
+     "mediapipe_index0|overall": {
+      "item": "E0a",
+      "machine_item": "M_OVERALL",
+      "baseline": "F-a",
+      "vs_baseline_pipeline": "mediapipe",
+      "rows": 212,
+      "n": 209,
+      "flips": 18,
+      "fail_condition": 1,
+      "fail_baseline": 2,
+      "no_flag": 0,
+      "rows_without_cluster": 0,
+      "verdict": null,
+      "why_not_judged": "clusters_missing"
+     }
+    }
+   }
+  },
+  "F-i": {
+   "available": true,
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "cells": {
+    "mediapipe_image|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "mediapipe",
+     "rows": 212,
+     "n": 211,
+     "flips": 17,
+     "fail_condition": 1,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   },
+   "extra": {
+    "available": true,
+    "baseline": "F-a",
+    "comparison": "extra_vs_F-a_first_impl",
+    "label": "first implementation (11-17 morning): compared with F-a although the condition was computed from another input copy - the re-encoding effect is mixed in; reported alongside, not counted in *_cells (main decision 11-17)",
+    "counts_in_summary": false,
+    "cells": {
+     "mediapipe_image|overall": {
+      "item": "E0a",
+      "machine_item": "M_OVERALL",
+      "baseline": "F-a",
+      "vs_baseline_pipeline": "mediapipe",
+      "rows": 212,
+      "n": 209,
+      "flips": 25,
+      "fail_condition": 1,
+      "fail_baseline": 2,
+      "no_flag": 0,
+      "rows_without_cluster": 0,
+      "verdict": null,
+      "why_not_judged": "clusters_missing"
+     }
+    }
+   }
+  },
+  "F-j": {
+   "available": true,
+   "input_copy": "study_copy",
+   "baseline": "main",
+   "cells": {
+    "rtmpose_realigned|overall": {
+     "item": "E0a",
+     "machine_item": "M_OVERALL",
+     "baseline": "main",
+     "vs_baseline_pipeline": "rtmpose",
+     "rows": 212,
+     "n": 212,
+     "flips": 12,
+     "fail_condition": 0,
+     "fail_baseline": 0,
+     "no_flag": 0,
+     "rows_without_cluster": 0,
+     "verdict": null,
+     "why_not_judged": "clusters_missing"
+    }
+   },
+   "extra": {
+    "available": true,
+    "baseline": "F-a",
+    "comparison": "extra_vs_F-a_first_impl",
+    "label": "first implementation (11-17 morning): compared with F-a although the condition was computed from another input copy - the re-encoding effect is mixed in; reported alongside, not counted in *_cells (main decision 11-17)",
+    "counts_in_summary": false,
+    "cells": {
+     "rtmpose_realigned|overall": {
+      "item": "E0a",
+      "machine_item": "M_OVERALL",
+      "baseline": "F-a",
+      "vs_baseline_pipeline": "rtmpose",
+      "rows": 212,
+      "n": 212,
+      "flips": 10,
+      "fail_condition": 0,
+      "fail_baseline": 0,
+      "no_flag": 0,
+      "rows_without_cluster": 0,
+      "verdict": null,
+      "why_not_judged": "clusters_missing"
+     }
+    }
+   }
+  }
+ },
+ "S2": {
+  "n_judged_cells": null,
+  "n_equivalent_cells": null,
+  "n_not_shown_cells": null,
+  "n_not_judged_cells": null,
+  "overall_cells": null,
+  "why": "clusters_missing — 세션 군집 표(--clusters) 없음 · DE 를 잴 수 없어 판정하지 않았다(뒤집힘 수는 칸 표에 있다)",
+  "not_judged_by_why": {
+   "descriptive_only(F-c)": 2
+  }
+ }
+}

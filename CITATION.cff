@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you refer to these materials, please cite the archived release. The terms of use are in the file LICENSE."
+type: dataset
+title: "Registration records, analysis code, rating tool and outputs for an independent physiotherapist-panel audit of public rehabilitation-exercise video labels and pose-pipeline detectability"
+authors:
+  - family-names: Choi
+    given-names: Taeseok
+    affiliation: "Department of Physical Therapy, Kunjang University, Gunsan 54045, Republic of Korea"
+  - family-names: Uhm
+    given-names: Yohan
+    affiliation: "Department of Physical Therapy, Kunjang University, Gunsan 54045, Republic of Korea"
+contact:
+  - name: "Korean Society for Artificial Intelligence in Rehabilitation (KSAIR)"
+    website: "https://ksair.org"
+repository-code: "https://github.com/ksair-org/rehab-video-panel-audit"
+license-url: "https://github.com/ksair-org/rehab-video-panel-audit/blob/main/LICENSE"
+keywords:
+  - inter-rater reliability
+  - label audit
+  - label quality
+  - physiotherapy
+  - pose estimation
+  - rehabilitation exercise
+  - reference standard
+  - video annotation
+# doi: Zenodo mints the DOIs when release v1.0.0 is published; the DOI for all versions is added here afterwards.
+# preferred-citation: the article that reports the study, added once it is published.

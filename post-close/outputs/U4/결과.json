@@ -1,0 +1,698 @@
+{
+ "DE_star": [],
+ "S1": {
+  "E0a": {
+   "label_based": false,
+   "why": "관문 low_confirmed — D06 · D07 로 라벨 기반 추정에서 뺀다"
+  },
+  "E0b": {
+   "label_based": false,
+   "why": "관문 indeterminate — D06 · D07 로 라벨 기반 추정에서 뺀다"
+  },
+  "E0c": {
+   "label_based": false,
+   "why": "관문 low_confirmed — D06 · D07 로 라벨 기반 추정에서 뺀다"
+  },
+  "n_items_reported": 0,
+  "n_not_determinable": 0
+ },
+ "S2": {
+  "baseline_rule": "기준 = 같은 입력 사본의 기본 파이프라인(B WLU_S2_기준.csv 의 baseline 칸 · 메인 11-17 결정 · 어긋남 N-13). extra_baseline 이 있는 조건은 첫 구현의 비교(그 기준 조건과 견줌)를 덧칸(extra)으로 함께 낸다 — 다시 인코딩 효과가 섞인 비교라 요약 셈(*_cells · n_equivalent · n_not_shown · sentences)에 넣지 않는다",
+  "baseline_table": {
+   "F-a": {
+    "baseline": "main",
+    "extra_baseline": null
+   },
+   "F-b": {
+    "baseline": "F-a",
+    "extra_baseline": null
+   },
+   "F-c": {
+    "baseline": "F-a",
+    "extra_baseline": null
+   },
+   "F-d1": {
+    "baseline": "F-a",
+    "extra_baseline": null
+   },
+   "F-d2": {
+    "baseline": "F-a",
+    "extra_baseline": null
+   },
+   "F-e": {
+    "baseline": "F-a",
+    "extra_baseline": null
+   },
+   "F-g": {
+    "baseline": "main",
+    "extra_baseline": "F-a"
+   },
+   "F-h1": {
+    "baseline": "main",
+    "extra_baseline": "F-a"
+   },
+   "F-i": {
+    "baseline": "main",
+    "extra_baseline": "F-a"
+   },
+   "F-j": {
+    "baseline": "main",
+    "extra_baseline": "F-a"
+   }
+  },
+  "baseline_table_sha256": "7f2a05fe853d36b5fa8670259af65425628f846d045af33466c2531690628934",
+  "by_condition": {
+   "F-a": {
+    "mediapipe|overall": {
+     "baseline": "main",
+     "de_measured": 1.26765701755233,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 3,
+     "flips": 19,
+     "n": 209,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.15121040197567415,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "mediapipe"
+    },
+    "rtmpose|overall": {
+     "baseline": "main",
+     "de_measured": 1.913861208741662,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 6,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.07152191798381653,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    }
+   },
+   "F-b": {
+    "mediapipe|overall": {
+     "baseline": "F-a",
+     "de_measured": 1.8168670856101883,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 3,
+     "flips": 15,
+     "n": 209,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.12803591116636792,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "mediapipe"
+    },
+    "rtmpose|overall": {
+     "baseline": "F-a",
+     "de_measured": 2.158135614590912,
+     "de_used": 2.158135614590912,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 6,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.07394978571203774,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    }
+   },
+   "F-c": {
+    "mediapipe|overall": {
+     "baseline": "F-a",
+     "de_measured": 1.0072839868266028,
+     "de_used": 2.0,
+     "descriptive_only": true,
+     "equivalent": false,
+     "fail_baseline": 2,
+     "fail_condition": 1,
+     "flips": 37,
+     "n": 209,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.24996813324352773,
+     "verdict": "not_judged",
+     "vs_baseline_pipeline": "mediapipe",
+     "why_not_judged": "descriptive_only(F-c)"
+    },
+    "rtmpose|overall": {
+     "baseline": "F-a",
+     "de_measured": 1.0160927440628502,
+     "de_used": 2.0,
+     "descriptive_only": true,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 14,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.12045735692756634,
+     "verdict": "not_judged",
+     "vs_baseline_pipeline": "rtmpose",
+     "why_not_judged": "descriptive_only(F-c)"
+    }
+   },
+   "F-d1": {
+    "mediapipe|overall": {
+     "baseline": "F-a",
+     "de_measured": 2.0817808811731107,
+     "de_used": 2.0817808811731107,
+     "equivalent": false,
+     "fail_baseline": 2,
+     "fail_condition": 2,
+     "flips": 18,
+     "n": 208,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.14766605447543613,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "mediapipe"
+    },
+    "rtmpose|overall": {
+     "baseline": "F-a",
+     "de_measured": 1.2373915387674437,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 10,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.0966180455789209,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    }
+   },
+   "F-d2": {
+    "mediapipe|overall": {
+     "baseline": "F-a",
+     "de_measured": 2.4202641315409656,
+     "de_used": 2.4202641315409656,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 4,
+     "flips": 26,
+     "n": 208,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.19947700199710722,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "mediapipe"
+    },
+    "rtmpose|overall": {
+     "baseline": "F-a",
+     "de_measured": 2.124686422589373,
+     "de_used": 2.124686422589373,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 10,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.09867120705595732,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    }
+   },
+   "F-e": {
+    "mediapipe|overall": {
+     "baseline": "F-a",
+     "de_measured": 2.4294669742567745,
+     "de_used": 2.4294669742567745,
+     "equivalent": false,
+     "fail_baseline": 2,
+     "fail_condition": 2,
+     "flips": 23,
+     "n": 208,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.1827345527851108,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "mediapipe"
+    },
+    "rtmpose|overall": {
+     "baseline": "F-a",
+     "de_measured": 1.0,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 15,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.126279135382387,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    }
+   },
+   "F-g": {
+    "extra": {
+     "rtmpose_m_yoloxm|overall": {
+      "baseline": "F-a",
+      "comparison": "extra_vs_F-a_first_impl",
+      "counts_in_summary": false,
+      "de_measured": 1.490898074781629,
+      "de_used": 2.0,
+      "equivalent": false,
+      "fail_baseline": 0,
+      "fail_condition": 0,
+      "flips": 26,
+      "n": 212,
+      "n_clusters": 25,
+      "no_flag": 0,
+      "rows": 212,
+      "rows_not_in_panel": 0,
+      "sentences": [
+       "S2n"
+      ],
+      "upper": 0.1878993760824163,
+      "verdict": "not_shown",
+      "vs_baseline_pipeline": "rtmpose"
+     },
+     "rtmpose_s_yoloxtiny|overall": {
+      "baseline": "F-a",
+      "comparison": "extra_vs_F-a_first_impl",
+      "counts_in_summary": false,
+      "de_measured": 1.3434378630030057,
+      "de_used": 2.0,
+      "equivalent": false,
+      "fail_baseline": 0,
+      "fail_condition": 0,
+      "flips": 28,
+      "n": 212,
+      "n_clusters": 25,
+      "no_flag": 0,
+      "rows": 212,
+      "rows_not_in_panel": 0,
+      "sentences": [
+       "S2n"
+      ],
+      "upper": 0.1987449983880222,
+      "verdict": "not_shown",
+      "vs_baseline_pipeline": "rtmpose"
+     },
+     "rtmpose_x_yoloxtiny|overall": {
+      "baseline": "F-a",
+      "comparison": "extra_vs_F-a_first_impl",
+      "counts_in_summary": false,
+      "de_measured": 1.3895500606052384,
+      "de_used": 2.0,
+      "equivalent": false,
+      "fail_baseline": 0,
+      "fail_condition": 0,
+      "flips": 12,
+      "n": 212,
+      "n_clusters": 25,
+      "no_flag": 0,
+      "rows": 212,
+      "rows_not_in_panel": 0,
+      "sentences": [
+       "S2n"
+      ],
+      "upper": 0.10865927364806062,
+      "verdict": "not_shown",
+      "vs_baseline_pipeline": "rtmpose"
+     }
+    },
+    "rtmpose_m_yoloxm|overall": {
+     "baseline": "main",
+     "de_measured": 1.633555617089959,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 20,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.15476605257626574,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    },
+    "rtmpose_s_yoloxtiny|overall": {
+     "baseline": "main",
+     "de_measured": 1.1239542039132606,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 28,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.1987449983880222,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    },
+    "rtmpose_x_yoloxtiny|overall": {
+     "baseline": "main",
+     "de_measured": 1.0,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 12,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.10865927364806062,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    }
+   },
+   "F-h1": {
+    "extra": {
+     "mediapipe_index0|overall": {
+      "baseline": "F-a",
+      "comparison": "extra_vs_F-a_first_impl",
+      "counts_in_summary": false,
+      "de_measured": 1.6506067949060141,
+      "de_used": 2.0,
+      "equivalent": false,
+      "fail_baseline": 2,
+      "fail_condition": 1,
+      "flips": 18,
+      "n": 209,
+      "n_clusters": 25,
+      "no_flag": 0,
+      "rows": 212,
+      "rows_not_in_panel": 0,
+      "sentences": [
+       "S2n"
+      ],
+      "upper": 0.14547515717436876,
+      "verdict": "not_shown",
+      "vs_baseline_pipeline": "mediapipe"
+     }
+    },
+    "mediapipe_index0|overall": {
+     "baseline": "main",
+     "de_measured": 1.0,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 1,
+     "flips": 5,
+     "n": 211,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.06524962034809371,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "mediapipe"
+    }
+   },
+   "F-i": {
+    "extra": {
+     "mediapipe_image|overall": {
+      "baseline": "F-a",
+      "comparison": "extra_vs_F-a_first_impl",
+      "counts_in_summary": false,
+      "de_measured": 1.8184471641171416,
+      "de_used": 2.0,
+      "equivalent": false,
+      "fail_baseline": 2,
+      "fail_condition": 1,
+      "flips": 25,
+      "n": 209,
+      "n_clusters": 25,
+      "no_flag": 0,
+      "rows": 212,
+      "rows_not_in_panel": 0,
+      "sentences": [
+       "S2n"
+      ],
+      "upper": 0.1849620518541574,
+      "verdict": "not_shown",
+      "vs_baseline_pipeline": "mediapipe"
+     }
+    },
+    "mediapipe_image|overall": {
+     "baseline": "main",
+     "de_measured": 1.103538616844848,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 1,
+     "flips": 17,
+     "n": 211,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.13842108246601692,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "mediapipe"
+    }
+   },
+   "F-j": {
+    "extra": {
+     "rtmpose_realigned|overall": {
+      "baseline": "F-a",
+      "comparison": "extra_vs_F-a_first_impl",
+      "counts_in_summary": false,
+      "de_measured": 1.0,
+      "de_used": 2.0,
+      "equivalent": false,
+      "fail_baseline": 0,
+      "fail_condition": 0,
+      "flips": 10,
+      "n": 212,
+      "n_clusters": 25,
+      "no_flag": 0,
+      "rows": 212,
+      "rows_not_in_panel": 0,
+      "sentences": [
+       "S2n"
+      ],
+      "upper": 0.0966180455789209,
+      "verdict": "not_shown",
+      "vs_baseline_pipeline": "rtmpose"
+     }
+    },
+    "rtmpose_realigned|overall": {
+     "baseline": "main",
+     "de_measured": 1.0,
+     "de_used": 2.0,
+     "equivalent": false,
+     "fail_baseline": 0,
+     "fail_condition": 0,
+     "flips": 12,
+     "n": 212,
+     "n_clusters": 25,
+     "no_flag": 0,
+     "rows": 212,
+     "rows_not_in_panel": 0,
+     "sentences": [
+      "S2n"
+     ],
+     "upper": 0.10865927364806062,
+     "verdict": "not_shown",
+     "vs_baseline_pipeline": "rtmpose"
+    }
+   }
+  },
+  "cell_count_rule": "cell = condition x pipeline x gate-passing item (E0b-E0d with gate pass); the overall verdict (E0a vs M_OVERALL) is counted apart in overall_cells; not_judged = F-c (descriptive only) or no comparable rows; n_equivalent / n_not_shown (older keys) count item and overall cells together, F-c excluded; extra cells (by_condition.<c>.extra) are not counted",
+  "count_unit": "조건 × 파이프라인 × 문항(전체 판정 = E0a 줄 · 관문 통과 문항) — B 의 B_S2.json 은 11-16 22시 판까지 조건 × 파이프라인(M_OVERALL 만) · B 출력_규격 8절의 칸 단위로 바뀔 예정(같은 이름 *_cells 를 여기서도 낸다)",
+  "descriptive_only_conditions": [
+   "F-c"
+  ],
+  "extra": {
+   "counts_in_summary": false,
+   "differs": [],
+   "n_cells": 6,
+   "n_conditions": 4,
+   "n_verdict_differs": 0,
+   "rule": "same cell (condition x pipeline x item, overall included) judged against the table baseline and against extra_baseline; counted when the two verdicts differ (equivalent / not_shown / not_judged)"
+  },
+  "n_equivalent": 0,
+  "n_equivalent_cells": 0,
+  "n_judged_cells": 0,
+  "n_not_judged_cells": 0,
+  "n_not_shown": 16,
+  "n_not_shown_cells": 0,
+  "n_rows_in_scope": 212,
+  "not_judged_by_why": {
+   "descriptive_only(F-c)": 2
+  },
+  "overall_cells": {
+   "n_equivalent_cells": 0,
+   "n_judged_cells": 16,
+   "n_not_judged_cells": 2,
+   "n_not_shown_cells": 16
+  },
+  "pipeline_pairing": "같은 파이프라인 이름이 기준 조건에 있으면 그것 · 없으면 {'mediapipe_image': 'mediapipe', 'mediapipe_index0': 'mediapipe', 'rtmpose_realigned': 'rtmpose'} · 그 밖 rtmpose(B s2_flips 와 같은 짝)",
+  "rows_without_session": 0,
+  "scope": "WLU 212 — 영상표 전체(재설계서 125행)",
+  "sentences": [
+   "S2n"
+  ],
+  "temp_choice": [
+   "M-2 문항 대응"
+  ],
+  "unit": "영상 × 관문 통과 문항(전체 판정 따로) · 문항마다 판정(묶음 판정 없음)"
+ },
+ "S3": {
+  "agreement": null,
+  "frame_ratio": 1.0,
+  "frame_ratio_definition": "sum(frames_done) / sum(frames_total) over videos (B 필요한_열쇠 12행과 같음 · 등록 글은 모음 꼴을 정하지 않았다 — 어긋남_목록)",
+  "frame_ratio_median_per_video": 1.0,
+  "frame_ratio_min_per_video": 1.0,
+  "items": {
+   "E0a": {
+    "label_based": false,
+    "why": "관문 low_confirmed — D06 · D07"
+   },
+   "E0b": {
+    "label_based": false,
+    "why": "관문 indeterminate — D06 · D07"
+   }
+  },
+  "js_py_within_tol": 1.0,
+  "max_js_py_diff": 7.105427357601002e-15,
+  "n_feature_rows": 844,
+  "n_gate_failed": 56,
+  "n_opened": 212,
+  "scope": "deployed verdict end-to-end, JavaScript agreement and frame stability (latency and memory are not measured)",
+  "sensitivity": null,
+  "specificity": null,
+  "temp_choice": [
+   "M-1 방향 경계 κ 0",
+   "M-4 배포 판정 칸"
+  ],
+  "threshold_flips": 1,
+  "threshold_flips_within_tol_of_threshold": 1,
+  "threshold_flips_zero": false
+ },
+ "S4": {
+  "false_alarms_per_100": null,
+  "items": {
+   "E0a": {
+    "label_based": false
+   },
+   "E0b": {
+    "label_based": false
+   },
+   "E0c": {
+    "label_based": false
+   }
+  },
+  "name": "technical false-alarm burden under deployment conditions",
+  "npv": null,
+  "ppv": null,
+  "temp_choice": [
+   "M-2 문항 대응",
+   "M-6 가동범위 규칙"
+  ],
+  "threshold_fingerprint": "76b323a0bf1696ee1406eb81782a9b2884aa56379cc1c63b246d96ce3145ec31"
+ },
+ "loo_basis": {
+  "basis": "main_plus_dropped_for_odd",
+  "note": "F1b odd-rule fix (2026-11-22): the rater removed by the F1a seed for an odd majority enters leave-one-out (F1a ¶3.1 · redesign v0.4 269)",
+  "raters_n": 6
+ },
+ "meta": {
+  "code_sha256": "0fa86dd97b13609227a2c130c114bc2f847e147fa5eb1b2d39443633dbcc3558",
+  "code_version": "0.1.0",
+  "config_sha256": "91f2aa69f1dc00f6079de860bb721d45e15112deada2a8be89624bcf5811d0f3",
+  "redesign_sha16": "cfb0db27acb0c8be",
+  "seed_f1": 9191490412135926129,
+  "seed_f2": 12240632254722191211,
+  "undecided_switches": []
+ }
+}

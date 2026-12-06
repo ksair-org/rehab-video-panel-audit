@@ -1,0 +1,3 @@
+item,verdict_source,n_compared,n_no_verdict,agreement,sensitivity,sens_wilson,specificity,spec_wilson,kappa,state
+E0a,,,,,,,,,,관문 low_confirmed — D06 · D07
+E0b,,,,,,,,,,관문 indeterminate — D06 · D07

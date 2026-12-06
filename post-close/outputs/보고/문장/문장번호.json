@@ -1,0 +1,304 @@
+{
+ "h1w_missing": [],
+ "mismatch": [],
+ "missing": [],
+ "note4": {
+  "MS11b": "One gate rule was amended in a time-stamped addendum (addendum 4) after the main rating had been made available to the raters on the rating server and before any rating value had been opened by the analysts; results under the rule as first fixed are reported alongside.",
+  "draft_sha256": "4d6a7c9a9b53237503f09a109ea57328f8ef9a185fb8e8929fc05f69574db729",
+  "gate_delta": {
+   "delta": 0.0,
+   "given": true,
+   "j": 0,
+   "path": "규칙값_관문보완_delta.json",
+   "second_route_used": true,
+   "seed_matches": true,
+   "sha256": "df6395f9ff69e9a254fa9e666c9a95980db83fb95dc96918e0ccff37d4b13dd9",
+   "synthetic": false,
+   "threshold": 0.4
+  },
+  "note4_sha256": "100271c5f76b6e87641b2d08c6874de5e541b769f7da215c829764322fdf2c41",
+  "unfilled": [],
+  "view": {
+   "D32": false,
+   "D32_first_rule": false,
+   "abstract_phrase": "(gate passed by a route added before any rating was opened for analysis; indeterminate under the rule as first fixed)",
+   "abstract_phrase_needed": false,
+   "cell": "P3a",
+   "cell_first_rule": "P3a",
+   "e0b_secondary_second_route": false,
+   "items_second_route": [],
+   "only_by_second_route": [],
+   "states": {
+    "E0a": "low_confirmed",
+    "E0b": "indeterminate",
+    "E0c": "low_confirmed",
+    "E0d": "indeterminate",
+    "G-J": "pass"
+   },
+   "states_first_rule": {
+    "E0a": "low_confirmed",
+    "E0b": "indeterminate",
+    "E0c": "low_confirmed",
+    "E0d": "indeterminate",
+    "G-J": "pass"
+   },
+   "title": [
+    "T2",
+    "T4"
+   ],
+   "title_first_rule": [
+    "T2",
+    "T4"
+   ]
+  }
+ },
+ "note5": {
+  "S5": "S5 re-rating (not done: amendment of 17 November 2026)",
+  "amend": {
+   "added": [
+    "MS22",
+    "MS23",
+    "MS24"
+   ],
+   "amended": [
+    {
+     "id": "W3",
+     "new": "not reliably judged by a physiotherapist panel",
+     "note5_line": 55
+    },
+    {
+     "id": "WC",
+     "new": "With a non-author panel,",
+     "note5_line": 56
+    },
+    {
+     "id": "T0",
+     "new": "What Can a Physiotherapist Panel Judge in Public Rehabilitation-Exercise Videos? An Independent Audit of Dataset Labels and Pose-Pipeline Detectability with a Sealed External Test",
+     "note5_line": 57
+    },
+    {
+     "id": "T1",
+     "new": "When Experts Disagree:",
+     "note5_line": 58
+    },
+    {
+     "id": "T2",
+     "new": "When a Physiotherapist Panel Does Not Agree:",
+     "note5_line": 59
+    },
+    {
+     "id": "T4",
+     "new": "What Can a Physiotherapist Panel Judge in Public Rehabilitation-Exercise Videos? An Independent Audit of Dataset Labels and Pose-Pipeline Detectability",
+     "note5_line": 60
+    },
+    {
+     "id": "MS19",
+     "new": "R1 was removed from the reference standard and from rubric revision after the protocol freeze",
+     "note5_line": 62
+    }
+   ],
+   "removed": [
+    "MS21"
+   ]
+  },
+  "column_6": "not done",
+  "note5_sha256": "3d3fd3211910694aaa7ea3500bf8bd3d35a71d3a004f7dcc2536b1843da224b7",
+  "outside": [
+   {
+    "new": "an independent physiotherapist panel",
+    "note5_line": 54,
+    "where": "¶1.1 (RQ1) — A_F1a_본문/F1a_본문_en.md"
+   },
+   {
+    "new": "독립 물리치료사 패널",
+    "note5_line": 54,
+    "where": "¶1.1 (RQ1) — A_F1a_본문/F1a_본문_ko.md"
+   },
+   {
+    "new": "전문가도 갈린다",
+    "note5_line": 61,
+    "where": "부록 D 3절 — A_F1a_본문/부록_낱말규칙.md"
+   },
+   {
+    "new": "S5 re-rating (not done: amendment of 17 November 2026)",
+    "note5_line": 64,
+    "where": "본문 분석 표 Secondary 줄 — A_F1a_본문/F1a_본문_en.md"
+   }
+  ],
+  "texts": {
+   "MS19": "«R1 was removed from the reference standard and from rubric revision after the protocol freeze»",
+   "MS22": "«The rating schedule was amended after the practice round had begun, before any main rating took place and before the rating data were seen (amendment stamped on 17 November 2026): so that each rater could rate in one continuous sequence, the feedback after the practice round, the conditional second round, the short-interval re-rating and the adjudication step were removed. Of the 6 raters, none had finished the practice round before the amended sequence took effect.»",
+   "MS23": "«Each rater first rated a practice round of 12 units without feedback (the single calibration round of the amended protocol); the prespecified calibration rule was computed once on this round after the panel closed and is reported as not met; the main rating did not depend on it.»",
+   "MS24": "«Intra-rater agreement was not assessed: the prespecified short-interval re-rating was removed by the amendment before any rating data were seen.»",
+   "S5": "S5 re-rating (not done: amendment of 17 November 2026)"
+  },
+  "unfilled": []
+ },
+ "odd_sentence": {
+  "after": "MS14",
+  "m": 5,
+  "m_e": 6,
+  "n_complete": 6,
+  "n_excluded": 0,
+  "n_main": 5,
+  "rule": "MS25 only when U1 composition.n_complete == 6, dropped_for_odd is not null and n_excluded == 0 (F1b, main 2026-11-22)",
+  "text": "Because an even number of raters (6) completed the rating, one of them was removed by a draw from the F1a seed (F1a Appendix A-2.10), which used only the list of raters who completed and no rating value, so that every majority label was taken over an odd number of raters (5); the removed rater's ratings enter every leave-one-out analysis (the leave-one-out column and the majority stability of H1) and the sensitivity analyses, which include a version with all 6 raters for E0a, H1 and H2.",
+  "used": true
+ },
+ "sentences_sha256": "0bc5ebc83006603d94882cf31375b5aa4784871d624821686040e6bca7363406",
+ "table_sha256": "f9b756b4739ee9a1da96d7edd6f2ebf0955199394448b64907cf5a2df5423041",
+ "trace": [
+  {
+   "D": "D01",
+   "condition": "완료 6명 · 주 분석 5명",
+   "sentences": [
+    "MS14",
+    "MS25",
+    "MS17"
+   ]
+  },
+  {
+   "D": "D06",
+   "condition": "E0a low_confirmed",
+   "sentences": [
+    "W3"
+   ]
+  },
+  {
+   "D": "D07",
+   "condition": "E0b indeterminate",
+   "sentences": [
+    "W4"
+   ]
+  },
+  {
+   "D": "D06",
+   "condition": "E0c low_confirmed",
+   "sentences": [
+    "W3"
+   ]
+  },
+  {
+   "D": "D07",
+   "condition": "E0d indeterminate",
+   "sentences": [
+    "W4"
+   ]
+  },
+  {
+   "D": "D04",
+   "condition": "관문 구간 공통 — 문항별 · 다중성 보정 없음(한 장 표 D04 칸의 W7 · 관문 상태와 무관하게 한 번)",
+   "sentences": [
+    "W7"
+   ]
+  },
+  {
+   "D": "D09",
+   "condition": "G-J pass",
+   "sentences": [
+    "W1"
+   ]
+  },
+  {
+   "D": "cell",
+   "condition": "P3a",
+   "sentences": []
+  },
+  {
+   "D": "D14",
+   "condition": "Holm m=2",
+   "sentences": [
+    "MS2",
+    "MS3"
+   ]
+  },
+  {
+   "D": "D18",
+   "condition": "E0a 낮음 확인 — H1 기각하지 않음 · 라벨 기반 추정 없음",
+   "sentences": [
+    "W3",
+    "N0"
+   ]
+  },
+  {
+   "D": "D19",
+   "condition": "H2",
+   "sentences": [
+    "H2a"
+   ]
+  },
+  {
+   "D": "D20",
+   "condition": "C1",
+   "sentences": [
+    "N0"
+   ]
+  },
+  {
+   "D": "D29",
+   "condition": "R E0c",
+   "sentences": [
+    "RA1"
+   ]
+  },
+  {
+   "D": "D29",
+   "condition": "R E0d",
+   "sentences": [
+    "RA2"
+   ]
+  },
+  {
+   "D": "D25",
+   "condition": "H2 세 상태 held",
+   "sentences": [
+    "CS1"
+   ]
+  },
+  {
+   "D": "D30",
+   "condition": "SC5",
+   "sentences": [
+    "ETH1"
+   ]
+  },
+  {
+   "D": "D28",
+   "condition": "S2 동등 0 · 보이지 못함 16",
+   "sentences": [
+    "S2n"
+   ]
+  },
+  {
+   "D": "D12",
+   "condition": "H3 X3",
+   "sentences": [
+    "X3"
+   ]
+  },
+  {
+   "D": "D26",
+   "condition": "H3 세 상태 held",
+   "sentences": [
+    "CS1"
+   ]
+  },
+  {
+   "D": "D31",
+   "condition": "제목",
+   "sentences": [
+    "T2",
+    "T4"
+   ]
+  },
+  {
+   "D": "D33",
+   "condition": "응답 문단",
+   "sentences": [
+    "RP"
+   ]
+  }
+ ],
+ "unfilled": [],
+ "unfilled_f1a": []
+}

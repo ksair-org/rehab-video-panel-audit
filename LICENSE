@@ -1,0 +1,29 @@
+Verification licence, version 1.0 (6 December 2026)
+
+Copyright (c) 2026 Taeseok Choi and Yohan Uhm. All rights reserved.
+Published by the Korean Society for Artificial Intelligence in Rehabilitation (KSAIR).
+
+These materials (the code, documents, records and data in this repository) accompany the article
+"When a Physiotherapist Panel Does Not Agree: Annotation Reliability before Automated Assessment of Public
+Rehabilitation-Exercise Videos" (IEEE Access). They are made public so that the article can be checked.
+
+1. What is permitted. Anyone may download the materials, read them, and run the code on their own equipment,
+   with private changes where a check needs them, for the sole purpose of checking or reproducing what the
+   article reports. The result of such a check may be published, with a citation of the archived release.
+
+2. What needs permission. Any other use needs the prior written permission of the copyright holders. This
+   includes redistributing the materials or changed versions of them, in whole or in part, including them in
+   another dataset, tool, product, service or study, and any commercial use.
+
+3. Hosting services. Nothing in this licence limits what the services that host this repository, or their
+   users, may do under the terms of service of those services, such as displaying the materials and copying
+   them within the service.
+
+4. Third-party material. The source videos are not part of this repository and stay under their own licences
+   (README.md, section Licence).
+
+5. No warranty. The materials are provided "as is", without warranty of any kind, express or implied. In no
+   event are the authors or the publisher liable for any claim, damages or other liability arising from the
+   materials or from their use.
+
+Requests for permission go to the authors. The address of the corresponding author is given in the article.

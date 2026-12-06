@@ -1,0 +1,6 @@
+item,state,alpha,decision_lo,decision_hi,video_lo,coarse_lo,fine_lo,na_proportion,na_cap,n_units,flags,twoway_lo,twoway_hi,sentences,state_first_rule,route,conservative_lower,threshold_second
+E0a,low_confirmed,0.1949,0.1158,0.2734,0.1158,0.1163,0.0854,0.3312,0.0200,186,0,0.1111,0.6570,W3 W7,low_confirmed,,0.0047,0.4000
+E0b,indeterminate,0.7364,0.6197,0.8531,0.6202,0.6197,0.6220,0.3043,0.0200,92,0,0.6471,0.9378,W4 W7,indeterminate,,0.3719,0.4000
+E0c,low_confirmed,-0.0137,-0.0306,0.0032,-0.0305,-0.0306,-0.0327,0.3532,0.0200,94,0,-0.0185,1.0000,W3 W7,low_confirmed,,-0.0369,0.4000
+E0d,indeterminate,0.4509,0.2700,0.6318,0.3015,0.2700,0.2807,0.3043,0.0200,92,0,0.3190,0.8588,W4 W7,indeterminate,,0.0573,0.4000
+G-J,pass,0.6765,0.5761,0.7768,0.6017,0.5761,0.5864,0.0000,0.0200,186,0,0.5884,0.9046,W1 W7,pass,1,,

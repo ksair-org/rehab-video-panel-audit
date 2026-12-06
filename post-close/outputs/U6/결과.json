@@ -1,0 +1,215 @@
+{
+ "H1_⑦": {
+  "converged": true,
+  "iterations": 80,
+  "label": "exploratory (X)",
+  "prevalence": 0.43946429588057456,
+  "value": 0.19195225900103993
+ },
+ "S1_⑦_failed_gate": {
+  "E0a": {
+   "mediapipe": {
+    "converged": true,
+    "label": "exploratory (X)",
+    "value": 0.5500169937042962
+   },
+   "rtmpose": {
+    "converged": true,
+    "label": "exploratory (X)",
+    "value": 0.5715944592860999
+   }
+  },
+  "E0b": {
+   "mediapipe": {
+    "converged": true,
+    "label": "exploratory (X)",
+    "value": 0.6328105941273624
+   },
+   "rtmpose": {
+    "converged": true,
+    "label": "exploratory (X)",
+    "value": 0.7212232195430277
+   }
+  },
+  "E0c": {
+   "mediapipe": {
+    "converged": false,
+    "label": "exploratory (X)",
+    "value": 0.634892769721914
+   },
+   "rtmpose": {
+    "converged": false,
+    "label": "exploratory (X)",
+    "value": 0.680252787863328
+   }
+  }
+ },
+ "X_multiverse": {
+  "H3": {
+   "delta_range": {
+    "max": 0.10955710955710951,
+    "min": 0.09194121762554595
+   },
+   "label": "exploratory (X) — H3 6 갈래 · 결론 칸 없음(X3 2차 기술)",
+   "main_branch": {
+    "delta": 0.10955710955710951,
+    "event": "pair_rule",
+    "lower": 0.011925956269489113,
+    "reference": "three_rater_majority",
+    "upper": 0.2071882628447299
+   },
+   "n_branches": 6
+  },
+  "H3_rows_sha256": "fa5f5baebb530762c10a6fc010c4a6a61d3c4423ba6e46f471f1c2e8e677b420",
+  "WLU": {
+   "B": 2000,
+   "by_dimension": {
+    "dup_pair": {
+     "one_unit": {
+      "n_defined": 540,
+      "share_same_as_main": 0.7888888888888889
+     },
+     "two_units": {
+      "n_defined": 540,
+      "share_same_as_main": 0.8074074074074075
+     }
+    },
+    "interval": {
+     "loso": {
+      "n_defined": 360,
+      "share_same_as_main": 0.7444444444444445
+     },
+     "session_cluster": {
+      "n_defined": 360,
+      "share_same_as_main": 0.7666666666666667
+     },
+     "video": {
+      "n_defined": 360,
+      "share_same_as_main": 0.8833333333333333
+     }
+    },
+    "item_na": {
+     "exclude": {
+      "n_defined": 360,
+      "share_same_as_main": 0.8055555555555556
+     },
+     "negative": {
+      "n_defined": 360,
+      "share_same_as_main": 0.7888888888888889
+     },
+     "positive": {
+      "n_defined": 360,
+      "share_same_as_main": 0.8
+     }
+    },
+    "raters": {
+     "all": {
+      "n_defined": 540,
+      "share_same_as_main": 0.9
+     },
+     "main_complete": {
+      "n_defined": 540,
+      "share_same_as_main": 0.6962962962962963
+     }
+    },
+    "reference": {
+     "dawid_skene": {
+      "n_defined": 216,
+      "share_same_as_main": 1.0
+     },
+     "loro_max": {
+      "n_defined": 216,
+      "share_same_as_main": 0.3055555555555556
+     },
+     "loro_min": {
+      "n_defined": 216,
+      "share_same_as_main": 0.9814814814814815
+     },
+     "prob_label": {
+      "n_defined": 216,
+      "share_same_as_main": 0.9814814814814815
+     },
+     "strict_majority": {
+      "n_defined": 216,
+      "share_same_as_main": 0.7222222222222222
+     }
+    },
+    "threshold": {
+     "primary": {
+      "n_defined": 540,
+      "share_same_as_main": 0.7981481481481482
+     },
+     "secondary": {
+      "n_defined": 540,
+      "share_same_as_main": 0.7981481481481482
+     }
+    },
+    "tie": {
+     "exclude": {
+      "n_defined": 360,
+      "share_same_as_main": 0.7555555555555555
+     },
+     "negative": {
+      "n_defined": 360,
+      "share_same_as_main": 0.9
+     },
+     "positive": {
+      "n_defined": 360,
+      "share_same_as_main": 0.7388888888888889
+     }
+    }
+   },
+   "kappa_distribution": {
+    "max": 0.27526132404181175,
+    "median": 0.13684834123222758,
+    "min": -0.037037037037037035,
+    "p05": 0.003685544038403226,
+    "p95": 0.2653517770054027
+   },
+   "label": "exploratory (X) — 다중 우주 · 문장 없음 · 주장에 쓰지 않는다(재설계서 v0.4 §8-8)",
+   "main_branch": {
+    "K": 23,
+    "conclusion": true,
+    "kappa": 0.1629825140217749,
+    "n": 118,
+    "upper": 0.33510585465720455
+   },
+   "n_branches": 1080,
+   "n_defined": 1080,
+   "outcome": "H1 kappa (E0a) — X-1",
+   "rule": "conclusion = one-sided 97.5% upper < gate — X-2",
+   "share_same_conclusion": 0.7981481481481482,
+   "sources": {
+    "all|one_unit": {
+     "n_raters": 7,
+     "n_units": 186
+    },
+    "all|two_units": {
+     "n_raters": 7,
+     "n_units": 188
+    },
+    "main_complete|one_unit": {
+     "n_raters": 5,
+     "n_units": 186
+    },
+    "main_complete|two_units": {
+     "n_raters": 5,
+     "n_units": 188
+    }
+   },
+   "threshold_pairs": 540,
+   "threshold_pairs_identical": 540
+  },
+  "WLU_rows_sha256": "d03279256f70358110c0b10c4083e408a71244a0a1dfea57c90e153754b80f83"
+ },
+ "label": "exploratory (X) — 탐색 · 문장 없음",
+ "meta": {
+  "code_sha256": "0fa86dd97b13609227a2c130c114bc2f847e147fa5eb1b2d39443633dbcc3558",
+  "code_version": "0.1.0",
+  "config_sha256": "91f2aa69f1dc00f6079de860bb721d45e15112deada2a8be89624bcf5811d0f3",
+  "redesign_sha16": "cfb0db27acb0c8be",
+  "seed_f1": 9191490412135926129,
+  "seed_f2": 12240632254722191211,
+  "undecided_switches": []
+ }
+}

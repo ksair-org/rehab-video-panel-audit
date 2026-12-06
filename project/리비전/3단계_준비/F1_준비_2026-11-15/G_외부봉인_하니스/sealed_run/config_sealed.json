@@ -1,0 +1,98 @@
+{
+ "_설명": "외부 봉인 실행 설정(담당 G · 2026-11-14 밤 초안). 재설계서 v0.4(sha256 앞 16자 cfb0db27acb0c8be)의 글자에서 옮긴 값과, 설계서가 정하지 않아 «결정 전»으로 둔 칸이 있다. «상태»가 «결정 전»인 칸의 «값»은 null 이고 sealed 모드는 하나라도 null 이면 받기 전에 멈춘다(rc 7). «추천»은 담당 G 의 추천이며 test 모드만 그 값을 쓴다. 이 파일은 F1a 코드 목록(make_codelist.py)에 든다 — 고치면 코드 목록 지문이 바뀐다.",
+ "config_version": "0.1-초안-20261114",
+ "design_doc": {"경로": "리비전/3단계_준비/재설계서_2026-11-11/재설계서_v0.4.md", "sha256": "cfb0db27acb0c8be0bac34eed0b35244401c9247f246b339890158710dda1f9e"},
+ "paths": {
+  "new_root": "~/ALL/논문/출판중2026/New",
+  "rules": "~/ALL/논문/출판중2026/New/리비전/3단계_준비/F1_준비_2026-11-15/F_F0_집계/rules.json",
+  "listing": [
+   "~/ALL/논문/출판중2026/New/리비전/3단계_준비/재설계서_2026-11-11/5_v04_준비/_계산_MB_반박/dl_dataverse/files_page00.json",
+   "~/ALL/논문/출판중2026/New/리비전/3단계_준비/재설계서_2026-11-11/5_v04_준비/_계산_MB_반박/dl_dataverse/files_page01.json",
+   "~/ALL/논문/출판중2026/New/리비전/3단계_준비/재설계서_2026-11-11/5_v04_준비/_계산_MB_반박/dl_dataverse/files_page02.json",
+   "~/ALL/논문/출판중2026/New/리비전/3단계_준비/재설계서_2026-11-11/5_v04_준비/_계산_MB_반박/dl_dataverse/files_page03.json"],
+  "page_original": "~/ALL/논문/출판중2026/New/02_하니스/시스템/index.html",
+  "vendor": "~/pose_models/mp_web_tv101",
+  "weights": "~/pose_models/rtmpose_x/weights",
+  "py_ref": "~/pose_models/rtmpose_x/.venv/bin/python",
+  "py_browser": "~/pose_models/mp_heavy/venv/bin/python",
+  "ots_bin": "~/.local/bin/ots"
+ },
+ "dataverse": {
+  "persistentId": "doi:10.7910/DVN/XSI0QN",
+  "datasetVersionId": 612180,
+  "version": "3.0",
+  "access_url": "https://dataverse.harvard.edu/api/access/datafile/{id}",
+  "user_agent": "curl",
+  "pause_s": 2.0,
+  "retry_backoff_s": [10, 60, 300],
+  "timeout_s": 900,
+  "출처": "3-2 규칙 7(받기 전 회선) · 6-1 393행(Dataverse 판 번호 · 파일별 MD5) · 받는 길은 11-11 표본 12편 MD5 12/12(`1_이해/06` 3절) · 11-13 자동 요청 403 → 쉼 · 재시도"
+ },
+ "branches": {
+  "run": "union",
+  "메모": "주 (나) 116편은 민감도 (가) 122편 안에 있다 → (가) 122편을 한 번 받고 한 번 돌리고, 행마다 in_main · in_sens 표시를 단다(3-2 규칙 3 · 191행). 받는 수가 122 — 표본 6편은 받지 않는다."
+ },
+ "exercise_key": {"값": "arm", "출처": "3-2 규칙 1(189행 «WLU 팔 들어올리기의 구성개념») · 규칙 4(192행 «WLU 팔 항목과 뜻이 가까운 순서» · 대응표) — 배포 페이지의 운동 단추 «팔 들어올리기»와 v2 특징의 ex 를 «arm» 으로 둔다. 배포 페이지의 이진 판정은 H3 에 쓰지 않는다(6-1 398행)."},
+ "open_rule": {
+  "값": {"ffprobe_video_stream": true, "ffprobe_duration_positive": true, "cv2_decodes": true, "cv2_count_equals_ffprobe": true, "cv2_orientation_matches": true, "browser_opens": true, "browser_size_matches": true},
+  "상태": "결정 11-15 (메인 — 담당 G 추천 그대로)",
+  "추천": {"ffprobe_video_stream": true, "ffprobe_duration_positive": true, "cv2_decodes": true, "cv2_count_equals_ffprobe": true, "cv2_orientation_matches": true, "browser_opens": true, "browser_size_matches": true},
+  "출처": "6-1 394행 «모든 파일을 추정 없이 열어 본다 — 모두 열리면 받은 그대로 · 하나라도 열리지 않으면 전부 F-a» — «열림»의 조작적 정의가 설계서에 없다.",
+  "메모": "추천 = 세 길(ffprobe · OpenCV · Chrome) 모두에서 열림 + OpenCV 가 디코딩한 프레임 수 = ffprobe 가 센 수 + 회전 뒤 크기가 같음. 참조는 OpenCV 로, 배포는 Chrome 으로 읽으므로 둘 중 하나라도 못 읽으면 «열리지 않음»."
+ },
+ "fa_encoding": {
+  "값": {"tool": "lib/convert_fa.py", "source_tool_sha256_16": "5f584893b3aba71c", "crf": 17, "preset": "medium", "pix_fmt": "yuv420p", "rate": "ffprobe r_frame_rate"},
+  "출처": "6-4 423행(F-a = 가림 도구와 같은 인코딩 설정 · 값은 F1 에 적는다) · 얼굴가림_2026-11-11/m2_render.py 107–109행"
+ },
+ "ref": {
+  "runner": "lib/ref_pipeline.py",
+  "frozen_runner_sha256_16": "affa56f929754307",
+  "frozen_runner_path": "02_하니스/판정v2/최신모델/rtmpose_x/run_rtm.py (1차 동결 · 5978 B · 2026-11-14 23:45 잼 — 규칙 대조는 구현_대조표.md)",
+  "weights_sha256_16": {"rtmpose-x_halpe26_384x288.onnx": "21bdaefd1a9b7934", "yolox_m_humanart.onnx": "3dea6513388889f0"},
+  "pose_input": "RGB",
+  "inference_frames": "grid",
+  "shards": 2,
+  "출처": "6-1 396행(새로 고르지 않는다) · 1차 run_rtm.py 규칙 · 격자만 추론 = 모든 프레임 추론(tests/test_ref_gridonly.py) · 조각 수는 결과를 바꾸지 않는다(tests 결정성)"
+ },
+ "dep": {
+  "runner": "lib/dep_browser.py",
+  "page_original_sha256": "6e2822c2a292ae6d90897b0e4a98e6c1ae8acdd02bd87f8ee2a376c60e6e4398",
+  "harness_page_sha256": "f3a6309b57fdfacbd0d7fc608842831d06ea3fc6156ce1a4a95da2a04646ddd9",
+  "mode": "VIDEO",
+  "global_ts": true,
+  "numPoses": 3,
+  "timeout_s": 900,
+  "출처": "6-1 395행(VIDEO · 전역 단조증가 타임스탬프 · 배포 앱의 판정 코드 그대로) · New/[file name withheld] 작업 원칙"
+ },
+ "chrome_version_policy": {
+  "값": "record",
+  "상태": "결정 11-15 (메인 — 담당 G 추천: 실행 때의 판을 run_env.json 에 적는다)",
+  "추천": "record",
+  "선택지": ["record", "require_equal"],
+  "메모": "Chrome 은 저절로 올라간다(11-11 157.0.8103.39 → 11-14 157.0.8103.52). «record» = 실행 때의 판을 run_env.json 에 적고 F1a 에 «실행 때의 판을 기록한다»고 쓴다. «require_equal» = F1a 에 적은 판과 다르면 멈춘다(그 사이 올라가면 봉인 실행이 막힌다).",
+  "f1a_expected": null
+ },
+ "selection": {
+  "값": {"overlap": "iou", "no_box": "index0", "clip_pose_box": true, "single_pose_shortcut": true},
+  "상태": "결정 11-15 (메인 — 담당 G 추천 그대로)",
+  "추천": {"overlap": "iou", "no_box": "index0", "clip_pose_box": true, "single_pose_shortcut": true},
+  "출처": "6-1 399행 «가장 큰 YOLOX 상자와 가장 많이 겹치는 사람» — 겹침의 꼴(IoU · 교집합 넓이)과 YOLOX 상자가 없는 격자에서의 규칙이 설계서에 없다.",
+  "메모": "추천: 배포 쪽 사람마다 33점의 바깥 상자(화면 안으로 자름)와 그 격자의 가장 큰 YOLOX 상자(점수 > 0.3)의 IoU 가 가장 큰 사람 · 같으면 앞 번호 · 상자가 없으면 0번(배포 앱 기본)을 쓰고 그 수를 센다 · 사람이 하나면 그 사람. 참조 쪽은 가장 큰 상자 자체에서 자세를 돌므로 규칙과 같다."
+ },
+ "h3_score": {
+  "값": {"features": [{"name": "pathGap", "threshold": 0.15375636754908864, "scale": 0.13264266072651243, "direction": 1}], "combine": "max"},
+  "상태": "결정 11-15 (결정표 k2 가 · 담당 H 추천)",
+  "추천": null,
+  "꼴": {"features": [{"name": "<v2 특징 이름 — upN · downN · pathGap · travel …>", "threshold": "<1차 WLU Youden 임계>", "scale": "<1차 WLU 분포의 척도 값>", "direction": "<+1 = 클수록 결손 · −1 = 작을수록 결손>"}], "combine": "max"},
+  "출처": "6-1 398행 · 3-2 규칙 4(대응표 EAAQ 문항 ↔ WLU 팔 항목 ↔ 특징 — F0) · 안 B 399행(«정의와 코드를 F1 에 고정 — MobiPhysio 를 보기 전»)",
+  "메모": "대응 특징 · 임계 · 척도(IQR? SD? MAD?) · 방향 모두 설계서에 값이 없다. 담당 G 는 값을 정하지 않는다. test 모드는 이 칸이 null 이면 점수 없이 특징만 낸다."
+ },
+ "preflight": {
+  "require_ac_power": true,
+  "home_probe": ["/usr/bin/nc", "-z", "-G", "2", "<ip>", "52022"],
+  "exam_guard": ["/usr/bin/ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", "<host>", "bash <nas-path>"],
+  "exam_guard_ok": "VERDICT=OK",
+  "출처": "3-2 규칙 7(받기 전 회선 · 집인가 · 시험 중인가) · 전역 지침 «집 회선 하나에 NAS 공개 서비스» · New 브리프 전원 규칙"
+ },
+ "seal": {"stamp_default": false, "메모": "3-2 규칙 6 «지문을 만든 즉시 OTS 로 찍는다(손 0)» — --stamp 를 주면 봉인 직후 ots stamp 를 부른다. 주지 않으면 명령만 찍는다(브리프 (h))."}
+}

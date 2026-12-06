@@ -1,0 +1,374 @@
+{
+ "schema": "f1b-analysis-config/0.1",
+ "정본": {
+  "재설계서_v0.4_sha16": "cfb0db27acb0c8be",
+  "압축_변경표": "00_압축_변경표.md (2026-11-14 밤)"
+ },
+ "기준값_7-4": {
+  "gate": 0.4,
+  "word_discount": 0.667,
+  "word_reference": 0.8,
+  "flag_band": 0.2,
+  "na_double": 2.0,
+  "calib_alpha": 0.4,
+  "calib_units_per_round": 12,
+  "gn_min": 15,
+  "precision_width": 0.25,
+  "gm_min": 30,
+  "equiv_margin": 0.05,
+  "delta_e2": 0.1,
+  "fh2_self_check": 0.1,
+  "switch_threshold": 0.0375,
+  "B_confirm": 10000,
+  "B_secondary": 2000,
+  "B_boundary": 50000,
+  "boundary_window": 0.0009,
+  "adjud_cap": 60,
+  "sc5_share": 0.1,
+  "holm_family": 2,
+  "alpha_familywise_one_sided": 0.025,
+  "t975_given": {
+   "21": 2.08,
+   "23": 2.069
+  },
+  "random_subsample_reps": 1000,
+  "de_floor_s2": 2.0,
+  "complete_main_videos": 188,
+  "min_complete_raters": 5,
+  "label_min_judges": 3,
+  "two_level_ci": 0.95,
+  "mdd_power": 0.8
+ },
+ "문항": {
+  "arm_error": [
+   "ARM_ASSIST",
+   "ARM_MOMENTUM",
+   "ARM_PAUSE",
+   "ARM_DROP",
+   "ARM_PLANE",
+   "ARM_SHOULDER",
+   "ARM_TRUNK"
+  ],
+  "knee_error": [
+   "KNEE_HAND",
+   "KNEE_OTHERLEG",
+   "KNEE_MOMENTUM",
+   "E0b",
+   "KNEE_DROP",
+   "KNEE_ABDUCT",
+   "KNEE_TRUNK"
+  ],
+  "band": {
+   "E0c": "arm",
+   "E0d": "knee"
+  },
+  "adjud_items": [
+   "E0a",
+   "E0b",
+   "E0c",
+   "E0d",
+   "ARM_MOMENTUM",
+   "KNEE_MOMENTUM",
+   "ARM_TRUNK",
+   "KNEE_TRUNK",
+   "ARM_SHOULDER",
+   "ARM_PLANE"
+  ],
+  "adjud_items_근거": "재 348 + C 담당 `C_루브릭_v2/도구_기준표와_대조.md` 17행(심사자 3의 5 ↔ code 대응 — F1a 대응표에 적는다)"
+ },
+ "결정_대기": {
+  "band_positive": {
+   "decided": false,
+   "value": {
+    "E0c": {
+     "primary": [
+      "below"
+     ],
+     "secondary": [
+      "below"
+     ]
+    },
+    "E0d": {
+     "primary": [
+      "little",
+      "half"
+     ],
+     "secondary": [
+      "little"
+     ]
+    }
+   },
+   "근거": "재 119 · 120 «문항 이름 · 등급 · 주 문턱은 루브릭 v2 초안과 함께 F1 에 적는다» — 띠의 어느 보기가 «결손(양성)»인지 아직 없다. E0c 의 below 는 1차 «Peak below the shoulder line (range limit)»(루브릭 초안 7-1 근거)에서 온 자리값이고 E0d 는 근거가 없다",
+   "선택지": [
+    "E0d 주 = little·half / 2차 = little (자리값)",
+    "E0d 주 = little / 2차 없음"
+   ],
+   "모호": "M-02"
+  },
+  "na_cap": {
+   "decided": false,
+   "value": 1.0,
+   "근거": "7-1 503 · 7-4 638 — 규칙은 F1a · 값은 F1b(6-8 정보 있는 결측 칸). A 담당 부록 가 46행: «그 규칙의 기준은 재설계서에 없어 자리표시다». 1.0 = 상한 없음(모의 전용 자리값)",
+   "모호": "M-22"
+  },
+  "na_denominator": {
+   "decided": true,
+   "decided_by": "F1a 부록 B 판정 불가 상한 규칙(«스위치 M-03 = all_votes») · A-5.10(2026-11-15 메인)",
+   "value": "all_votes",
+   "선택지": {
+    "all_votes": "판정 불가(문항 + 영상 단위) / 그 문항의 모든 표",
+    "item_only": "문항 판정 불가 / (판정 + 문항 판정 불가) — 영상 단위 판정 불가 빼고"
+   },
+   "모호": "M-03"
+  },
+  "na_cap_vs_low": {
+   "decided": false,
+   "value": "cap_overrides",
+   "선택지": {
+    "cap_overrides": "상한을 넘으면 낮음 확인 조건이어도 판정 보류(503 괄호를 글자대로)",
+    "low_first": "상한을 넘어도 두 상한이 0.40 아래면 낮음 확인"
+   },
+   "모호": "M-27"
+  },
+  "dup_policy": {
+   "decided": false,
+   "value": "first_seen",
+   "선택지": {
+    "first_seen": "평가자마다 먼저 본 사본(묶음 · 차례)",
+    "min_row": "row_id 가 작은 사본",
+    "agree_or_missing": "두 사본을 따로 세지 않고 186 단위로 — 두 판정이 같으면 그 값 · 다르면 그 평가자 결측"
+   },
+   "근거": "재 116 · 315 «188편 · 186 단위» — 두 사본의 판정을 한 단위로 어떻게 합치는지는 없다",
+   "모호": "M-01"
+  },
+  "m_rule": {
+   "decided": false,
+   "value": "present",
+   "선택지": {
+    "present": "그 단위에 표를 낸 평가자 수(신고 · 결측 빼고)",
+    "panel": "완료 패널 크기(결측도 분모에)"
+   },
+   "모호": "M-08"
+  },
+  "cluster_form": {
+   "decided": false,
+   "value": "percentile",
+   "선택지": {
+    "percentile": "백분위 군집 부트스트랩",
+    "se_t": "군집 부트스트랩 SE + t(K−1)"
+   },
+   "근거": "8-3 672 전환 규칙 — F0 세션 크기로 다시 모의해 F1b 에 적는다(analysis.switching)",
+   "모호": "M-06b"
+  },
+  "cluster_for_decision": {
+   "decided": false,
+   "value": "coarse",
+   "선택지": {
+    "coarse": "거친 판(25 군집)으로 결정 · 가는 판은 «두 판에서 다 서나» 보고",
+    "min_both": "영상 · 거친 · 가는 셋의 가장 낮은 하한(높은 상한)"
+   },
+   "모호": "M-06"
+  },
+  "crse_form": {
+   "decided": false,
+   "value": "CR1",
+   "선택지": {
+    "CR0": "보정 없음",
+    "CR1": "K/(K−1)·(N−1)/(N−2)(statsmodels 기본)",
+    "CRK": "K/(K−1) 만"
+   },
+   "모호": "M-04"
+  },
+  "seed_concat": {
+   "decided": true,
+   "decided_by": "F1a 부록 A-2.10(2026-11-15 메인 — 검수 H1 · 블록 공개 전에 한 꼴로 고정)",
+   "value": "bytes",
+   "선택지": {
+    "bytes": "bytes.fromhex(지문)+bytes.fromhex(블록 해시)",
+    "hexstr": "hex 글자를 그대로 이어 ASCII"
+   },
+   "모호": "M-05"
+  },
+  "flag_scope": {
+   "decided": false,
+   "value": "per_item",
+   "선택지": {
+    "per_item": "그 문항에서의 평가자별 판정 불가 비율",
+    "overall": "모든 문항을 합친 평가자별 비율"
+   },
+   "모호": "M-10"
+  },
+  "impute_tie": {
+   "decided": false,
+   "value": "skip",
+   "선택지": {
+    "skip": "판정한 표가 동률이면 그 단위는 «다수결 반대 값» 판에서 채우지 않음",
+    "pos": "양성으로",
+    "neg": "음성으로"
+   },
+   "모호": "M-11"
+  },
+  "prob_label_method": {
+   "decided": false,
+   "value": "monte_carlo",
+   "선택지": {
+    "monte_carlo": "라벨을 Bernoulli(q_u) 로 2,000번 뽑은 지표의 평균",
+    "plugin": "기대 칸 수(q_u 를 그대로 칸에 넣음)"
+   },
+   "모호": "M-12"
+  },
+  "subsample_match": {
+   "decided": false,
+   "value": "pos_neg",
+   "선택지": {
+    "pos_neg": "⑧ 과 양성 · 음성 수를 같게(C_04 꼴)",
+    "total": "총수만 같게"
+   },
+   "모호": "M-14"
+  },
+  "unanimous_rule": {
+   "decided": false,
+   "value": "all_present_same",
+   "선택지": {
+    "all_present_same": "표를 낸 평가자 전원이 같은 판정(판정 불가 표가 있으면 빠짐)",
+    "judged_same": "판정한 사람끼리만 같으면"
+   },
+   "모호": "M-16"
+  },
+  "c1_level": {
+   "decided": false,
+   "value": 0.95,
+   "선택지": {
+    "0.95": "양쪽 95%(한쪽 97.5% 상한)",
+    "0.90": "양쪽 90%"
+   },
+   "모호": "M-17"
+  },
+  "spread_measure": {
+   "decided": true,
+   "decided_by": "F1a 부록 B H1d 흩어짐 폭 규칙(«척도 = 표준편차(M-19)») · A-5.10(2026-11-15 메인)",
+   "value": "sd",
+   "선택지": {
+    "sd": "평가자별 양성 비율의 표준편차",
+    "range": "최댓값 − 최솟값",
+    "iqr": "사분위 범위"
+   },
+   "모호": "M-19"
+  },
+  "h1_auc_low_value": {
+   "decided": false,
+   "value": null,
+   "근거": "7-2 550 · 7-4 639 — 값은 F1b(6-8 모의) · 규칙은 F1a(아직 없음)",
+   "모호": "M-28"
+  },
+  "h1_spread_value": {
+   "decided": false,
+   "value": null,
+   "근거": "7-2 552 · 7-4 639 — τ 0.5 에 해당하는 폭을 6-8 모의로 어림(sim/rules.py 가 값을 낸다 · 규칙 제안은 F1a_규칙글_제안.md 3절) · 규칙은 F1a",
+   "모호": "M-28"
+  },
+  "s5_interval_summary": {
+   "decided": false,
+   "value": "per_rater_median",
+   "선택지": {
+    "per_rater_median": "평가자마다 재판정 단위 간격의 중앙값 → 패널 중앙 · 범위",
+    "all_pairs": "모든 (평가자, 단위) 간격의 중앙 · 범위"
+   },
+   "모호": "M-20"
+  },
+  "complete_rule": {
+   "decided": false,
+   "value": "done_or_flagged",
+   "선택지": {
+    "done_or_flagged": "본 판정 188편이 모두 끝(done) 또는 신고(flagged)",
+    "done_only": "188편 모두 done(신고 뒤 바꾼 사본까지 판정)"
+   },
+   "모호": "M-25"
+  },
+  "same_save_twice": {
+   "decided": false,
+   "value": "refuse_if_differ",
+   "선택지": {
+    "refuse_if_differ": "같은 (기호 · 번호 · 판) 기록이 둘이고 내용이 다르면 멈춤(rc 3) · 같으면 하나로",
+    "latest": "t_server_saved 가 늦은 쪽"
+   },
+   "모호": "M-24"
+  },
+  "adjud_vote_basis": {
+   "decided": true,
+   "decided_by": "F1a 부록 A-5.5(«switch M-09 = judged») · A-5.10(2026-11-15 메인 — 검수 M9 · 추천값)",
+   "value": "judged",
+   "선택지": {
+    "judged": "판정한 표만 |양성 − 음성| ≤ 1(판정한 표가 없는 문항은 대상 아님)",
+    "all": "양성 · 음성 · 판정 불가 세 범주에서 첫째와 둘째의 차 ≤ 1(표 하나로 두 단계 결과가 바뀔 수 있는 영상)"
+   },
+   "근거": "4-9 348 «표 차 1 이하(5명 3:2 · 7명 4:3)» — 판정 불가 표가 섞일 때의 셈은 없다",
+   "모호": "M-09"
+  },
+  "mdd_form": {
+   "decided": false,
+   "value": "z_sum_se",
+   "선택지": {
+    "z_sum_se": "(z₀.₉₇₅ + z₀.₈₀)·SE",
+    "t_sum_se": "(t₀.₉₇₅(K−1) + t₀.₈₀(K−1))·SE(군집 쪽)"
+   },
+   "모호": "M-23"
+  },
+  "exclusion_before_counting": {
+   "decided": false,
+   "value": true,
+   "선택지": {
+    "true": "제외 사유가 있는 평가자를 먼저 빼고 G-P «완료 5명» · 홀수 규칙을 센다",
+    "false": "완료 수로 G-P · 홀수 규칙을 세고 제외는 그 뒤(홀수 규칙으로 뺀 사람이 제외 대상이면 따로 빼지 않음)"
+   },
+   "근거": "4-1 269 «6명이 끝나면 … 한 명을 빼» · 271 «평가자 자료 제외» · 7-1 502 «완료 5명 이상» — 둘의 차례가 없다",
+   "모호": "M-30"
+  },
+  "min_lift_tie": {
+   "decided": false,
+   "value": "round3|either",
+   "선택지": {
+    "round3|either": "소수 셋째 자리까지 같으면 동률 · 한쪽이라도 α 를 낼 수 없으면 기본 L1",
+    "exact|either": "부동소수 값이 똑같을 때만 동률 · 한쪽이라도 못 내면 L1",
+    "round3|both": "셋째 자리 동률 · 둘 다 못 낼 때만 L1(한쪽만 나면 그쪽)",
+    "exact|both": "정확히 같을 때만 동률 · 둘 다 못 낼 때만 L1"
+   },
+   "근거": "4-4 306 «동률이거나 α 를 낼 수 없으면(양성 0 등) … 기본 수준» — 동률의 자리수 · «낼 수 없으면»이 한쪽인지 둘 다인지 없다",
+   "모호": "M-31"
+  },
+  "calib_rate_items": {
+   "decided": false,
+   "value": "judgment_items",
+   "선택지": {
+    "judgment_items": "양성 비율 = E0a · E0b · E0c · E0d 판정 표에서 · 판정 불가 비율 = 같은 문항 표에서(영상 단위 판정 불가 포함)",
+    "all_stacked": "쌓은 표 전부(G-J 의 «판정 불가»가 양성 비율에도 들어간다)"
+   },
+   "근거": "4-4 308 «모든 평가자의 양성 비율과 판정 불가 비율» — 쌓은 문항에 G-J 가 들어 있어 G-J 의 양성(= 판정 불가)을 어디에 셀지 없다",
+   "모호": "M-32"
+  },
+  "prob_label_uncertain": {
+   "decided": false,
+   "value": "pos_over_mu",
+   "선택지": {
+    "pos_over_mu": "② 의 q 는 모든 판정 가능 단위에서 양성 표 / m_u(동률이면 저절로 0.5 · m_u < 3 도 pos/m_u)",
+    "half": "«불확실»(동률 · m_u < 3) 단위는 q = 0.5 로 둔다"
+   },
+   "근거": "4-9 346 «m_u < 3 이면 «불확실»(주 분석에서 빼고 민감도에서 확률 0.5) · 확률 라벨의 분모는 m_u» — m_u < 3 단위에서 두 글이 다른 값을 준다",
+   "모호": "M-34"
+  },
+  "three_state_scope": {
+   "decided": false,
+   "value": "both",
+   "선택지": {
+    "both": "기각 · 미기각 어느 결론에나 세 상태를 붙인다(⑧ 에서도 미기각이면 «결론이 같다»)",
+    "rejected_only": "기각(E1 등 «서는» 결론)에만 붙이고 미기각에는 붙이지 않는다",
+    "tested_only": "기각 · 미기각 모두에 붙이되, 규칙으로 시험하지 않은 가설(G-J 미통과의 H2 — 504 · E0a 판정 보류의 H1 — 576 p = 1)에는 붙이지 않는다"
+   },
+   "근거": "7-2 553 ««결론» = 같은 구간 판정(기각 · E1 등)이 서나 · 확증 결론과 2차 S1 · S3 의 결론마다» — 미기각도 «결론»인지 없다 · «both» 면 G-J 미통과로 시험하지 않은 H2 에도 «held» 가 붙는다(모의 기본 판에서 실제로 붙음 — 11-15 00시 잼) · 한 장 표 D17 행동 칸은 «columns ② ③» 만 적고 세 상태를 적지 않는다",
+   "모호": "M-33"
+  }
+ },
+ "모의_전용": {
+  "allow_undecided_flag": "--allow-undecided"
+ }
+}

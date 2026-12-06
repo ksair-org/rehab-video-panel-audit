@@ -1,0 +1,250 @@
+/* hidden 속성은 어떤 display 규칙보다 먼저다 — .veil { display: flex } 가 hidden 을 눌러 «신고한 영상입니다» 덮개가 늘 영상을 덮었다(v0.1 부터 · 2026-11-14 20:3x 교수님 화면에서 찾음). */
+[hidden] { display: none !important; }
+/* v0.2 — 한 칸에 모든 물음 · 누를 단추가 세로 한 줄 · 다음에 누를 줄이 저절로 도드라진다(추가 요구 3 D) — 글자 16px 이상 · 누를 곳 44px 이상 · 스크롤 0 */
+:root {
+  --bg: #f3f4f1;
+  --surface: #ffffff;
+  --ink: #161b1a;
+  --ink-2: #3f4947;
+  --ink-3: #5f6a67;
+  --line: #d3d8d3;
+  --accent: #0d5f57;
+  --accent-ink: #ffffff;
+  --accent-soft: #dff0ec;
+  --next: #e8a317;
+  --next-soft: #fff6df;
+  --warn: #6e4800;
+  --warn-soft: #fff1cc;
+  --na: #7a5300;
+  --na-soft: #fff4dc;
+  --danger: #9b2118;
+  --danger-soft: #fbe7e4;
+  --ok: #24602a;
+  --stage: #232625;
+  --stage-2: #2f3332;
+  --stage-ink: #e9ecea;
+  --top-h: 52px;
+  --panel-w: clamp(560px, 42vw, 680px);
+  --col: minmax(84px, 1fr);
+  --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.4; }
+button, input, select { font: inherit; }
+h1 { font-size: 26px; margin: 0 0 10px; letter-spacing: -0.01em; }
+h2 { font-size: 20px; margin: 0 0 8px; }
+p { margin: 0 0 8px; }
+.muted { color: var(--ink-3); }
+.small { font-size: 16px; }
+.lead { font-size: 19px; line-height: 1.5; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; }
+
+/* 위쪽 얇은 줄 */
+header.top { display: flex; align-items: center; gap: 10px; height: var(--top-h); padding: 0 12px; background: var(--surface); border-bottom: 1px solid var(--line); }
+header.top .brand { font-weight: 700; white-space: nowrap; color: var(--ink-2); }
+header.top .hpos { font-weight: 700; color: var(--accent); white-space: nowrap; }
+header.top .spacer { flex: 1; }
+.practice-tag { background: var(--na-soft); color: var(--na); border: 2px solid #e2b85a; font-weight: 800; padding: 3px 12px; border-radius: 6px; font-size: 17px; white-space: nowrap; }
+.savestate { padding: 3px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; font-size: 15px; }
+.savestate.err { background: var(--danger-soft); color: var(--danger); font-weight: 700; }
+.savestate.wait { background: var(--warn-soft); color: var(--warn); font-weight: 700; }
+.tbtn { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); background: var(--surface); border-radius: 7px; cursor: pointer; color: var(--ink); white-space: nowrap; }
+.tbtn:hover:not(:disabled) { border-color: var(--ink-3); }
+.tbtn.danger { color: var(--danger); border-color: #dba59e; font-weight: 700; }
+.tbtn:disabled { opacity: 0.35; cursor: not-allowed; }
+.tbtn.fixnext { background: var(--next-soft); border: 2px solid var(--next); font-weight: 800; }   /* 고치는 동안 위쪽 «다음 영상으로 ▶»(I-2) */
+.tbtn.fixnext:disabled { background: var(--surface); border: 1px solid var(--line); font-weight: 400; }
+.tbtn.hl, .hl { outline: 5px solid var(--next); outline-offset: 2px; animation: pulse 0.9s ease-in-out infinite; position: relative; z-index: 2; color: var(--ink) !important; }
+/* 따라 하기의 깜박임(추가 요구 12 Q) — 바탕 · 테두리 · 바깥 빛이 같이 뛴다 · 0.9초 주기(1초에 3번 넘게 번쩍이지 않는다) · 글자는 --ink(진한 노랑 위 대비 넉넉 — 영상 아래 어두운 단추 · 빨간 단추도) */
+@keyframes pulse    { 0%, 100% { outline-color: var(--next); background-color: #ffd24d; box-shadow: 0 0 0 0 rgba(232, 163, 23, 0.8); }
+                      50%      { outline-color: #b97800;     background-color: #fff6df; box-shadow: 0 0 0 12px rgba(232, 163, 23, 0); } }
+@keyframes pulseRow { 0%, 100% { outline-color: var(--next); background-color: #ffd24d; box-shadow: inset 6px 0 0 var(--next), 0 0 0 0 rgba(232, 163, 23, 0.8); }
+                      50%      { outline-color: #b97800;     background-color: #fff6df; box-shadow: inset 6px 0 0 var(--next), 0 0 0 12px rgba(232, 163, 23, 0); } }
+@media (prefers-reduced-motion: reduce) { .tbtn.hl, .hl, .row.next, .tutfree .row.next { animation: none !important; } .tbtn.hl, .hl, .tutfree .row.next { outline-width: 5px; background-color: #ffd24d !important; } }   /* 단추 바탕 규칙(.row.next .obtn 등)보다 앞서게 */
+
+/* 일반 쪽 — 인사 · 끝 · 묶음 끝 */
+main.page { padding: 28px 20px; min-height: calc(100vh - var(--top-h)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; }
+.card.msg { max-width: 760px; margin: 4vh auto 0; }
+.banner { border-radius: 8px; padding: 8px 14px; margin: 10px 0; }
+.banner.warn { background: var(--warn-soft); color: var(--warn); border: 1px solid #e8cd82; }
+.banner.danger { background: var(--danger-soft); color: var(--danger); border: 1px solid #eab9b2; }
+.banner.info { background: var(--accent-soft); color: var(--accent); border: 1px solid #b6d9d2; }
+.btn { min-height: 44px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 0 16px; border-radius: 8px; cursor: pointer; }
+.btn:hover:not(:disabled) { border-color: var(--ink-3); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.btn.danger { color: var(--danger); border-color: #dba59e; font-weight: 700; }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; vertical-align: middle; }   /* «판정 기준 글 읽기»(11-15) — 단추와 같은 꼴 · 44px */
+.critline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.btn.big { min-height: 52px; padding: 0 24px; font-size: 18px; }
+.btn.huge { min-height: 64px; padding: 0 48px; font-size: 22px; margin-top: 8px; }
+.linkbtn { background: none; border: 0; color: var(--ink-3); text-decoration: underline; cursor: pointer; padding: 0 4px; min-height: 30px; font-size: 15px; }
+.row.end { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; flex-wrap: wrap; }
+.card .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+.gactions { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+details.fallback summary { cursor: pointer; color: var(--accent); min-height: 32px; }
+.checkline { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 2px solid var(--next); border-radius: 10px; background: var(--next-soft); margin: 14px 0; cursor: pointer; font-size: 18px; }
+.checkline input { margin-top: 4px; width: 24px; height: 24px; accent-color: var(--accent); }
+.caption { background: #111413; color: #fff; font-size: 19px; line-height: 1.45; padding: 10px 14px; border-radius: 8px; margin-top: 8px; border-left: 6px solid var(--next); }
+.caption.big { font-size: 21px; margin: 6px 0 12px; }
+.tut-outro .card.msg { margin-top: 10vh; }
+.narrow { position: fixed; inset: 0; z-index: 50; background: var(--bg); display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+
+/* 판정 화면 — 영상 왼쪽 · 물음 오른쪽 한 칸 */
+main.rating { display: grid; grid-template-columns: minmax(0, 1fr) var(--panel-w); height: calc(100vh - var(--top-h)); overflow: hidden; }
+.stage { background: var(--stage); color: var(--stage-ink); display: flex; flex-direction: column; padding: 10px 12px 10px; min-height: 0; min-width: 0; }
+.vidbox { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; background: #1b1d1c; border-radius: 8px; overflow: hidden; }
+.vidbox video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.veil { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; background: var(--stage-2); color: var(--stage-ink); font-size: 18px; }
+.flash { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: rgba(13, 95, 87, 0.94); color: #fff; font-size: 26px; font-weight: 800; padding: 16px 30px; border-radius: 12px; }
+.ctrl { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 8px; margin-top: 8px; }
+.ctrl.loop { grid-template-columns: 1.4fr 1fr 1fr; }   /* 되풀이 재생 — «❚❚ 멈춤/▶ 재생» · 한 장면 둘(추가 요구 13 S-2) */
+.cbtn { min-height: 48px; padding: 0 8px; background: var(--stage-2); color: var(--stage-ink); border: 1px solid #4a504e; border-radius: 8px; cursor: pointer; white-space: nowrap; font-size: 17px; }
+.cbtn.wide { background: #0f6158; border-color: #0f6158; font-weight: 700; }
+.cbtn:disabled { opacity: 0.4; cursor: not-allowed; }
+/* 카메라 줄은 오른쪽 물음 칸의 첫 줄로 옮겼다(추가 요구 9 L-2) — 영상 아래에는 재생 단추만 */
+
+.panel { background: var(--surface); border-left: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; padding: 8px 12px 6px; }
+.lockline { flex: none; background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 8px 12px; font-weight: 700; margin-bottom: 6px; font-size: 17px; }
+.lockline[hidden] { display: none; }
+.qa { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 4px; }
+.qa.locked > :not(#row-view):not(.lockslot) { opacity: 0.45; }
+.row.locked:not(#row-view) { opacity: 0.45; }   /* 아직 차례가 아닌 줄(추가 요구 13 R) */   /* 첫 재생 동안 카메라 줄만 열려 있다(L-2) */
+/* «끝까지 보시면 열립니다» — 카메라 줄 바로 아래 높이 0 자리에서 잠긴 줄 위에 겹쳐 뜬다(물음 칸 높이를 쓰지 않는다) */
+.lockslot { position: relative; height: 0; z-index: 3; margin: -4px 0 0; }   /* 물음 칸 gap 4px 를 되돌린다 — 1366x657 팔 화면이 1px 넘쳤다(11-14 L 잰 값) */
+.lockslot .lockline { position: absolute; left: 0; right: 0; top: 2px; margin: 0; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12); }
+.qtitle { font-size: 22px; margin: 4px 4px 8px; }
+/* 정의 칸(11-15) — 물음 칸(#qa) 아래 · 장면 번호 줄 위. 높이는 두 줄로 고정(글과 상관없이 같다 — 다음 줄로 넘어가도 단추 자리가 안 움직인다 · D-1).
+   12px · 가장 긴 이름(26자) + 정의 60자가 다섯 창 모두 두 줄 안(시험 «정의칸» · rubric_text_update.py 가 잰다) · 자리표시면 비우고 높이는 그대로 */
+.defbox { flex: none; height: calc(2 * 1.25em + 4px); padding: 2px 8px; border-radius: 6px; font-size: 12px; line-height: 1.25; color: var(--ink-2); overflow: hidden; }
+.defbox.has { background: var(--bg); }
+.defbox .dtxt { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.defbox .dname { color: var(--ink); }
+.pfoot { flex: none; display: flex; align-items: center; justify-content: space-between; padding-top: 4px; color: var(--ink-3); font-size: 15px; }
+.frameind { font-variant-numeric: tabular-nums; }
+.practice-note { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); z-index: 2; pointer-events: none; padding: 3px 12px; border-radius: 6px; background: rgba(255, 255, 255, 0.92); color: #3a4240; font-size: 15px; font-weight: 700; white-space: nowrap; }   /* 연습용 그림 표시(추가 요구 16 V-3) — 영상 칸 맨 위 가운데 · 누를 곳 · 영상 다섯 점(15%~85%)을 가리지 않는다 */
+.vloading { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); z-index: 3; pointer-events: none; padding: 4px 14px; border-radius: 6px; background: rgba(20, 26, 25, 0.78); color: #fff; font-size: 16px; font-weight: 700; white-space: nowrap; }   /* 받는 중이라 멈춤(추가 요구 15 Y-3) — 영상 칸 아래 가운데 · 0.5초 넘을 때만 */
+.vfail { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: rgba(20, 26, 25, 0.82); color: #fff; font-size: 18px; font-weight: 700; }   /* 받기 실패 — 영상 칸만 덮고 «다시 시도»(막다른 화면 0) */
+.vloading[hidden], .vfail[hidden] { display: none; }
+.resync-note { position: fixed; top: calc(var(--top-h) + 6px); left: 50%; transform: translateX(-50%); z-index: 40; pointer-events: none; padding: 5px 14px; border-radius: 8px; background: #1f2a28; color: #fff; font-size: 16px; font-weight: 700; white-space: nowrap; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); }   /* 같은 링크를 다른 창에서 이어 했을 때 한 줄(추가 요구 15 U-4) — 누를 곳을 막지 않는다 */
+.resync-note[hidden] { display: none; }
+.pfoot .lockline { flex: 1 1 auto; min-width: 0; margin: 0 8px; padding: 1px 10px; font-size: 15px; line-height: 1.35; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-radius: 6px; }   /* 잠금 글 자리 = 장면 번호 줄 가운데(추가 요구 17 X) — 물음 줄을 덮지 않는다 */
+
+/* 한 줄 = 이름 칸 + 단추 칸 네 개(세로로 같은 자리 — 마우스를 아래로만 내린다 · D-1)
+   이름 칸 2.3fr — 정의 32자가 두 줄 안에 들도록(1fr 이면 118px 로 팔 문항 정의가 세 줄이 되어 잘렸다 · 11-14 시험) */
+.row { display: grid; grid-template-columns: minmax(118px, 2.3fr) repeat(4, var(--col)); gap: 5px; align-items: center; padding: 2px 6px; border-radius: 9px; border: 2px solid transparent; }
+.row .rname { display: flex; flex-direction: column; justify-content: center; line-height: 1.2; min-width: 0; }
+.row .rname b { font-size: 17px; line-height: 1.1; }   /* 팔 문항 여덟 줄이 1366x657 에서 넘쳤다(517>511 · 11-14) */
+/* 문항 이름 = 쉬운 말 label(J-3) — 두 줄까지. 줄마다 있던 정의 줄(한 줄 · 약 14자)은 없앴다 — 정의는 물음 칸 아래 «정의 칸» 하나에(11-15 · .defbox) */
+.row.item .rname b.lbl { font-size: 15px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.itemsq { font-size: 13px; font-weight: 700; color: var(--ink-2, var(--ink)); padding: 0 8px; line-height: 1.2; }
+.row .ropts { display: contents; }
+.row.done { opacity: 0.62; }
+.row.done .obtn.sel { opacity: 1; }
+.row.next { border-color: var(--next); background: var(--next-soft); opacity: 1; box-shadow: inset 6px 0 0 var(--next), 0 0 0 3px rgba(232, 163, 23, 0.18); }   /* 왼쪽 굵은 띠 6px(L-3) · 실제 판정 화면에서는 깜박이지 않는다 */
+/* 따라 하기 상황 0 · 1 — 다음에 누를 줄이 깜박인다(M-3 · 상황 2~6 은 .hl 이 깜박인다) */
+.tutfree .row.next { outline: 5px solid var(--next); outline-offset: -3px; animation: pulseRow 0.9s ease-in-out infinite; position: relative; z-index: 2; }   /* 바깥 빛이 물음 칸 가장자리에서 잘려도 바탕 · 테두리가 뛴다(Q-1) */
+.row.judg .rname b, .row.overall .rname b { font-size: 17px; }
+.row .ropts.c2 .obtn { grid-column: span 2; }
+.row .ropts.c1 .obtn { grid-column: span 4; }
+.row .ropts.c1.vlist { display: grid; grid-column: span 4; grid-template-columns: 1fr 1fr; gap: 5px; }
+.row .ropts.c1.vlist .obtn { grid-column: auto; }
+.camrow.row { grid-template-columns: minmax(118px, 2.3fr) repeat(3, minmax(0, 1.333fr)); }
+.camrow .rname b.lbl { font-size: 15px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+/* 카메라 방향 도식(L-4) — 그림은 단추 글 옆 · 한 변 36px 이상 */
+.obtn.pbtn.side { flex-direction: row; justify-content: center; align-items: center; gap: 6px; padding: 2px 4px; min-height: 44px; }
+.obtn.pbtn.side .ofig { border-radius: 5px; }
+.obtn.pbtn.side .ofig svg.pict { width: 38px; }
+.obtn { min-height: 46px; padding: 0 6px; border: 1px solid var(--line); border-radius: 8px; background: #fafbf9; color: var(--ink); cursor: pointer; font-size: 17px; line-height: 1.15; text-align: center; overflow: hidden; }
+.obtn.reason { font-size: 15px; }
+.obtn:hover:not(:disabled) { border-color: var(--ink-2); background: #fff; }
+.obtn.sel { border-color: var(--accent); background: var(--accent); color: #fff; font-weight: 700; }
+.obtn.na { color: var(--na); }
+.obtn.na.sel { background: #b07d17; border-color: #b07d17; color: #fff; }
+.obtn.undo { color: var(--ink-3); font-size: 15px; }
+.obtn:disabled { cursor: not-allowed; }
+.row.next .obtn:not(.sel) { border-color: #d7a440; background: #fff; }
+.row.toband .obtn, .row.fixdone .obtn { font-weight: 700; }
+.bandback { margin-top: 10px; }
+/* 범위 보기의 정의 도식(추가 요구 8 K) — 이름은 윗줄 전체 · 보기 단추는 가로로 나란히(그림 셋 + «판정 불가») ·
+   그림 한 변 100px 이상(1366x657 포함) · 고른 단추는 지금 꼴(청록 바탕) 그대로 · 그림은 흰 판 위라 고른 뒤에도 대비가 같다 */
+.row.prow { grid-template-columns: repeat(3, minmax(0, 1.4fr)) minmax(0, 1fr); align-items: stretch; row-gap: 4px; padding-top: 4px; padding-bottom: 6px; }
+.row.prow .rname { grid-column: 1 / -1; }
+.obtn.pbtn { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 5px; padding: 6px 6px 8px; min-height: 46px; }
+.obtn.pbtn.na { justify-content: center; }   /* 그림 없는 «판정 불가» — 같은 높이 · 글은 가운데 */
+.obtn.pbtn .ofig { display: block; flex: none; background: #fff; border: 1px solid var(--line); border-radius: 7px; line-height: 0; }
+.obtn.pbtn .ofig svg.pict { display: block; width: clamp(100px, 8.4vw, 128px); height: auto; aspect-ratio: 1 / 1; }
+.obtn.pbtn .olbl { display: block; line-height: 1.15; }
+.obtn.pbtn.sel .ofig { border-color: #fff; }
+.obtn.pbtn .reftxt { font-family: var(--font); }
+.flagged { background: var(--danger-soft); border: 1px solid #eab9b2; color: var(--danger); border-radius: 8px; padding: 12px 14px; }
+.toast { position: fixed; right: 16px; bottom: 16px; z-index: 15; background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: 8px; padding: 10px 14px; box-shadow: 0 4px 18px rgba(0,0,0,0.12); display: flex; align-items: center; gap: 10px; }
+dialog { border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; max-width: min(760px, 94vw); color: var(--ink); }
+dialog::backdrop { background: rgba(18, 24, 22, 0.55); }
+ul.keylist { font-size: 18px; padding-left: 22px; }
+/* 따라 하기 — 한눈에 연습인 줄(F-3): 머리 띠 색을 바꾼다 */
+#top.practicing { background: #fff1cf; border-bottom-color: #e2b85a; }
+.practice-tag.test { background: #e8eefc; color: #2c4a8a; border-color: #9bb0dd; }
+.scenlist { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0 14px; }
+.scenlist p { grid-column: span 2; margin: 0 0 2px; }
+.btn.scen { text-align: left; min-height: 44px; }
+/* 도움말의 «문항 정의» 목록(11-15) — 정의가 채워졌을 때만 · 넓은 창 · 한 정의 = 이름 칸 + 정의 칸 한 줄(13px) · 상황 단추는 네 칸 두 줄 — 다섯 창 스크롤 0 */
+dialog.helpwide { width: min(1240px, 96vw); max-width: min(1240px, 96vw); padding: 14px 22px; }
+dialog.helpwide .scenlist { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 6px 0 8px; }
+dialog.helpwide .scenlist p { grid-column: 1 / -1; }
+.helpdefs { margin: 2px 0 6px; }
+.helpdefs h3 { font-size: 16px; margin: 0 0 3px; }
+.deflist { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 14px; row-gap: 2px; margin: 0; font-size: 13px; line-height: 1.3; }
+.deflist dt { font-weight: 700; }
+.deflist dd { margin: 0; color: var(--ink-2); }
+
+/* 낮은 창(높이 700px 이하 · 1366×657 등) — 영상 칸을 20px 키운다. 3:2(1620×1080) 영상이 1366×657 에서 칸 폭의 91% 만 찼다(11-14 추가 요구 6 (c) 잰 값).
+   여백만 줄이고 단추 높이(44px 이상)는 그대로 둔다. */
+/* 문항이 6 → 7 이 되어(추가 요구 17 W-6 ⓐ) 높이 800px 이하 창에서 줄 사이 · 줄 테두리 · 위 띠를 줄였다 — 누를 곳 44px 는 그대로.
+   1366×768 에서 «← 앞 물음 보기»로 돌아온 팔 화면이 7px 넘쳤다(11-14 잰 값) */
+@media (max-height: 800px) {
+  :root { --top-h: 46px; }
+  .qa { gap: 2px; }
+  .row { padding-top: 0; padding-bottom: 0; border-width: 1px; }
+}
+@media (max-height: 700px) {
+  .stage { padding-top: 4px; padding-bottom: 4px; }
+  .ctrl { margin-top: 4px; }
+  /* 카메라 줄이 물음 칸 첫 줄로 들어와(추가 요구 9 L-2) 1366x657 에서 «← 앞 물음 보기»로 돌아온 화면이 53px 넘쳤다(팔 · 11-14 잰 값).
+     여백 · 사이 · 아래 줄만 줄인다 — 누를 곳은 44px 그대로 */
+  .panel { padding-top: 4px; padding-bottom: 2px; }
+  .obtn { min-height: 44px; }
+  .pfoot { padding-top: 0; font-size: 13px; }
+  .pfoot .linkbtn { min-height: 22px; font-size: 13px; }
+}
+
+/* 조정 묶음(11-15 · 재설계서 4-9) — 줄 이름 아래 «답 수»(모든 평가자 · 이름 없이) 한 줄 · 정의는 본 판정처럼 물음 칸 아래 정의 칸(.defbox).
+   범위 줄은 같은 화면에 다른 물음과 함께 나오므로 그림 단추를 가로(그림 44px · 글 옆)로 줄인다 — 세로 그림(100~128px)이면 팔 6물음이
+   1366×657 에서도 맞춤(zoom 0.78)이 들었고 1024×465 에서는 맞춤 하한(0.6)으로도 30px 넘쳤다(11-15 잰 값). 누를 곳은 44px 이상 그대로 */
+.adjhead { flex: none; font-size: 13px; font-weight: 700; color: var(--accent); padding: 2px 8px 0; line-height: 1.25; }
+.row.adj .adjvotes { font-size: 12px; line-height: 1.2; color: var(--ink-2); margin-top: 1px; }
+.row.adj .adjvotes .k { font-weight: 700; color: var(--ink-3); }
+.row.adj .adjvotes .vt { font-weight: 700; color: var(--accent); }
+.adjmode .row.prow { padding-top: 2px; padding-bottom: 3px; row-gap: 2px; }
+.adjmode .obtn.pbtn { flex-direction: row; justify-content: center; align-items: center; gap: 6px; padding: 2px 6px; min-height: 46px; }
+.adjmode .obtn.pbtn .ofig svg.pict { width: 44px; }
+.practice-tag.adj { background: var(--accent-soft); color: var(--accent); border-color: #9fcbc2; }
+/* 조정 안내(11-15) — 마감 줄까지 아홉 칸이라 낮은 창에서 넘쳤다: 1280×609 22px · 125% 1093×503 124px · 1024×465 160px(«시작»이 창 밖 · 11-15 잰 값).
+   글은 그대로 두고 이 화면만 여백 · 줄 사이 · 글자 크기를 줄인다(app.js renderAdjIntro 가 main 에 adjintro 를 붙인다) — 누를 곳은 44px 이상(«시작» 52px) */
+@media (max-height: 640px) {
+  main.page.adjintro { padding-top: 10px; padding-bottom: 10px; }
+  .adjintro .card.msg { margin-top: 0; }
+}
+@media (max-height: 540px) {
+  main.page.adjintro { padding-top: 6px; padding-bottom: 6px; }
+  .adjintro .card.msg { padding: 10px 22px; }
+  .adjintro .card.msg h1 { font-size: 22px; line-height: 1.25; margin-bottom: 4px; }
+  .adjintro .card.msg p { margin-bottom: 4px; line-height: 1.35; }
+  .adjintro .card.msg p.lead { font-size: 17px; line-height: 1.4; }
+  .adjintro .card.msg .btn.huge { min-height: 52px; font-size: 20px; margin-top: 2px; }
+  .adjintro .card.msg p.opnote { margin: 6px 0 0; line-height: 1.4; }
+}
+
+/* 운영 주체 한 줄(메인 요구 8) — 작고 옅게 · 시작 · 묶음 끝 · 다 끝남 화면 아래 */
+.card.msg .opnote { margin: 22px 0 0; font-size: 12px; line-height: 1.45; color: var(--ink-3); max-width: 46em; }

@@ -1,0 +1,428 @@
+{
+  "_머리": "초안 — 교수님 임상 검토 반영(2026-11-15 · 결정표 2부 R1~R6b). 문항 구성(id · 짧은 이름 · 운동 · 종류)만 재설계서 v0.4(4-4 · 4-6 · 4-8 · 4-9 · 5-2)와 원고 v1 표(tab:rubric)에서 가져왔다. 정의 19칸 · 얼굴 신고 글은 교수님 임상 검토(11-15)로 채웠다(출처 «_정의_출처») · 각도 · 초 문턱은 넣지 않았다(5-2 의 3). · 변경(11-14 추가 요구 17 W · 교수님 실제 영상 시연): 팔 ARM_PAUSE · 무릎 KNEE_ABDUCT 새 줄(문항 6 → 7) · ARM_DROP · KNEE_DROP 글 «툭 떨어뜨림» → «천천히 내리지 않고 빠르게 내림» — 까닭(힘 빠짐)을 짐작하게 하는 글 → 보이는 것(빠르기)만 · code 는 그대로라 뜻이 넓어졌다 · 판정하기 어렵다 이유 incomplete 글 «반복 불완전» → «동작이 다 안 나옴(올림이나 내림이 없음)»(code 그대로) · F1a 고정 전 · 초안",
+  "_정의_출처": "교수님 임상 검토 2026-11-15(결정표 2부 R1~R6b · 정의 19줄 고칠 글 없음) — 정의 19칸은 결정표 2부 «문항 표 19줄» 초안 그대로이고, R 결정이 줄의 뜻을 정한 두 줄만 그 결정을 따랐다: 전체 판정 = R1 B · 팔을 어디까지 = R5d 팔꿉 · R6b 두 팔이면 더 낮은 팔. 얼굴 신고 글 = R2 나(«…» 자리는 확인 창의 «신고하기» 단추에 맞춤). 등급 경계(R4 나 · R5b · R5c) · 반복 규칙(R5a) · 가장자리 12줄(R6)은 기준표에 넣을 칸이 없어 판정 기준 글(B_평가자_글/12_판정기준_글.md)에만 둔다.",
+  "rubric_id": "rubric_v2",
+  "version": "v2-초안-0.4 (2026-11-15 · 교수님 임상 검토 반영)",
+  "placeholder_definition": "정의는 루브릭 v2 초안에서 채움 — 교수님 임상 검토 전",
+  "scale": {
+    "_출처": "재설계서 v0.4 4-6 · 5-2 의 4 · 5",
+    "levels": [
+      {
+        "code": "none",
+        "label": "없음"
+      },
+      {
+        "code": "slight",
+        "label": "약간"
+      },
+      {
+        "code": "marked",
+        "label": "뚜렷함"
+      },
+      {
+        "code": "na",
+        "label": "판정 불가"
+      }
+    ],
+    "na_reasons": [
+      {
+        "code": "occlusion",
+        "label": "가림 때문에"
+      },
+      {
+        "code": "view_frame",
+        "label": "시점·화면 밖"
+      },
+      {
+        "code": "other",
+        "label": "그 밖"
+      }
+    ],
+    "na_hint": "판정 불가는 관찰할 수 있는 이유가 있을 때만 고릅니다. 확신이 없으면 가장 가까운 등급을 고릅니다."
+  },
+  "view": {
+    "_출처": "4-6 «카메라 시점 한 칸» · 5-2 의 7",
+    "question": "카메라가 어느 쪽에서 찍었습니까?",
+    "options": [
+      {
+        "code": "front",
+        "label": "정면",
+        "pict": {
+          "kind": "cam_top",
+          "angle_deg": 0
+        }
+      },
+      {
+        "code": "oblique",
+        "label": "비스듬",
+        "pict": {
+          "kind": "cam_top",
+          "angle_deg": 45
+        }
+      },
+      {
+        "code": "side",
+        "label": "옆",
+        "pict": {
+          "kind": "cam_top",
+          "angle_deg": 90
+        }
+      }
+    ],
+    "question_status": "초안 — 교수님 결정 전(추가 요구 9 L-1)",
+    "figure_status": "초안 — 교수님 결정 전 · 그림은 대표 방향이지 경계가 아니다 · 왼쪽 · 오른쪽은 가르지 않는다",
+    "definition": "몸통이 향한 쪽 기준 · 뒤는 정면에"
+  },
+  "judgeability": {
+    "id": "G-J",
+    "_출처": "4-6 «영상 단위» · 5-2 의 5",
+    "question": "이 영상으로 판정할 수 있습니까?",
+    "ok": {
+      "code": "ok",
+      "label": "판정할 수 있다"
+    },
+    "not_ok_reasons": [
+      {
+        "code": "not_exercise",
+        "label": "그 운동이 아님"
+      },
+      {
+        "code": "no_movement",
+        "label": "움직임 없음"
+      },
+      {
+        "code": "incomplete",
+        "label": "동작이 다 안 나옴(올림이나 내림이 없음)"
+      },
+      {
+        "code": "out_of_frame",
+        "label": "화면 밖"
+      },
+      {
+        "code": "oblique_view",
+        "label": "비스듬한 시야"
+      },
+      {
+        "code": "occlusion",
+        "label": "가림 때문에 판정하기 어렵다"
+      }
+    ],
+    "definition": "이유 여섯 가운데 하나가 보일 때만 «어렵다»",
+    "not_ok_label": "판정하기 어렵다"
+  },
+  "overall": {
+    "id": "E0a",
+    "_출처": "4-6 «전체 판정» · 판정 불가(이유 포함)",
+    "question": "수행 전체가 정확했습니까?",
+    "options": [
+      {
+        "code": "correct",
+        "label": "정확"
+      },
+      {
+        "code": "incorrect",
+        "label": "부정확"
+      },
+      {
+        "code": "na",
+        "label": "판정 불가"
+      }
+    ],
+    "na_reasons_from": "scale.na_reasons",
+    "definition": "물리치료사로서 바로잡아 줄 동작이 있으면 부정확 · 범위가 작은 것만으로는 부정확 아님(범위는 다음 화면)"
+  },
+  "items": [
+    {
+      "id": "ARM_ASSIST",
+      "short": "외부 도움",
+      "label": "다른 손이나 물건의 도움을 받아 올림",
+      "exercise": "arm",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "원고 v1 표 오류 문항(External assistance)",
+      "definition": "다른 손 · 물건이 끌어올리거나 받침",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "ARM_MOMENTUM",
+      "short": "반동",
+      "label": "팔을 반동으로 올림",
+      "exercise": "arm",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "v1 표(momentum) · 심사자 3 «반동»",
+      "definition": "흔들었다가 그 힘으로 휘둘러 올림",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "ARM_PAUSE",
+      "short": "끊어 움직임",
+      "label": "올리거나 내리는 도중에 멈춤(끊어서 움직임)",
+      "exercise": "arm",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "교수님 11-14 20~21시 실제 영상 시연 «팔을 올릴때 뚝뚝 끝어서 올리는거» · «90도에서 멈추고 올라가고 내릴때고 90도에서 한번 멈추고» (추가 요구 17 W-1)",
+      "definition": "도중에 멈췄다 같은 방향으로 다시 감",
+      "label_status": "초안 — 교수님 결정 전"
+    },
+    {
+      "id": "ARM_DROP",
+      "short": "팔 떨굼",
+      "label": "내릴 때 팔을 천천히 내리지 않고 빠르게 내림",
+      "exercise": "arm",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "v1 표(dropping the arm)",
+      "definition": "올릴 때보다 분명히 빠르게 내림",
+      "label_status": "초안 — 교수님 결정 전"
+    },
+    {
+      "id": "ARM_PLANE",
+      "short": "운동 평면 변화",
+      "label": "올리는 도중에 팔의 방향이 바뀜",
+      "exercise": "arm",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": true,
+      "status": "확정 전",
+      "source": "v1 표(change of movement plane) · 심사자 3 «운동 평면 변화» · 5-2 의 9 희귀 «팔 평면»",
+      "definition": "앞↔옆으로 도중에 바뀜(한 방향이면 괜찮음)",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "ARM_SHOULDER",
+      "short": "어깨 대상(보상)",
+      "label": "어깨에서 대상(보상)작용이 있음",
+      "exercise": "arm",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "v1 표(shoulder substitution) · 심사자 3 «어깨 보상» — 한 문항으로 둠(확정 전)",
+      "definition": "시작보다 어깨가 올라감 · 어깨선 기욺",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "ARM_TRUNK",
+      "short": "몸통 대상",
+      "label": "몸통에서 대상(보상)작용이 있음",
+      "exercise": "arm",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "v1 표(trunk substitution) · 심사자 3 «몸통 대상»",
+      "definition": "몸통이 기울거나 젖혀지거나 돌아감",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "KNEE_HAND",
+      "short": "손으로 들기",
+      "label": "손으로 다리를 들어 올림",
+      "exercise": "knee",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "v1 표(lifting the leg with the hand)",
+      "definition": "손으로 잡거나 받쳐 듦(의자 짚기는 아님)",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "KNEE_OTHERLEG",
+      "short": "반대쪽 다리 도움",
+      "label": "반대쪽 다리로 받쳐 올림",
+      "exercise": "knee",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "v1 표(assistance from the other leg)",
+      "definition": "반대쪽 발 · 정강이를 대어 함께 듦",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "KNEE_MOMENTUM",
+      "short": "반동",
+      "label": "다리를 반동으로 올림",
+      "exercise": "knee",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": true,
+      "status": "확정 전",
+      "source": "v1 표(momentum) · 심사자 3 «반동» · 5-2 의 9 희귀 «무릎 반동»",
+      "definition": "뒤로 당겼다가 차올리듯 폄",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "E0b",
+      "short": "허벅지 들림",
+      "label": "넓적다리(허벅지)가 의자에서 들림",
+      "exercise": "knee",
+      "kind": "error",
+      "screen": "main",
+      "gate": true,
+      "rare": false,
+      "status": "확정 전",
+      "source": "6-2 E0b 관문 · v1 표(thigh lifting off the seat) · 심사자 3 «넓적다리 들림» — 같은 문항으로 둠 · 시점별 «최소 들림» 두 수준(5-2 의 2 · 4-4)은 정의 확정 뒤",
+      "definition": "정면 무릎 높이 · 옆 넓적다리와 의자 틈",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "KNEE_DROP",
+      "short": "다리 떨굼",
+      "label": "내릴 때 다리를 천천히 내리지 않고 빠르게 내림",
+      "exercise": "knee",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": true,
+      "status": "확정 전",
+      "source": "v1 표(dropping the leg) · 5-2 의 9 희귀 «무릎 떨굼»",
+      "definition": "펼 때보다 분명히 빠르게 내림",
+      "label_status": "초안 — 교수님 결정 전"
+    },
+    {
+      "id": "KNEE_ABDUCT",
+      "short": "벌려 올림",
+      "label": "다리를 벌린 채 올림",
+      "exercise": "knee",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "교수님 11-14 20~21시 실제 영상 시연 «다리를 모으고 올리지 않고 벌리고 올리는거는?» (추가 요구 17 W-2)",
+      "definition": "시작보다 무릎 · 발이 바깥으로 벌어짐",
+      "label_status": "초안 — 교수님 결정 전"
+    },
+    {
+      "id": "KNEE_TRUNK",
+      "short": "몸통으로 던지기",
+      "label": "몸통에서 대상(보상)작용이 있음",
+      "exercise": "knee",
+      "kind": "error",
+      "screen": "main",
+      "gate": false,
+      "rare": false,
+      "status": "확정 전",
+      "source": "v1 표(throwing the leg with the trunk) · 심사자 3 «몸통 대상»과의 관계 확정 전",
+      "definition": "몸통이 젖혀지거나 기욺",
+      "label_status": "초안 — 교수님 임상 검토 전"
+    },
+    {
+      "id": "E0c",
+      "short": "팔 높이 띠",
+      "label": "팔을 어디까지 올렸습니까?",
+      "options": [
+        {
+          "code": "below",
+          "label": "어깨 높이보다 아래",
+          "pict": {
+            "kind": "arm_front",
+            "angle_deg": -45
+          }
+        },
+        {
+          "code": "level",
+          "label": "어깨 높이쯤",
+          "pict": {
+            "kind": "arm_front",
+            "angle_deg": 0
+          }
+        },
+        {
+          "code": "above",
+          "label": "어깨 높이보다 위",
+          "pict": {
+            "kind": "arm_front",
+            "angle_deg": 50
+          }
+        },
+        {
+          "code": "na",
+          "label": "판정 불가"
+        }
+      ],
+      "options_status": "초안 — 교수님 결정 전",
+      "figure_status": "초안 — 교수님 결정 전 · 그림의 자세는 그 구간의 대표 자세이지 경계가 아니다",
+      "exercise": "arm",
+      "kind": "band",
+      "screen": "band",
+      "gate": true,
+      "rare": false,
+      "status": "확정 전",
+      "source": "띠 경계 미정 · 보기는 문항마다 자기 보기(options · 추가 요구 7 J-4 · 경계는 교수님이 정함) · 6-2 E0c 관문 · 4-6 범위 띠 · 기준점은 어깨선(5-2 의 1) · SHine-K 각도 구간을 쓰지 않음(5-2 의 3)",
+      "definition": "꼭대기 때 팔꿉과 어깨선을 견줌 · 두 팔이면 더 낮은 팔"
+    },
+    {
+      "id": "E0d",
+      "short": "무릎 폄 범위 띠",
+      "label": "무릎을 어디까지 폈습니까?",
+      "options": [
+        {
+          "code": "little",
+          "label": "거의 펴지 못함",
+          "pict": {
+            "kind": "knee_side",
+            "angle_deg": 75
+          }
+        },
+        {
+          "code": "half",
+          "label": "절반쯤 폄",
+          "pict": {
+            "kind": "knee_side",
+            "angle_deg": 45
+          }
+        },
+        {
+          "code": "nearly_full",
+          "label": "거의 다 폄",
+          "pict": {
+            "kind": "knee_side",
+            "angle_deg": 10
+          }
+        },
+        {
+          "code": "na",
+          "label": "판정 불가"
+        }
+      ],
+      "options_status": "초안 — 교수님 결정 전",
+      "figure_status": "초안 — 교수님 결정 전 · 그림의 자세는 그 구간의 대표 자세이지 경계가 아니다",
+      "exercise": "knee",
+      "kind": "band",
+      "screen": "band",
+      "gate": true,
+      "rare": false,
+      "status": "확정 전",
+      "source": "띠 경계 미정 · 보기는 문항마다 자기 보기(options · 추가 요구 7 J-4) · 6-2 E0d 관문 · 4-6 · 5-2 의 8 기록 전용 · 전체 판정 질문과 떨어진 화면",
+      "definition": "다 편 때 정강이 방향(늘어짐 ↔ 일직선)"
+    }
+  ],
+  "face_definition": "검은 가림 밖으로 눈, 코, 입, 턱 가운데 하나라도 보이거나 옆얼굴이 보이면 «신고하기»를 눌러 주세요. 다른 사람의 얼굴, 거울이나 화면, 사진 속 얼굴도 같습니다. 머리카락이나 목만 보이는 것은 괜찮습니다.",
+  "_빠진 것": "v1 의 «기록 전용» 문항(손으로 의자 밀기 · 발 막힘 등)은 지시문 목록에 없어 넣지 않았다 — 넣을지는 교수님 임상 검토에서 정한다.",
+  "band_screen_title": "움직인 범위",
+  "_화면글자": "화면 글자는 지시문 추가 요구 3 D-12 그대로(음성 안내가 같은 글자를 읽는다).",
+  "items_question": "아래 동작(보상작용)이 보입니까?",
+  "_화면글_label": "화면은 문항의 label 만 쓴다(short · id 는 화면에 보이지 않는다 · 결과 파일은 id). label 은 추가 요구 7 J-3 글자 그대로 — 굵은 다섯은 교수님 11-14 18:2x «팔을 반동으로 올림이 적당할듯, 몸통에서 대상(보상)작용이 있음이 적당». 범위 화면은 «띠»라는 말을 쓰지 않는다."
+}

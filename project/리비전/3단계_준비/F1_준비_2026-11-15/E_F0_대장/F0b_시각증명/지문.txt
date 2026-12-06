@@ -1,0 +1,6 @@
+만든 때 2026-11-15 15:18:46 · 메인 · `E_F0_대장/_스크립트/e15_F0b_묶음.py`
+F0b_ko.md sha256 61b55aae07123cb61f1aebb0284e76d2c0f6cd169884aed09b8320a1494f0e51
+F0b_en.md sha256 9427184410cfe8abd020366c6cfafef51db5187de644f52417fb1cc912ee4698
+이름에 키 꼴이 든 파일 3개 — 이름은 싣지 않음 · 내용 지문을 정렬해 줄마다 이은 글의 sha256 6c54bcc65460d37a46c77131da7576fbec2ae3721418865830a1bacce1fde64c
+묶음_목록.sha256 sha256 3575b42e79a754a53483f215cb4d915f1fc3110b270cc93182cf7e6cb2c98898 (파일 100) — 이 목록 파일을 OTS 로 찍는다
+블록 2026-11-15 15:59:52 upgrade(try 9) · BitcoinBlockHeaderAttestation(975915) · 블록 시각 2026-11-15 15:42:15 KST · 머클 대조 `01_계획/시각증명/ots_merkle.py` match(앞 16자 12896e7d3412115d · 블록 높이만 밖으로) · 목록 sha256 다시 셈 = 위 값

@@ -1,0 +1,333 @@
+{
+ "DE_star": [
+  {
+   "DE_star": 1.3597183662249963,
+   "per_cluster": 5.2727272727272725,
+   "result": "H3",
+   "rho_star": 0.08418940486116935,
+   "se": 0.0479366844690308,
+   "size_cv": 0.19121614666223136,
+   "theta": 0.10955710955710951
+  }
+ ],
+ "H3": {
+  "K": 22,
+  "auc_dep": 0.5471195471195471,
+  "auc_deployed": 0.5471195471195471,
+  "auc_ref": 0.6566766566766566,
+  "auc_reference": 0.6566766566766566,
+  "dauc": 0.10955710955710951,
+  "dauc_adverse": 0.10955710955710951,
+  "dauc_complete_case": 0.10955710955710951,
+  "delta": 0.10955710955710951,
+  "delta_auc": {
+   "label": "secondary description (X3)",
+   "level": "one-sided 97.5%",
+   "lower": 0.009867316864970721,
+   "mdd": 0.14087095365281022,
+   "upper": 0.2092469022492483,
+   "value": 0.10955710955710951
+  },
+  "dichotomy": "two_below_1",
+  "fails_dep": 0,
+  "fails_ref": 0,
+  "gr_lower": 0.5637996118975289,
+  "gr_pass": true,
+  "lower": 0.009867316864970721,
+  "lower_975": 0.009867316864970721,
+  "mdd": 0.14087095365281022,
+  "mode": "pair_rule",
+  "n_neg": 77,
+  "n_performers": 22,
+  "n_pos": 39,
+  "n_videos": 116,
+  "se": 0.0479366844690308,
+  "share_from_failure_pairs": 0.0,
+  "t975": 2.0796138447276795,
+  "upper": 0.2092469022492483
+ },
+ "H3_adverse": {
+  "K": 22,
+  "auc_dep": 0.5471195471195471,
+  "auc_ref": 0.6566766566766566,
+  "delta": 0.10955710955710951,
+  "dichotomy": "two_below_1",
+  "fails_dep": 0,
+  "fails_ref": 0,
+  "gr_lower": 0.5649638381136384,
+  "gr_pass": true,
+  "lower": 0.012067242677091208,
+  "mdd": 0.13776225376739773,
+  "mode": "adverse",
+  "n_neg": 77,
+  "n_pos": 39,
+  "se": 0.046878831436508527,
+  "t975": 2.0796138447276795,
+  "upper": 0.20704697643712783
+ },
+ "H3_columns": {
+  "dawid_skene": {
+   "converged": true,
+   "delta": 0.0732817960437341,
+   "iterations": 391,
+   "note": "prespecified sensitivity; a statistical model, not an AI rating videos",
+   "prevalence": 0.44989085574006354
+  },
+  "dichotomy_one_below_1": {
+   "delta": 0.07602163461538458
+  },
+  "leave_out_r1": {
+   "delta": 0.13884992987377276,
+   "rule": "both_below_1",
+   "temp_choice": [
+    "M-5"
+   ]
+  },
+  "leave_out_r2": {
+   "delta": 0.16586073500967125,
+   "rule": "both_below_1",
+   "temp_choice": [
+    "M-5"
+   ]
+  },
+  "leave_out_r3": {
+   "delta": 0.08559782608695643,
+   "rule": "both_below_1",
+   "temp_choice": [
+    "M-5"
+   ]
+  },
+  "prob_label_mean3": {
+   "delta": 0.0926247775381007
+  }
+ },
+ "H3_complete": {
+  "K": 22,
+  "auc_dep": 0.5471195471195471,
+  "auc_ref": 0.6566766566766566,
+  "delta": 0.10955710955710951,
+  "dichotomy": "two_below_1",
+  "fails_dep": 0,
+  "fails_ref": 0,
+  "gr_lower": 0.564308840278185,
+  "gr_pass": true,
+  "lower": 0.0123195531187517,
+  "mdd": 0.13740571563472212,
+  "mode": "complete",
+  "n_neg": 77,
+  "n_pos": 39,
+  "se": 0.04675750581526391,
+  "t975": 2.0796138447276795,
+  "upper": 0.2067946659954673
+ },
+ "H3_delta_range": {
+  "includes_main": true,
+  "main": 0.10955710955710951,
+  "max": 0.16586073500967125,
+  "min": 0.0732817960437341
+ },
+ "H3_extras": {
+  "condition_strata": {
+   "FL": {
+    "fail_rate_dep": 0.0,
+    "fail_rate_ref": 0.0,
+    "landmark_availability": {
+     "available": false,
+     "why": "H3_봉인출력.csv 에 칸 없음"
+    },
+    "n": 22
+   },
+   "HJ": {
+    "fail_rate_dep": 0.0,
+    "fail_rate_ref": 0.0,
+    "landmark_availability": {
+     "available": false,
+     "why": "H3_봉인출력.csv 에 칸 없음"
+    },
+    "n": 15
+   },
+   "LJ": {
+    "fail_rate_dep": 0.0,
+    "fail_rate_ref": 0.0,
+    "landmark_availability": {
+     "available": false,
+     "why": "H3_봉인출력.csv 에 칸 없음"
+    },
+    "n": 16
+   },
+   "LL": {
+    "fail_rate_dep": 0.0,
+    "fail_rate_ref": 0.0,
+    "landmark_availability": {
+     "available": false,
+     "why": "H3_봉인출력.csv 에 칸 없음"
+    },
+    "n": 22
+   },
+   "ML": {
+    "fail_rate_dep": 0.0,
+    "fail_rate_ref": 0.0,
+    "landmark_availability": {
+     "available": false,
+     "why": "H3_봉인출력.csv 에 칸 없음"
+    },
+    "n": 22
+   },
+   "O": {
+    "fail_rate_dep": 0.0,
+    "fail_rate_ref": 0.0,
+    "landmark_availability": {
+     "available": false,
+     "why": "H3_봉인출력.csv 에 칸 없음"
+    },
+    "n": 19
+   }
+  },
+  "delta_split": {
+   "from_pairs_with_failure": 0.0,
+   "from_pairs_without_failure": 0.10955710955710951,
+   "share_failure_pairs_dep": 0.0,
+   "share_failure_pairs_ref": 0.0
+  },
+  "failures": {
+   "dep": 0,
+   "n": 116,
+   "ref": 0
+  },
+  "op_score_ge_0_deployed": {
+   "false_alarms_per_100": {
+    "hi": 7.627118644067797,
+    "lo": 1.6803221288515406,
+    "value": 4.310344827586207
+   },
+   "n": 116,
+   "rule": "score >= 0(압축 변경표 24)",
+   "sensitivity": {
+    "hi": 0.21739130434782608,
+    "lo": 0.022222222222222223,
+    "value": 0.10256410256410256
+   },
+   "specificity": {
+    "hi": 0.976204318936877,
+    "lo": 0.8831168831168831,
+    "value": 0.935064935064935
+   }
+  },
+  "op_score_ge_0_reference": {
+   "false_alarms_per_100": {
+    "hi": 0.0,
+    "lo": 0.0,
+    "value": 0.0
+   },
+   "n": 116,
+   "rule": "score >= 0(압축 변경표 24)",
+   "sensitivity": {
+    "hi": 0.10869565217391304,
+    "lo": 0.0,
+    "value": 0.05128205128205128
+   },
+   "specificity": {
+    "hi": 1.0,
+    "lo": 1.0,
+    "value": 1.0
+   }
+  },
+  "other_eaaq_items_5_7": {
+   "available": false,
+   "why": "H3_봉인출력.csv 에 끝점 밖 문항 칸이 없다(입력 규격 밖)"
+  },
+  "without_O": {
+   "delta": 0.08509615384615388,
+   "lower": -0.017859851763798007,
+   "n": 97,
+   "upper": 0.18805215945610576
+  }
+ },
+ "H3_one_below": {
+  "K": 22,
+  "auc_dep": 0.5988581730769231,
+  "auc_ref": 0.6748798076923077,
+  "delta": 0.07602163461538458,
+  "dichotomy": "one_below_1",
+  "fails_dep": 0,
+  "fails_ref": 0,
+  "gr_lower": 0.603363701695505,
+  "gr_pass": true,
+  "lower": -0.011545072903208164,
+  "mdd": 0.12373990619556792,
+  "mode": "pair_rule",
+  "n_neg": 52,
+  "n_pos": 64,
+  "se": 0.042107195881867863,
+  "t975": 2.0796138447276795,
+  "upper": 0.16358834213397733
+ },
+ "H3_sensitivity_set": {
+  "K": 24,
+  "auc_dep": 0.5528266913809082,
+  "auc_ref": 0.6431881371640408,
+  "delta": 0.09036144578313254,
+  "dichotomy": "two_below_1",
+  "fails_dep": 0,
+  "fails_ref": 0,
+  "gr_lower": 0.5499868814710817,
+  "gr_pass": true,
+  "label": "sensitivity set (가) — in_sens",
+  "lower": -0.010189807830024003,
+  "mdd": 0.14223319807770998,
+  "mode": "pair_rule",
+  "n_neg": 83,
+  "n_performers": 24,
+  "n_pos": 39,
+  "n_videos": 122,
+  "se": 0.04860700635364586,
+  "t975": 2.0686576104190486,
+  "upper": 0.19091269939628908
+ },
+ "H3_strict_column": {
+  "delta": 0.043478260869565244,
+  "outside_state_rule": true
+ },
+ "H3_strict_descriptive": {
+  "K": 22,
+  "auc_dep": 0.46956521739130436,
+  "auc_ref": 0.5130434782608696,
+  "delta": 0.043478260869565244,
+  "dichotomy": "two_zero",
+  "fails_dep": 0,
+  "fails_ref": 0,
+  "gr_lower": 0.4232369194505481,
+  "gr_pass": false,
+  "lower": -0.06621222930399301,
+  "mdd": 0.15500286980345854,
+  "mode": "pair_rule",
+  "n_neg": 115,
+  "n_pos": 1,
+  "se": 0.05274560488796994,
+  "t975": 2.0796138447276795,
+  "upper": 0.1531687510431235
+ },
+ "S6": {
+  "run": false,
+  "why": "X3 — 48편 모듈은 하지 않는다(A-5.9 · A-5.16)"
+ },
+ "cell": {
+  "cell": "X3",
+  "sentences": [
+   "X3"
+  ]
+ },
+ "g_m": {
+  "pass": false
+ },
+ "meta": {
+  "code_sha256": "0fa86dd97b13609227a2c130c114bc2f847e147fa5eb1b2d39443633dbcc3558",
+  "code_version": "0.1.0",
+  "config_sha256": "91f2aa69f1dc00f6079de860bb721d45e15112deada2a8be89624bcf5811d0f3",
+  "redesign_sha16": "cfb0db27acb0c8be",
+  "seed_f1": 9191490412135926129,
+  "seed_f2": 12240632254722191211,
+  "undecided_switches": []
+ },
+ "state": "held"
+}

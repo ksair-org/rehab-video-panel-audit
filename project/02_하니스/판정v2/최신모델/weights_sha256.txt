@@ -1,0 +1,20 @@
+ 61M 9811155371db4ca5 ~/pose_models/motionbert/MotionBERT/checkpoint/pose3d/FT_MB_lite_MB_ft_h36m_global_lite/best_epoch.bin
+9.0M 5134a3aad27a58b9 ~/pose_models/mp_full/weights/pose_landmarker_full.task
+ 29M 64437af838a65d18 ~/pose_models/mp_heavy/weights/heavy.task
+5.5M 59929e1d1ee95287 ~/pose_models/mp_heavy/weights/lite.task
+191M 21bdaefd1a9b7934 ~/pose_models/rtm/weights/rtmpose-x_simcc-body7_pt-body7-halpe26_700e-384x288-7fb6e239_20230606/20230831/rtmpose_onnx/rtmpose-x_simcc-body7_pt-body7-halpe26_700e-384x288-7fb6e239_20230606/end2end.onnx
+352M 4a289c0e99d47eb5 ~/pose_models/rtm/weights/rtmw3d-x_8xb64_cocktail14-384x288-b0a0eab7_20240626.onnx
+ 97M 3dea6513388889f0 ~/pose_models/rtm/weights/yolox_m_8xb8-300e_humanart-c2c7a14a/20230928/yolox_onnx/yolox_m_8xb8-300e_humanart-c2c7a14a/end2end.onnx
+9.0M 5134a3aad27a58b9 ~/pose_models/rtm_deploy/weights/pose_landmarker_full.task
+ 53M 26f3a19e61304a60 ~/pose_models/rtm_deploy/weights/rtmpose-m_simcc-body7_pt-body7-halpe26_700e-256x192-4d3e73dd_20230605/20230831/rtmpose_onnx/rtmpose-m_simcc-body7_pt-body7-halpe26_700e-256x192-4d3e73dd_20230605/end2end.onnx
+ 52M 5c0a4bf67953e6d2 ~/pose_models/rtm_deploy/weights/rtmpose-m_simcc-body7_pt-body7_420e-256x192-e48f03d0_20230504/20230831/rtmpose_onnx/rtmpose-m_simcc-body7_pt-body7_420e-256x192-e48f03d0_20230504/end2end.onnx
+ 22M 85c5d669aa0b0c79 ~/pose_models/rtm_deploy/weights/rtmpose-s_simcc-body7_pt-body7-halpe26_700e-256x192-7f134165_20230605/20230831/rtmpose_onnx/rtmpose-s_simcc-body7_pt-body7-halpe26_700e-256x192-7f134165_20230605/end2end.onnx
+ 21M 9aeb635b83f86aea ~/pose_models/rtm_deploy/weights/rtmpose-s_simcc-body7_pt-body7_420e-256x192-acd4a1ef_20230504/20230831/rtmpose_onnx/rtmpose-s_simcc-body7_pt-body7_420e-256x192-acd4a1ef_20230504/end2end.onnx
+191M 21bdaefd1a9b7934 ~/pose_models/rtm_deploy/weights/rtmpose-x_halpe26_384x288.onnx
+191M 21bdaefd1a9b7934 ~/pose_models/rtm_deploy/weights/rtmpose-x_simcc-body7_pt-body7-halpe26_700e-384x288-7fb6e239_20230606/20230831/rtmpose_onnx/rtmpose-x_simcc-body7_pt-body7-halpe26_700e-384x288-7fb6e239_20230606/end2end.onnx
+ 97M 3dea6513388889f0 ~/pose_models/rtm_deploy/weights/yolox_m_8xb8-300e_humanart-c2c7a14a/20230928/yolox_onnx/yolox_m_8xb8-300e_humanart-c2c7a14a/end2end.onnx
+ 19M ceb11c07298f95c5 ~/pose_models/rtm_deploy/weights/yolox_tiny_8xb8-300e_humanart-6f3252f9/20230928/yolox_onnx/yolox_tiny_8xb8-300e_humanart-6f3252f9/end2end.onnx
+191M 21bdaefd1a9b7934 ~/pose_models/rtmpose_x/weights/rtmpose-x_halpe26_384x288.onnx
+ 97M 3dea6513388889f0 ~/pose_models/rtmpose_x/weights/yolox_m_humanart.onnx
+ 97M 3dea6513388889f0 ~/pose_models/rtmw3d_x/weights/20230928/yolox_onnx/yolox_m_8xb8-300e_humanart-c2c7a14a/end2end.onnx
+352M 4a289c0e99d47eb5 ~/pose_models/rtmw3d_x/weights/rtmw3d-x_8xb64_cocktail14-384x288-b0a0eab7_20240626.onnx

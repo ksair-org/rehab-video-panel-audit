@@ -1,0 +1,15 @@
+condition,input_copy,baseline,extra_baseline,why
+main,study_copy,,,first baseline - this study's copy
+F-a,reencoded_study_copy,main,,registered: first baseline vs F-a (re-encoding only)
+F-b,derived_from_study_copy_F-a_encoding,F-a,,same encoding as F-a; only the changed factor differs
+F-c,masked_copy_F-a_encoding,F-a,,rater copy with the same encoding settings as F-a; descriptive only
+F-d1,derived_from_study_copy_F-a_encoding,F-a,,same encoding as F-a; only the changed factor differs
+F-d2,derived_from_study_copy_F-a_encoding,F-a,,same encoding as F-a; only the changed factor differs
+F-e,derived_from_study_copy_F-a_encoding,F-a,,same encoding as F-a; only the changed factor differs
+F-g,study_copy,main,F-a,"computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+F-h1,study_copy,main,F-a,"computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+F-i,study_copy,main,F-a,"computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+F-j,study_copy,main,F-a,"computed from outputs on this study's copy (the main input) - baseline = main, the pipeline run on the same input copy; the first implementation's F-a comparison is reported alongside as extra cells, marked as mixing in the re-encoding effect (main decision 11-17)"
+F-k1,derived_from_study_copy_F-a_encoding,F-a,,same encoding as F-a; only the changed factor differs (WLU: smoke test only)
+F-k2,derived_from_study_copy_F-a_encoding,F-a,,same encoding as F-a; only the changed factor differs (WLU: smoke test only)
+F-k3,derived_from_study_copy_F-a_encoding,F-a,,same encoding as F-a; only the changed factor differs (WLU: smoke test only)
